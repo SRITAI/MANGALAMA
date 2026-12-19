@@ -2,21 +2,14 @@ try{process.loadEnvFile(require('path').join(__dirname,'.env'))}catch(error){if(
 const http=require('http'),fs=require('fs'),path=require('path');
 const root=__dirname;
 const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.png':'image/png','.mp4':'video/mp4'};
-const payments=require('./payments.cjs');
-const customBrief=require('./custom-brief.cjs');
-const studioApi=require('./studio-api.cjs');
-const adminApi=require('./admin-api.cjs');
-const customerAuth=require('./customer-auth.cjs');
-http.createServer((req,res)=>{
- if(req.url.startsWith('/api/customer/')){customerAuth(req,res);return;}
- if(req.url.startsWith('/api/admin/')){adminApi(req,res);return;}
- if(req.url.startsWith('/api/studio/')&&req.url!=='/api/studio/config'&&!customerAuth.customer(req)){res.writeHead(401,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Sign in to continue.'}));return;}
- if(req.url.startsWith('/api/studio/')){studioApi(req,res);return;}
- if(req.url==='/api/custom-brief'&&!customerAuth.customer(req)){res.writeHead(401,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Sign in to continue.'}));return;}
- if(req.url==='/api/custom-brief'){customBrief(req,res);return;}
- if(req.url.startsWith('/api/')){payments(req,res);return;}
+const apiRouter=require('./api/index.js');
+const {getSupabaseConfig}=require('./lib/supabase');
+const {resolveProvider}=require('./lib/studio-api');
+const handler=(req,res)=>{
+ if(req.url.startsWith('/api/')){Promise.resolve(apiRouter(req,res)).catch(err=>{console.error(err);if(!res.headersSent){res.writeHead(500,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Server error'}))}});return;}
  if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end()}
- if(!/^\/(?:$|index\.html$|product\.html(?:\?|$)|checkout\.html$|customise\.html$|admin\.html$|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
+ if(req.url==='/favicon.ico'){res.writeHead(204);return res.end()}
+ if(!/^\/(?:$|\?|index\.html(?:\?|$)|product\.html(?:\?|$)|checkout\.html(?:\?|$)|customise\.html(?:\?|$)|admin\.html(?:\?|$)|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
 
  let file;try{let url=decodeURIComponent(new URL(req.url,'http://localhost').pathname);file=path.resolve(root,'.'+(url==='/'?'/index.html':url));}catch{res.writeHead(400);return res.end()}
  if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end()}
@@ -30,4 +23,22 @@ http.createServer((req,res)=>{
  }
  headers['Content-Length']=end-start+1;res.writeHead(status,headers);if(req.method==='HEAD')return res.end();const stream=fs.createReadStream(file,{start,end});stream.on('error',()=>res.destroy());res.on('close',()=>stream.destroy());stream.pipe(res);
  });
-}).listen(3001,'::1',()=>console.log('Manglam Furniture http://localhost:3001'));
+};
+function logStatus(){
+ const sb=getSupabaseConfig(process.env);
+ const provider=resolveProvider(process.env);
+ const studioOn=!!(provider==='openrouter'?process.env.OPENROUTER_API_KEY:process.env.ANTHROPIC_API_KEY)?.trim();
+ const razorOn=!!process.env.RAZORPAY_KEY_ID?.trim()&&!!process.env.RAZORPAY_KEY_SECRET?.trim();
+ console.log('Manglam Furniture http://localhost:3001');
+ console.log(`Supabase: ${sb.hasPublic?(sb.hasAdmin?'connected (public + admin)':'connected (public only — add SUPABASE_SECRET_KEY for Admin/Orders)'):'not configured'}`);
+ console.log(`Studio AI: ${studioOn?'enabled ('+provider+')':'guided mode (add OPENROUTER_API_KEY or ANTHROPIC_API_KEY in .env)'}`);
+ console.log(`Razorpay: ${razorOn?(process.env.RAZORPAY_KEY_ID.startsWith('rzp_test_')?'test mode':'live keys set (CATALOGUE_APPROVED='+(process.env.CATALOGUE_APPROVED==='true')+')'):'disabled (add RAZORPAY_KEY_ID & RAZORPAY_KEY_SECRET in .env)'}`);
+ console.log(`Admin: ${process.env.ADMIN_PASSWORD?.trim()?'configured':'missing ADMIN_PASSWORD in .env'}`);
+}
+let logged=false;
+const onListen=()=>{if(!logged){logged=true;logStatus()}};
+const v6=http.createServer(handler);
+v6.on('error',err=>{if(!['EADDRNOTAVAIL','EAFNOSUPPORT'].includes(err.code))throw err});
+v6.listen(3001,'::1',onListen);
+const v4=http.createServer(handler);
+v4.listen(3001,'127.0.0.1',onListen);

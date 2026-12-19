@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/**/*.js": {
+      "excludeFiles": "{videos/**,private-data/**,supabase/**,*.png,*.mp4,*.md}"
+    }
+  },
+  "routes": [
+    { "src": "^/api/(.*)$", "dest": "/api/index.js" },
+    { "src": "^/(?:.*\\.cjs|package(?:-lock)?\\.json|vercel\\.json|.*\\.md|lib(?:/.*)?|supabase(?:/.*)?|private-data(?:/.*)?|\\.env.*)$", "status": 404 }
+  ]
+}
