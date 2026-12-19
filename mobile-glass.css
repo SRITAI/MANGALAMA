@@ -107,12 +107,40 @@
     border-color: #1f1e18 !important;
   }
 
+  /* Compact, balanced mobile product grid (fixes excess vertical gap) */
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px 10px !important;
+    align-items: stretch;
+  }
+
+  .product {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
   .product-image {
+    height: 168px !important;
+    padding: 4px !important;
     border-radius: 14px !important;
     overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .product-image .badge {
+    font-size: 6px !important;
+    top: 8px !important;
+    left: 8px !important;
+    padding: 3px 5px !important;
   }
 
   .product-image .heart {
+    width: 32px !important;
+    height: 32px !important;
+    top: 7px !important;
+    right: 7px !important;
+    font-size: 17px !important;
     border-radius: 999px !important;
     background: rgba(255, 252, 245, 0.76) !important;
     -webkit-backdrop-filter: blur(12px) saturate(160%);
@@ -121,8 +149,62 @@
     box-shadow: 0 4px 12px rgba(29, 29, 26, 0.14) !important;
   }
 
+  .product-info {
+    padding: 8px 2px 0 !important;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .product-info > span {
+    font-size: 7.5px !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.06em;
+  }
+
+  .product-info h3 {
+    font-size: 17.5px !important;
+    line-height: 1.08 !important;
+    min-height: 0 !important;
+    margin: 3px 0 4px !important;
+    overflow-wrap: break-word;
+  }
+
+  .product-info h3 button {
+    display: block;
+    line-height: 1.08 !important;
+    text-align: left;
+  }
+
+  .price {
+    font-size: 14.5px !important;
+    line-height: 1.2 !important;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 1px 5px;
+    margin: 0 !important;
+  }
+
+  .price small {
+    display: inline !important;
+    margin: 0 !important;
+    font-size: 9px !important;
+    line-height: 1.2 !important;
+  }
+
+  .product-bottom {
+    display: block !important;
+    margin-top: auto !important;
+    padding-top: 8px !important;
+  }
+
   .product-bottom .add {
-    border-radius: 11px !important;
+    min-height: 36px !important;
+    padding: 6px 10px !important;
+    font-size: 11.5px !important;
+    border-radius: 10px !important;
     background: rgba(255, 250, 237, 0.85) !important;
     border: 1px solid rgba(36, 35, 29, 0.2) !important;
     box-shadow: 0 2px 8px rgba(36, 35, 29, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
