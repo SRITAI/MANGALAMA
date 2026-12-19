@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-category]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-category]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('[data-category-room]').forEach(x=>x.hidden=b.dataset.category!=='All'&&x.dataset.categoryRoom!==b.dataset.category)});
