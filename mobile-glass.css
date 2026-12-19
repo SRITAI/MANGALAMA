@@ -178,12 +178,15 @@
 
   /* === FLOATING LIQUID-GLASS BOTTOM DOCK === */
   .mg-dock {
-    position: fixed;
-    left: 10px;
-    right: 10px;
-    bottom: calc(10px + env(safe-area-inset-bottom));
+    position: fixed !important;
+    top: auto !important;
+    left: 10px !important;
+    right: 10px !important;
+    bottom: calc(10px + env(safe-area-inset-bottom)) !important;
+    height: auto !important;
+    min-height: 64px;
     z-index: 95;
-    display: grid;
+    display: grid !important;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     align-items: center;
     gap: 2px;

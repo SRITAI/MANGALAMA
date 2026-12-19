@@ -155,8 +155,9 @@
   }
 
   if (!isStudio) {
-    const dock = document.createElement('nav');
+    const dock = document.createElement('div');
     dock.className = 'mg-dock';
+    dock.setAttribute('role', 'navigation');
     dock.setAttribute('aria-label', 'Mobile quick navigation');
     dock.innerHTML = `
       <a class="mg-dock-item${isHome ? ' is-active' : ''}" href="${isHome ? '#' : 'index.html'}">
