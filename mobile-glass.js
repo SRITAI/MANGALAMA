@@ -12,7 +12,7 @@
   const icons = {
     home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"/></svg>',
     shop: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>',
-    custom: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>',
+    custom: '<svg viewBox="0 0 32 24" aria-hidden="true"><path d="M2 7V2h5M30 17v5h-5" fill="none" stroke="#cb3829" stroke-width="2" stroke-linecap="square"/><path d="M8.5 11.5V7a2.2 2.2 0 0 1 2.2-2.2h10.6A2.2 2.2 0 0 1 23.5 7v4.5" fill="#cb3829" stroke="#1d1d1a" stroke-width="1.9" stroke-linejoin="round"/><circle cx="13" cy="8.5" r="0.9" fill="#f9f2dc"/><circle cx="19" cy="8.5" r="0.9" fill="#f9f2dc"/><path d="M5.5 12.2a2 2 0 0 1 4 0v1.9h13v-1.9a2 2 0 0 1 4 0V18H5.5z" fill="#f9f2dc" stroke="#1d1d1a" stroke-width="1.9" stroke-linejoin="round"/><path d="M9.5 18l-1.2 3M22.5 18l1.2 3" fill="none" stroke="#1d1d1a" stroke-width="2" stroke-linecap="round"/><path d="M11 21.5h10" fill="none" stroke="#1d1d1a" stroke-width="1.3" stroke-dasharray="2 1.8"/></svg>',
     bag: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
     more: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18.5" cy="17" r="1.5"/></svg>',
     search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>',
@@ -166,7 +166,7 @@
       <a class="mg-dock-item${isProduct ? ' is-active' : ''}" href="${isHome ? '#collection' : 'index.html#collection'}">
         ${icons.shop}<span>Shop</span>
       </a>
-      <a class="mg-dock-item mg-dock-item--custom" href="customise.html">
+      <a class="mg-dock-item mg-dock-item--custom" href="customise.html" aria-label="Custom Furniture Studio">
         ${icons.custom}<span>Custom</span>
       </a>
       <a class="mg-dock-item${isCheckout ? ' is-active' : ''}" href="checkout.html">
