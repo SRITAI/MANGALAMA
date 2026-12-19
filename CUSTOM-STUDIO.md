@@ -5,3 +5,6 @@ Open customise.html. With ANTHROPIC_API_KEY configured, the conversation uses Cl
 Submission saves the requirements, contact details and up to 3 JPG, PNG or WebP references to private-data/custom-briefs/<submission-id> on this server. It returns an MF-CUSTOM reference. This directory is not served publicly. No email, WhatsApp notification or remote CRM is configured. The store operator must review saved briefs locally.
 
 Before production use connect the store notification workflow and authenticated review interface, deploy over HTTPS, and add rate limits and retention rules. Customisation, feasibility, pricing and timeline are confirmed by the store.
+
+## Customer sign-in
+The Design Studio opens an account dialog when a visitor first sends a message or attaches a reference image. Accounts use email and password, with name and Indian mobile number on registration. Password hashes and customer records stay in private-data/customers. Email verification and password reset are not available yet. The project brief is reviewed in a dialog instead of a permanent right panel.

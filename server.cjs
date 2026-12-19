@@ -6,9 +6,13 @@ const payments=require('./payments.cjs');
 const customBrief=require('./custom-brief.cjs');
 const studioApi=require('./studio-api.cjs');
 const adminApi=require('./admin-api.cjs');
+const customerAuth=require('./customer-auth.cjs');
 http.createServer((req,res)=>{
+ if(req.url.startsWith('/api/customer/')){customerAuth(req,res);return;}
  if(req.url.startsWith('/api/admin/')){adminApi(req,res);return;}
+ if(req.url.startsWith('/api/studio/')&&req.url!=='/api/studio/config'&&!customerAuth.customer(req)){res.writeHead(401,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Sign in to continue.'}));return;}
  if(req.url.startsWith('/api/studio/')){studioApi(req,res);return;}
+ if(req.url==='/api/custom-brief'&&!customerAuth.customer(req)){res.writeHead(401,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Sign in to continue.'}));return;}
  if(req.url==='/api/custom-brief'){customBrief(req,res);return;}
  if(req.url.startsWith('/api/')){payments(req,res);return;}
  if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end()}
