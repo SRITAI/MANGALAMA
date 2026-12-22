@@ -1,1252 +1,1164 @@
 [
   {
-    "id": 1,
-    "name": "The Sunday Sofa",
-    "category": "Living",
-    "type": "Three-seater sofa",
-    "price": 42900,
-    "image": "photo-1555041469-a586c61ea9bc",
-    "tag": "THE COMFORT EDIT",
-    "description": "A generous silhouette and softly upholstered cushions make room for relaxed evenings and unhurried weekends.",
-    "size": "Approx. 210 × 88 × 82 cm",
-    "images": [
-      {
-        "image": "photo-1555041469-a586c61ea9bc",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-1",
+    "name": "Sofa Sets (2, 3 and 5 Seater)",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore sofa sets (2, 3 and 5 seater) for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 2,
-    "name": "The Forma Lounge Chair",
-    "category": "Living",
-    "type": "Accent chair",
-    "price": 18500,
-    "image": "photo-1567538096630-e0c55bd6374c",
-    "tag": "A QUIET FAVOURITE",
-    "description": "An expressive accent for your reading corner, with a welcoming seat and a beautifully balanced profile.",
-    "size": "Approx. 75 × 78 × 85 cm",
-    "images": [
-      {
-        "image": "photo-1567538096630-e0c55bd6374c",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-2",
+    "name": "L Shape Sofa",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore l shape sofa for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 3,
-    "name": "The Gather Dining Set",
-    "category": "Dining",
-    "type": "Dining collection",
-    "price": 54900,
-    "image": "photo-1617806118233-18e1de247200",
-    "tag": "BETTER TOGETHER",
-    "description": "An inviting centrepiece for everyday meals and special occasions. Bring warmth and a sense of togetherness to your dining space.",
-    "size": "Approx. table 160 × 90 × 75 cm",
-    "images": [
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-3",
+    "name": "Recliner Sofa",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore recliner sofa for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 4,
-    "name": "The Haven Bed",
-    "category": "Bedroom",
-    "type": "Upholstered bed",
-    "price": 38900,
-    "image": "photo-1611892440504-42a792e24d32",
-    "tag": "REST, BEAUTIFULLY",
-    "description": "A soft upholstered headboard and a calm, considered form create a beautiful foundation for your most restful room.",
-    "size": "King size concept · 183 × 198 cm mattress",
-    "images": [
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-4",
+    "name": "Sofa Cum Bed",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore sofa cum bed for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 5,
-    "name": "The Everyday Desk",
-    "category": "Workspace",
-    "type": "Work desk",
-    "price": 16900,
-    "image": "photo-1497215728101-856f4ea42174",
-    "tag": "SPACE TO FOCUS",
-    "description": "A fresh starting point for your workspace, with room for your daily essentials and your next big idea.",
-    "size": "Approx. 120 × 60 × 75 cm",
-    "images": [
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-5",
+    "name": "Centre Tables",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore centre tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 6,
-    "name": "The Nest Living Collection",
-    "category": "Living",
-    "type": "Living room collection",
-    "price": 68900,
-    "image": "photo-1616486338812-3dadae4b4ace",
-    "tag": "THE MANGLAM EDIT",
-    "description": "A considered mix of textures and natural tones, bringing a relaxed rhythm to your living room.",
-    "size": "Collection configuration confirmed in store",
-    "images": [
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-6",
+    "name": "TV Units and TV Cabinets",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore tv units and tv cabinets for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 7,
-    "name": "The Meadow Two-Seater",
-    "category": "Living",
-    "type": "Two-seater sofa",
-    "price": 31900,
-    "image": "photo-1555041469-a586c61ea9bc",
-    "tag": "SMALL SPACE. BIG COMFORT.",
-    "description": "A compact sofa concept for easy evenings, small living rooms and your favourite company.",
-    "size": "Dimensions and upholstery confirmed in store",
-    "images": [
-      {
-        "image": "photo-1555041469-a586c61ea9bc",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-7",
+    "name": "Coffee Tables",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore coffee tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 8,
-    "name": "The Arlo Reading Chair",
-    "category": "Living",
-    "type": "Reading chair",
-    "price": 15900,
-    "image": "photo-1567538096630-e0c55bd6374c",
-    "tag": "THE SLOW LIVING EDIT",
-    "description": "An inviting chair concept for a reading nook, a bedroom corner or an afternoon with nowhere to be.",
-    "size": "Dimensions and finish confirmed in store",
-    "images": [
-      {
-        "image": "photo-1567538096630-e0c55bd6374c",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-8",
+    "name": "Console Tables",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore console tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 9,
-    "name": "The Weekend Living Set",
-    "category": "Living",
-    "type": "Living room collection",
-    "price": 79900,
-    "image": "photo-1616486338812-3dadae4b4ace",
-    "tag": "ROOM FOR EVERYONE",
-    "description": "A relaxed living collection concept that pairs warm tones with comfortable shapes.",
-    "size": "Pieces and configuration confirmed in store",
-    "images": [
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "living-9",
+    "name": "Shoe Racks",
+    "category": "Living Room Furniture",
+    "categoryId": "living",
+    "description": "Explore shoe racks for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 10,
-    "name": "The Quiet Queen Bed",
-    "category": "Bedroom",
-    "type": "Queen-size bed",
-    "price": 32900,
-    "image": "photo-1611892440504-42a792e24d32",
-    "tag": "THE SLEEP STORIES EDIT",
-    "description": "A restful bedroom concept with a soft profile and a calm, inviting presence.",
-    "size": "Queen-size concept · actual dimensions confirmed in store",
-    "images": [
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-1",
+    "name": "King Size Beds",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore king size beds for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 11,
-    "name": "The Sunday Bedroom Set",
-    "category": "Bedroom",
-    "type": "Bedroom collection",
-    "price": 62900,
-    "image": "photo-1611892440504-42a792e24d32",
-    "tag": "DO NOT DISTURB",
-    "description": "A coordinated bedroom concept for slow mornings and a space that feels entirely yours.",
-    "size": "Collection contents and dimensions confirmed in store",
-    "images": [
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-2",
+    "name": "Queen Size Beds",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore queen size beds for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 12,
-    "name": "The Together Dining Set",
-    "category": "Dining",
-    "type": "Family dining collection",
-    "price": 65900,
-    "image": "photo-1617806118233-18e1de247200",
-    "tag": "THE GATHER ROUND EDIT",
-    "description": "A dining collection concept for lively family meals, celebrations and one more cup of tea.",
-    "size": "Seating, dimensions and materials confirmed in store",
-    "images": [
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-3",
+    "name": "Hydraulic Storage Beds",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore hydraulic storage beds for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 13,
-    "name": "The Focus Workstation",
-    "category": "Workspace",
-    "type": "Workspace collection",
-    "price": 24900,
-    "image": "photo-1497215728101-856f4ea42174",
-    "tag": "THE WORKDAY EDIT",
-    "description": "A workspace concept with room for daily essentials and a fresh perspective on your working day.",
-    "size": "Included pieces and dimensions confirmed in store",
-    "images": [
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-4",
+    "name": "Box Storage Beds",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore box storage beds for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 14,
-    "name": "The Chapter Desk",
-    "category": "Workspace",
-    "type": "Writing desk",
-    "price": 13900,
-    "image": "photo-1497215728101-856f4ea42174",
-    "tag": "A FRESH CHAPTER",
-    "description": "A simple writing desk concept for ideas, notebooks and all the things you are working towards.",
-    "size": "Dimensions and finishes confirmed in store",
-    "images": [
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-5",
+    "name": "Upholstered Beds",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore upholstered beds for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 15,
-    "name": "The Alba Sofa",
-    "category": "Living",
-    "type": "Three-seater sofa",
-    "price": 45900,
-    "image": "photo-1493663284031-b7e3aefcae8e",
-    "tag": "THE LIVING EDIT",
-    "description": "A relaxed seating concept with an easy silhouette for everyday conversations.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1493663284031-b7e3aefcae8e",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-6",
+    "name": "Bedside Tables",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore bedside tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 16,
-    "name": "The Cove Sectional",
-    "category": "Living",
-    "type": "Corner sofa",
-    "price": 74900,
-    "image": "photo-1567016432779-094069958ea5",
-    "tag": "THE LIVING EDIT",
-    "description": "A corner seating concept for stretching out and making room for company.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-7",
+    "name": "Dressing Tables",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore dressing tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 17,
-    "name": "The Terra Loveseat",
-    "category": "Living",
-    "type": "Compact sofa",
-    "price": 28900,
-    "image": "photo-1493663284031-b7e3aefcae8e",
-    "tag": "THE LIVING EDIT",
-    "description": "A smaller seating concept to bring comfort to a snug living space.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1493663284031-b7e3aefcae8e",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-8",
+    "name": "Bedroom Wardrobes",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore bedroom wardrobes for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 18,
-    "name": "The Willow Accent Chair",
-    "category": "Living",
-    "type": "Accent chair",
-    "price": 14900,
-    "image": "photo-1592078615290-033ee584e267",
-    "tag": "THE LIVING EDIT",
-    "description": "A sculptural seating idea for a reading nook or a welcoming corner.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1592078615290-033ee584e267",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-9",
+    "name": "Chest of Drawers",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore chest of drawers for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 19,
-    "name": "The Arc Lounge Chair",
-    "category": "Living",
-    "type": "Lounge chair",
-    "price": 22900,
-    "image": "photo-1598300042247-d088f8ab3a91",
-    "tag": "THE LIVING EDIT",
-    "description": "A lounge chair concept with a calm presence and room to unwind.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1598300042247-d088f8ab3a91",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "bedroom-10",
+    "name": "Bedroom Benches",
+    "category": "Bedroom Furniture",
+    "categoryId": "bedroom",
+    "description": "Explore bedroom benches for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 20,
-    "name": "The Orbit Coffee Table",
-    "category": "Living",
-    "type": "Coffee table",
-    "price": 12900,
-    "image": "photo-1533090161767-e6ffed986c88",
-    "tag": "THE LIVING EDIT",
-    "description": "A coffee table concept for books, cups and the little rituals of home.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1533090161767-e6ffed986c88",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-1",
+    "name": "L Shape Kitchen",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore l shape kitchen for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 21,
-    "name": "The Kin Side Table",
-    "category": "Living",
-    "type": "Side table",
-    "price": 6900,
-    "image": "photo-1533090161767-e6ffed986c88",
-    "tag": "THE LIVING EDIT",
-    "description": "A compact companion table concept to keep daily essentials nearby.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1533090161767-e6ffed986c88",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-2",
+    "name": "U Shape Kitchen",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore u shape kitchen for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 22,
-    "name": "The Grove Console",
-    "category": "Living",
-    "type": "Console table",
-    "price": 18900,
-    "image": "photo-1538688423619-a81d3f23454b",
-    "tag": "THE LIVING EDIT",
-    "description": "An entryway console concept for keys, a favourite vase and a warm welcome.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-3",
+    "name": "Straight Kitchen",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore straight kitchen for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 23,
-    "name": "The Line Media Unit",
-    "category": "Living",
-    "type": "TV unit",
-    "price": 24900,
-    "image": "photo-1586023492125-27b2c045efd7",
-    "tag": "THE LIVING EDIT",
-    "description": "A media storage concept to organise the everyday living room.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1586023492125-27b2c045efd7",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-4",
+    "name": "Parallel Kitchen",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore parallel kitchen for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 24,
-    "name": "The Folio Bookcase",
-    "category": "Living",
-    "type": "Bookcase",
-    "price": 19900,
-    "image": "photo-1538688423619-a81d3f23454b",
-    "tag": "THE LIVING EDIT",
-    "description": "A bookcase concept for your growing library and objects with a story.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1567016432779-094069958ea5",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1616486338812-3dadae4b4ace",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-5",
+    "name": "Island Kitchen",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore island kitchen for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 25,
-    "name": "The Dune Bed",
-    "category": "Bedroom",
-    "type": "Upholstered bed",
-    "price": 41900,
-    "image": "photo-1505693416388-ac5ce068fe85",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A soft bedroom centrepiece concept inspired by quiet mornings.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1505693416388-ac5ce068fe85",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-6",
+    "name": "Kitchen Cabinets",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore kitchen cabinets for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 26,
-    "name": "The Cedar Bed",
-    "category": "Bedroom",
-    "type": "Wooden bed concept",
-    "price": 46900,
-    "image": "photo-1505693314120-0d443867891c",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A timber-led bed concept for a warm and grounded bedroom palette.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-7",
+    "name": "Kitchen Shutters",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore kitchen shutters for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 27,
-    "name": "The Cloud Storage Bed",
-    "category": "Bedroom",
-    "type": "Storage bed concept",
-    "price": 52900,
-    "image": "photo-1505693416388-ac5ce068fe85",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A storage bed concept combining a restful look with useful space below.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1505693416388-ac5ce068fe85",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-8",
+    "name": "Tall Units",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore tall units for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 28,
-    "name": "The Nook Single Bed",
-    "category": "Bedroom",
-    "type": "Single bed concept",
-    "price": 23900,
-    "image": "photo-1505693314120-0d443867891c",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A compact sleeping concept for smaller bedrooms and guest spaces.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-9",
+    "name": "Pantry Units",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore pantry units for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 29,
-    "name": "The Dawn Bedside Table",
-    "category": "Bedroom",
-    "type": "Bedside table",
-    "price": 7900,
-    "image": "photo-1533090161767-e6ffed986c88",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A bedside companion concept for a lamp, a book and your nightly essentials.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1533090161767-e6ffed986c88",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "kitchen-10",
+    "name": "Kitchen Accessories",
+    "category": "Modular Kitchen",
+    "categoryId": "kitchen",
+    "description": "Explore kitchen accessories for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 30,
-    "name": "The Pair Bedside Set",
-    "category": "Bedroom",
-    "type": "Bedside table pair",
-    "price": 14900,
-    "image": "photo-1533090161767-e6ffed986c88",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A coordinated bedside table concept to bring balance around your bed.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1533090161767-e6ffed986c88",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-1",
+    "name": "Sliding Door Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore sliding door wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 31,
-    "name": "The Muse Dressing Table",
-    "category": "Bedroom",
-    "type": "Dressing table concept",
-    "price": 21900,
-    "image": "photo-1538688423619-a81d3f23454b",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A dressing corner concept for organising your everyday routine.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-2",
+    "name": "Hinged Door Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore hinged door wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 32,
-    "name": "The Keep Wardrobe",
-    "category": "Bedroom",
-    "type": "Wardrobe concept",
-    "price": 38900,
-    "image": "photo-1505693314120-0d443867891c",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A wardrobe concept to plan around your clothing and storage needs.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-3",
+    "name": "Glass Door Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore glass door wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 33,
-    "name": "The Fold Chest",
-    "category": "Bedroom",
-    "type": "Chest of drawers concept",
-    "price": 18900,
-    "image": "photo-1538688423619-a81d3f23454b",
-    "tag": "THE BEDROOM EDIT",
-    "description": "A drawer storage concept for a bedroom that feels neatly put together.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-4",
+    "name": "Fluted Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore fluted wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 34,
-    "name": "The Pause Bedroom Bench",
-    "category": "Bedroom",
-    "type": "Bedroom bench concept",
-    "price": 11900,
-    "image": "photo-1598300042247-d088f8ab3a91",
-    "tag": "THE BEDROOM EDIT",
-    "description": "An end-of-bed seating concept for a thoughtful finishing touch.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1598300042247-d088f8ab3a91",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1505693314120-0d443867891c",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1611892440504-42a792e24d32",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-5",
+    "name": "Walk-in Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore walk-in wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 35,
-    "name": "The Circle Dining Table",
-    "category": "Dining",
-    "type": "Round dining table concept",
-    "price": 28900,
-    "image": "photo-1533090161767-e6ffed986c88",
-    "tag": "THE DINING EDIT",
-    "description": "A round-table concept for easy conversation in a compact dining area.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1533090161767-e6ffed986c88",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-6",
+    "name": "Loft Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore loft wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 36,
-    "name": "The Feast Dining Table",
-    "category": "Dining",
-    "type": "Family dining table concept",
-    "price": 36900,
-    "image": "photo-1538688423619-a81d3f23454b",
-    "tag": "THE DINING EDIT",
-    "description": "A generous dining table concept for family meals and festive gatherings.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-7",
+    "name": "Mirror Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore mirror wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 37,
-    "name": "The Hearth Dining Set",
-    "category": "Dining",
-    "type": "Four-seat dining concept",
-    "price": 42900,
-    "image": "photo-1586023492125-27b2c045efd7",
-    "tag": "THE DINING EDIT",
-    "description": "A four-seat dining concept for daily meals and cosy gatherings.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1586023492125-27b2c045efd7",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-8",
+    "name": "Open Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore open wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 38,
-    "name": "The Banquet Dining Set",
-    "category": "Dining",
-    "type": "Six-seat dining concept",
-    "price": 68900,
-    "image": "photo-1538688423619-a81d3f23454b",
-    "tag": "THE DINING EDIT",
-    "description": "A larger dining concept for shared meals and long conversations.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "wardrobes-9",
+    "name": "Customised Wardrobe",
+    "category": "Modular Wardrobes",
+    "categoryId": "wardrobes",
+    "description": "Explore customised wardrobe for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 39,
-    "name": "The Curve Dining Chair",
-    "category": "Dining",
-    "type": "Dining chair concept",
-    "price": 6900,
-    "image": "photo-1592078615290-033ee584e267",
-    "tag": "THE DINING EDIT",
-    "description": "A shaped chair concept to pair with your preferred dining table.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1592078615290-033ee584e267",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "dining-1",
+    "name": "4, 6 and 8 Seater Dining Sets",
+    "category": "Dining Room Furniture",
+    "categoryId": "dining",
+    "description": "Explore 4, 6 and 8 seater dining sets for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 40,
-    "name": "The Reed Dining Chair",
-    "category": "Dining",
-    "type": "Dining chair concept",
-    "price": 8500,
-    "image": "photo-1598300042247-d088f8ab3a91",
-    "tag": "THE DINING EDIT",
-    "description": "A relaxed seating concept for a dining space with natural character.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1598300042247-d088f8ab3a91",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "dining-2",
+    "name": "Dining Tables",
+    "category": "Dining Room Furniture",
+    "categoryId": "dining",
+    "description": "Explore dining tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 41,
-    "name": "The Together Bench",
-    "category": "Dining",
-    "type": "Dining bench concept",
-    "price": 12900,
-    "image": "photo-1533090161767-e6ffed986c88",
-    "tag": "THE DINING EDIT",
-    "description": "A shared seating concept for a flexible, informal dining arrangement.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1533090161767-e6ffed986c88",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "dining-3",
+    "name": "Dining Chairs",
+    "category": "Dining Room Furniture",
+    "categoryId": "dining",
+    "description": "Explore dining chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 42,
-    "name": "The Serve Sideboard",
-    "category": "Dining",
-    "type": "Dining sideboard concept",
-    "price": 29900,
-    "image": "photo-1538688423619-a81d3f23454b",
-    "tag": "THE DINING EDIT",
-    "description": "A sideboard concept to organise tableware and set out your favourite objects.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1617806118233-18e1de247200",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "dining-4",
+    "name": "Bar Cabinets",
+    "category": "Dining Room Furniture",
+    "categoryId": "dining",
+    "description": "Explore bar cabinets for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 43,
-    "name": "The Studio Desk",
-    "category": "Workspace",
-    "type": "Writing desk",
-    "price": 17900,
-    "image": "photo-1518455027359-f3f8164ba6bd",
-    "tag": "THE WORKSPACE EDIT",
-    "description": "A dedicated desk concept with room for your next idea.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1518455027359-f3f8164ba6bd",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "dining-5",
+    "name": "Crockery Units",
+    "category": "Dining Room Furniture",
+    "categoryId": "dining",
+    "description": "Explore crockery units for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 44,
-    "name": "The Compact Study Table",
-    "category": "Workspace",
-    "type": "Compact study desk",
-    "price": 10900,
-    "image": "photo-1518455027359-f3f8164ba6bd",
-    "tag": "THE WORKSPACE EDIT",
-    "description": "A smaller study concept for focused work in a compact space.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1518455027359-f3f8164ba6bd",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "dining-6",
+    "name": "Buffet Cabinets",
+    "category": "Dining Room Furniture",
+    "categoryId": "dining",
+    "description": "Explore buffet cabinets for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 45,
-    "name": "The Maker Work Table",
-    "category": "Workspace",
-    "type": "Work table concept",
-    "price": 22900,
-    "image": "photo-1533090161767-e6ffed986c88",
-    "tag": "THE WORKSPACE EDIT",
-    "description": "A generous work surface concept for making, planning and creating.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1533090161767-e6ffed986c88",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1518455027359-f3f8164ba6bd",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "office-1",
+    "name": "Office Tables",
+    "category": "Office & Study Furniture",
+    "categoryId": "office",
+    "description": "Explore office tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 46,
-    "name": "The Task Chair",
-    "category": "Workspace",
-    "type": "Desk chair concept",
-    "price": 9900,
-    "image": "photo-1592078615290-033ee584e267",
-    "tag": "THE WORKSPACE EDIT",
-    "description": "A desk seating concept to discuss alongside your workspace requirements.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1592078615290-033ee584e267",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1518455027359-f3f8164ba6bd",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "office-2",
+    "name": "Executive Desks",
+    "category": "Office & Study Furniture",
+    "categoryId": "office",
+    "description": "Explore executive desks for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 47,
-    "name": "The Focus Chair",
-    "category": "Workspace",
-    "type": "Work chair concept",
-    "price": 13900,
-    "image": "photo-1598300042247-d088f8ab3a91",
-    "tag": "THE WORKSPACE EDIT",
-    "description": "A work chair concept for building a considered home-office corner.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1598300042247-d088f8ab3a91",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1518455027359-f3f8164ba6bd",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "office-3",
+    "name": "Office Chairs",
+    "category": "Office & Study Furniture",
+    "categoryId": "office",
+    "description": "Explore office chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 48,
-    "name": "The Archive Cabinet",
-    "category": "Workspace",
-    "type": "Storage cabinet concept",
-    "price": 16900,
-    "image": "photo-1538688423619-a81d3f23454b",
-    "tag": "THE WORKSPACE EDIT",
-    "description": "A workspace storage concept for files, supplies and daily essentials.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1538688423619-a81d3f23454b",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1518455027359-f3f8164ba6bd",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "office-4",
+    "name": "Study Tables",
+    "category": "Office & Study Furniture",
+    "categoryId": "office",
+    "description": "Explore study tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 49,
-    "name": "The Chapter Shelf",
-    "category": "Workspace",
-    "type": "Study bookshelf concept",
-    "price": 11900,
-    "image": "photo-1586023492125-27b2c045efd7",
-    "tag": "THE WORKSPACE EDIT",
-    "description": "A shelving concept to keep books and reference materials close to hand.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1586023492125-27b2c045efd7",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1518455027359-f3f8164ba6bd",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "office-5",
+    "name": "Bookshelves",
+    "category": "Office & Study Furniture",
+    "categoryId": "office",
+    "description": "Explore bookshelves for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   },
   {
-    "id": 50,
-    "name": "The Shared Studio Set",
-    "category": "Workspace",
-    "type": "Workspace collection",
-    "price": 34900,
-    "image": "photo-1518455027359-f3f8164ba6bd",
-    "tag": "THE WORKSPACE EDIT",
-    "description": "A coordinated workspace concept to plan around your room and working style.",
-    "size": "Size, materials and configuration to be confirmed with the store",
-    "images": [
-      {
-        "image": "photo-1518455027359-f3f8164ba6bd",
-        "label": "Design reference"
-      },
-      {
-        "image": "photo-1519947486511-46149fa0a254",
-        "label": "Style inspiration"
-      },
-      {
-        "image": "photo-1497215728101-856f4ea42174",
-        "label": "Room inspiration"
-      }
-    ]
+    "id": "office-6",
+    "name": "Office Storage Cabinets",
+    "category": "Office & Study Furniture",
+    "categoryId": "office",
+    "description": "Explore office storage cabinets for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "office-7",
+    "name": "Reception Desks",
+    "category": "Office & Study Furniture",
+    "categoryId": "office",
+    "description": "Explore reception desks for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "office-8",
+    "name": "Conference Tables",
+    "category": "Office & Study Furniture",
+    "categoryId": "office",
+    "description": "Explore conference tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "seating-1",
+    "name": "Accent Chairs",
+    "category": "Chairs & Seating",
+    "categoryId": "seating",
+    "description": "Explore accent chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "seating-2",
+    "name": "Lounge Chairs",
+    "category": "Chairs & Seating",
+    "categoryId": "seating",
+    "description": "Explore lounge chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "seating-3",
+    "name": "Rocking Chairs",
+    "category": "Chairs & Seating",
+    "categoryId": "seating",
+    "description": "Explore rocking chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "seating-4",
+    "name": "Rattan Cane Chairs",
+    "category": "Chairs & Seating",
+    "categoryId": "seating",
+    "description": "Explore rattan cane chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "seating-5",
+    "name": "Bar Stools",
+    "category": "Chairs & Seating",
+    "categoryId": "seating",
+    "description": "Explore bar stools for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "seating-6",
+    "name": "Cafe Chairs",
+    "category": "Chairs & Seating",
+    "categoryId": "seating",
+    "description": "Explore cafe chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "seating-7",
+    "name": "Wooden Chairs",
+    "category": "Chairs & Seating",
+    "categoryId": "seating",
+    "description": "Explore wooden chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "seating-8",
+    "name": "Dining Chairs",
+    "category": "Chairs & Seating",
+    "categoryId": "seating",
+    "description": "Explore dining chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "interiors-1",
+    "name": "Wall Panelling",
+    "category": "Interior Solutions",
+    "categoryId": "interiors",
+    "description": "Explore wall panelling for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "interiors-2",
+    "name": "Wooden Louvers",
+    "category": "Interior Solutions",
+    "categoryId": "interiors",
+    "description": "Explore wooden louvers for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "interiors-3",
+    "name": "Decorative Partitions",
+    "category": "Interior Solutions",
+    "categoryId": "interiors",
+    "description": "Explore decorative partitions for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "interiors-4",
+    "name": "False Ceiling",
+    "category": "Interior Solutions",
+    "categoryId": "interiors",
+    "description": "Explore false ceiling for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "interiors-5",
+    "name": "Mandir Units",
+    "category": "Interior Solutions",
+    "categoryId": "interiors",
+    "description": "Explore mandir units for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "interiors-6",
+    "name": "Shoe Cabinets",
+    "category": "Interior Solutions",
+    "categoryId": "interiors",
+    "description": "Explore shoe cabinets for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "interiors-7",
+    "name": "Custom Furniture",
+    "category": "Interior Solutions",
+    "categoryId": "interiors",
+    "description": "Explore custom furniture for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "interiors-8",
+    "name": "Complete Home Interiors",
+    "category": "Interior Solutions",
+    "categoryId": "interiors",
+    "description": "Explore complete home interiors for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "kids-1",
+    "name": "Bunk Beds",
+    "category": "Kids Furniture",
+    "categoryId": "kids",
+    "description": "Explore bunk beds for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "kids-2",
+    "name": "Kids Beds",
+    "category": "Kids Furniture",
+    "categoryId": "kids",
+    "description": "Explore kids beds for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "kids-3",
+    "name": "Study Tables",
+    "category": "Kids Furniture",
+    "categoryId": "kids",
+    "description": "Explore study tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "outdoor-1",
+    "name": "Garden Chairs",
+    "category": "Outdoor Furniture",
+    "categoryId": "outdoor",
+    "description": "Explore garden chairs for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "outdoor-2",
+    "name": "Patio Sets",
+    "category": "Outdoor Furniture",
+    "categoryId": "outdoor",
+    "description": "Explore patio sets for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "outdoor-3",
+    "name": "Swings",
+    "category": "Outdoor Furniture",
+    "categoryId": "outdoor",
+    "description": "Explore swings for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "bedding-1",
+    "name": "Mattresses",
+    "category": "Mattress & Bedding",
+    "categoryId": "bedding",
+    "description": "Explore mattresses for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "bedding-2",
+    "name": "Pillows",
+    "category": "Mattress & Bedding",
+    "categoryId": "bedding",
+    "description": "Explore pillows for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "bedding-3",
+    "name": "Bed Accessories",
+    "category": "Mattress & Bedding",
+    "categoryId": "bedding",
+    "description": "Explore bed accessories for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "decor-1",
+    "name": "Mirrors",
+    "category": "Home Decor",
+    "categoryId": "decor",
+    "description": "Explore mirrors for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "decor-2",
+    "name": "Wall Shelves",
+    "category": "Home Decor",
+    "categoryId": "decor",
+    "description": "Explore wall shelves for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "decor-3",
+    "name": "Decorative Items",
+    "category": "Home Decor",
+    "categoryId": "decor",
+    "description": "Explore decorative items for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "commercial-1",
+    "name": "Restaurant Tables",
+    "category": "Commercial Furniture",
+    "categoryId": "commercial",
+    "description": "Explore restaurant tables for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "commercial-2",
+    "name": "Cafe Furniture",
+    "category": "Commercial Furniture",
+    "categoryId": "commercial",
+    "description": "Explore cafe furniture for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
+  },
+  {
+    "id": "commercial-3",
+    "name": "Hotel Furniture",
+    "category": "Commercial Furniture",
+    "categoryId": "commercial",
+    "description": "Explore hotel furniture for your space. Share your measurements, preferred materials and finish to discuss a suitable design with Mangalam Furniture.",
+    "price": null,
+    "dimensions": null,
+    "material": null,
+    "finish": null,
+    "colours": [],
+    "images": [],
+    "customisation": null
   }
 ]

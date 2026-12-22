@@ -4,7 +4,7 @@ const customerAuth = require('../lib/customer-auth');
 const adminApi = require('../lib/admin-api');
 const studioApi = require('../lib/studio-api');
 const customBrief = require('../lib/custom-brief');
-const payments = require('../lib/payments');
+// Enquiry catalogue: legacy payments are not routed.
 
 module.exports = async (req, res) => {
   const pathname = new URL(req.url, 'http://localhost').pathname;
@@ -26,7 +26,7 @@ module.exports = async (req, res) => {
     return customBrief(req, res, auth);
   }
 
-  if (pathname.startsWith('/api/payments/')) return payments(req, res);
+  if (pathname.startsWith('/api/payments/')) return sendJson(res, 409, { error: 'Quote requests only. Confirm a written quote with the showroom.' });
 
   return sendJson(res, 404, { error: 'Not found' });
 };

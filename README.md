@@ -1,7 +1,7 @@
-# Manglam Furniture
+# Mangalam Furniture catalogue refresh
 
-A responsive furniture showroom website built with plain HTML, CSS and JavaScript. Open index.html in a browser, or serve this directory with any static web server.
+Start with [START-HERE-ANTIGRAVITY.md](START-HERE-ANTIGRAVITY.md).
 
-Features include room and category browsing, live search, price sorting, product dialogs, persistent favourites, a shopping bag with quantity controls, and downloadable selections. No build step is required.
+Run `npm run preview` for the dependency-free catalogue preview at http://localhost:3002. The custom studio and admin integrations require `npm ci`, configured `.env` and `npm start`.
 
-The supplied storefront photograph is used with a custom Manglam wordmark. Google Fonts and Unsplash photographs require internet access. Product names, prices, dimensions and photographs are illustrative and must be replaced or approved before launch. The site explicitly identifies the catalogue as illustrative. Store address, telephone, opening hours, stock, checkout and delivery integrations have not been supplied. No orders or payments are submitted by this website.
+See [AUDIT.md](AUDIT.md) for the website review, changes, validation and content still needed.

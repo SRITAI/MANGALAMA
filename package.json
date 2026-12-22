@@ -5,7 +5,10 @@
   "type": "commonjs",
   "description": "Manglam Furniture storefront, custom design studio, and CRM backed by Supabase on Vercel",
   "scripts": {
-    "start": "node server.cjs"
+    "start": "node server.cjs",
+    "preview": "node preview.cjs",
+    "catalogue:sync": "node sync-catalogue.cjs",
+    "check": "node --check mangalam-press.js && node --check catalogue-app.js && node --check preview.cjs && node --check server.cjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.120.1"
