@@ -1,7 +1,7 @@
 try{process.loadEnvFile(require('path').join(__dirname,'.env'))}catch(error){if(error.code!=='ENOENT')throw error}
 const http=require('http'),fs=require('fs'),path=require('path');
 const root=__dirname;
-const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.png':'image/png','.mp4':'video/mp4','.jpg':'image/jpeg','.ttf':'font/ttf','.json':'application/json','.pdf':'application/pdf'};
+const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.png':'image/png','.mp4':'video/mp4','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.ttf':'font/ttf','.json':'application/json','.pdf':'application/pdf'};
 const apiRouter=require('./api/index.js');
 const {getSupabaseConfig}=require('./lib/supabase');
 const {resolveProvider}=require('./lib/studio-api');
@@ -9,7 +9,7 @@ const handler=(req,res)=>{
  if(req.url.startsWith('/api/')){Promise.resolve(apiRouter(req,res)).catch(err=>{console.error(err);if(!res.headersSent){res.writeHead(500,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Server error'}))}});return;}
  if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end()}
  if(req.url==='/favicon.ico'){res.writeHead(204);return res.end()}
- if(!/^\/(?:$|\?|index\.html(?:\?|$)|product\.html(?:\?|$)|checkout\.html(?:\?|$)|customise\.html(?:\?|$)|admin\.html(?:\?|$)|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/|assets\/[a-zA-Z0-9_-]+\.(?:jpg|png|ttf)$|SOURCE-CATALOGUE\.pdf$)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
+ if(!/^\/(?:$|\?|index\.html(?:\?|$)|factory\.html(?:\?|$)|about\.html(?:\?|$)|category\.html(?:\?|$)|product\.html(?:\?|$)|checkout\.html(?:\?|$)|customise\.html(?:\?|$)|admin\.html(?:\?|$)|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/|assets\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|ttf)$|SOURCE-CATALOGUE\.pdf$)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
 
  let file;try{let url=decodeURIComponent(new URL(req.url,'http://localhost').pathname);file=path.resolve(root,'.'+(url==='/'?'/index.html':url));}catch{res.writeHead(400);return res.end()}
  if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end()}

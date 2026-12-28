@@ -1,0 +1,818 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "living",
+      "name": "Living Room Furniture",
+      "description": "Statement sofas, sectional lounges and living room suites built to your size and upholstery."
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom Furniture",
+      "description": "Solid wood beds, upholstered headboards and coordinated bedroom storage."
+    },
+    {
+      "id": "kitchen",
+      "name": "Modular Kitchen",
+      "description": "L-shape, U-shape, parallel and island modular kitchens tailored to your floor plan."
+    },
+    {
+      "id": "wardrobes",
+      "name": "Modular Wardrobes",
+      "description": "Sliding, hinged, fluted and walk-in wardrobes finished floor to ceiling."
+    },
+    {
+      "id": "dining",
+      "name": "Dining Room",
+      "description": "Solid teak, marble-top and compact dining sets built for daily gatherings."
+    },
+    {
+      "id": "office",
+      "name": "Office & Study",
+      "description": "Executive desks, home studio workstations and focused study setups."
+    },
+    {
+      "id": "seating",
+      "name": "Chairs & Seating",
+      "description": "Accent armchairs, lounge seating, dining chairs and commercial cafe seating."
+    },
+    {
+      "id": "interiors",
+      "name": "Interior Solutions",
+      "description": "Feature wall panelling, wooden louvers, TV units and false ceiling execution."
+    }
+  ],
+  "products": [
+    {
+      "id": "living-1",
+      "categoryId": "living",
+      "title": "Forest Velvet Sofa Set",
+      "price": 42900,
+      "photo": "assets/prod-sofa-forest-1.jpg",
+      "images": [
+        "assets/prod-sofa-forest-1.jpg",
+        "assets/prod-sofa-forest-2.jpg",
+        "assets/prod-sofa-forest-3.jpg",
+        "assets/prod-sofa-forest-4.jpg"
+      ],
+      "note": "2, 3 & 5-seater options · Custom fabrics",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "living-2",
+      "categoryId": "living",
+      "title": "Curved Olive L-Shape Sofa",
+      "price": 58500,
+      "photo": "assets/cat-living-1.jpg",
+      "images": [
+        "assets/cat-living-1.jpg"
+      ],
+      "note": "Organic modular seating · Custom size",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "living-3",
+      "categoryId": "living",
+      "title": "Classic Tufted Sofa",
+      "price": 36900,
+      "photo": "assets/cat-living-3.jpg",
+      "images": [
+        "assets/cat-living-3.jpg"
+      ],
+      "note": "Plush buttoned back · Multiple shades",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "living-4",
+      "categoryId": "living",
+      "title": "Mustard Teak Frame Sofa",
+      "price": 44500,
+      "photo": "assets/workshop-mustard.jpg",
+      "images": [
+        "assets/workshop-mustard.jpg"
+      ],
+      "note": "Solid teak joinery · Velvet upholstery",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "living-5",
+      "categoryId": "living",
+      "title": "Complete Living Room Suite",
+      "price": 89000,
+      "photo": "assets/cat-living-4.jpg",
+      "images": [
+        "assets/cat-living-4.jpg"
+      ],
+      "note": "Coordinated sofa, chairs & centre table",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "bedroom-1",
+      "categoryId": "bedroom",
+      "title": "Fluted Teak King Bed",
+      "price": 54900,
+      "photo": "assets/cat-bedroom-1.jpg",
+      "images": [
+        "assets/cat-bedroom-1.jpg"
+      ],
+      "note": "Wide wood headboard & floating side units",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "bedroom-2",
+      "categoryId": "bedroom",
+      "title": "Solid Wood Queen Bed",
+      "price": 41500,
+      "photo": "assets/cat-bedroom-2.jpg",
+      "images": [
+        "assets/cat-bedroom-2.jpg"
+      ],
+      "note": "Warm timber platform · Custom storage",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "bedroom-3",
+      "categoryId": "bedroom",
+      "title": "Arched Upholstered Bed",
+      "price": 48900,
+      "photo": "assets/cat-bedroom-3.jpg",
+      "images": [
+        "assets/cat-bedroom-3.jpg"
+      ],
+      "note": "Soft fabric headboard · Classic curve",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "bedroom-4",
+      "categoryId": "bedroom",
+      "title": "Tufted Storage Bed & Bench",
+      "price": 52000,
+      "photo": "assets/cat-bedroom-4.jpg",
+      "images": [
+        "assets/cat-bedroom-4.jpg"
+      ],
+      "note": "Box/hydraulic storage options available",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "bedroom-5",
+      "categoryId": "bedroom",
+      "title": "Panelled Platform Bed Set",
+      "price": 46500,
+      "photo": "assets/cat-bedding-1.jpg",
+      "images": [
+        "assets/cat-bedding-1.jpg"
+      ],
+      "note": "Minimal low frame with wall panelling",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "kitchen-1",
+      "categoryId": "kitchen",
+      "title": "Sage L-Shape Kitchen",
+      "price": 145000,
+      "photo": "assets/cat-kitchen-1.jpg",
+      "images": [
+        "assets/cat-kitchen-1.jpg"
+      ],
+      "note": "Open shelving & matte cabinetry",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "kitchen-2",
+      "categoryId": "kitchen",
+      "title": "White U-Shape Kitchen",
+      "price": 185000,
+      "photo": "assets/cat-kitchen-2.jpg",
+      "images": [
+        "assets/cat-kitchen-2.jpg"
+      ],
+      "note": "High-utility wrap-around layout",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "kitchen-3",
+      "categoryId": "kitchen",
+      "title": "Bright Island Kitchen",
+      "price": 225000,
+      "photo": "assets/cat-kitchen-3.jpg",
+      "images": [
+        "assets/cat-kitchen-3.jpg"
+      ],
+      "note": "Central prep island & tall pantry",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "kitchen-4",
+      "categoryId": "kitchen",
+      "title": "Charcoal Parallel Kitchen",
+      "price": 168000,
+      "photo": "assets/cat-kitchen-4.jpg",
+      "images": [
+        "assets/cat-kitchen-4.jpg"
+      ],
+      "note": "Gloss shutters & marble counter pairing",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "kitchen-5",
+      "categoryId": "kitchen",
+      "title": "Custom Island Kitchen Plan",
+      "price": 195000,
+      "photo": "assets/cutout-service-interiors.png",
+      "images": [
+        "assets/cutout-service-interiors.png"
+      ],
+      "note": "Oak flutes, sage shutters & blueprint plan",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": true,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "wardrobes-1",
+      "categoryId": "wardrobes",
+      "title": "Hinged Ivory Wardrobe",
+      "price": 68000,
+      "photo": "assets/cat-wardrobes-1.jpg",
+      "images": [
+        "assets/cat-wardrobes-1.jpg"
+      ],
+      "note": "Floor-to-ceiling with wooden handles",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "wardrobes-2",
+      "categoryId": "wardrobes",
+      "title": "Walk-in Closet Layout",
+      "price": 135000,
+      "photo": "assets/cat-wardrobes-2.jpg",
+      "images": [
+        "assets/cat-wardrobes-2.jpg"
+      ],
+      "note": "Open rails, drawers & custom lighting",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "wardrobes-3",
+      "categoryId": "wardrobes",
+      "title": "Sliding Door Wardrobe",
+      "price": 79500,
+      "photo": "assets/cat-wardrobes-3.jpg",
+      "images": [
+        "assets/cat-wardrobes-3.jpg"
+      ],
+      "note": "Space-saving tracks · Custom interiors",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "wardrobes-4",
+      "categoryId": "wardrobes",
+      "title": "Fluted Timber Wardrobe",
+      "price": 74900,
+      "photo": "assets/cat-wardrobes-4.jpg",
+      "images": [
+        "assets/cat-wardrobes-4.jpg"
+      ],
+      "note": "Warm vertical grain · Soft-close hinges",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "wardrobes-5",
+      "categoryId": "wardrobes",
+      "title": "Wardrobe & Bench Set",
+      "price": 56000,
+      "photo": "assets/cat-kids-1.jpg",
+      "images": [
+        "assets/cat-kids-1.jpg"
+      ],
+      "note": "Two-tone shutters with storage bench",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dining-1",
+      "categoryId": "dining",
+      "title": "6-Seater Teak & Cane Set",
+      "price": 49900,
+      "photo": "assets/cat-dining-1.jpg",
+      "images": [
+        "assets/cat-dining-1.jpg"
+      ],
+      "note": "Sculpted pedestal base · Woven chairs",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "dining-2",
+      "categoryId": "dining",
+      "title": "8-Seater Velvet Dining",
+      "price": 72500,
+      "photo": "assets/cat-dining-2.jpg",
+      "images": [
+        "assets/cat-dining-2.jpg"
+      ],
+      "note": "Statement marble top & emerald chairs",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dining-3",
+      "categoryId": "dining",
+      "title": "Round Dining Table Set",
+      "price": 42000,
+      "photo": "assets/cat-dining-3.jpg",
+      "images": [
+        "assets/cat-dining-3.jpg"
+      ],
+      "note": "Intimate curved seating for 4 to 6",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dining-4",
+      "categoryId": "dining",
+      "title": "Dining & Crockery Cabinet",
+      "price": 61500,
+      "photo": "assets/cat-dining-4.jpg",
+      "images": [
+        "assets/cat-dining-4.jpg"
+      ],
+      "note": "Coordinated dining chairs & sideboard",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "dining-5",
+      "categoryId": "dining",
+      "title": "Cafe & Bistro Dining Set",
+      "price": 34900,
+      "photo": "assets/cat-commercial-2.jpg",
+      "images": [
+        "assets/cat-commercial-2.jpg"
+      ],
+      "note": "Commercial-ready solid timber & steel",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "office-1",
+      "categoryId": "office",
+      "title": "Solid Walnut Executive Desk",
+      "price": 28900,
+      "photo": "assets/cat-office-1.jpg",
+      "images": [
+        "assets/cat-office-1.jpg"
+      ],
+      "note": "Hand-finished desk with curved chair",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "office-2",
+      "categoryId": "office",
+      "title": "Home Studio Workstation",
+      "price": 36500,
+      "photo": "assets/cat-office-2.jpg",
+      "images": [
+        "assets/cat-office-2.jpg"
+      ],
+      "note": "Wide dual-screen setup & open shelving",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "office-3",
+      "categoryId": "office",
+      "title": "Modern Study Table",
+      "price": 14900,
+      "photo": "assets/cat-office-3.jpg",
+      "images": [
+        "assets/cat-office-3.jpg"
+      ],
+      "note": "Clean trestle frame · Compact rooms",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "office-4",
+      "categoryId": "office",
+      "title": "Conference & Window Desk",
+      "price": 64000,
+      "photo": "assets/cat-office-4.jpg",
+      "images": [
+        "assets/cat-office-4.jpg"
+      ],
+      "note": "Long span office table · Custom wiring",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "office-5",
+      "categoryId": "office",
+      "title": "Minimal Study Corner",
+      "price": 16500,
+      "photo": "assets/cat-decor-4.jpg",
+      "images": [
+        "assets/cat-decor-4.jpg"
+      ],
+      "note": "Light matte finish for focused workspaces",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "seating-1",
+      "categoryId": "seating",
+      "title": "Boucle & Leather Accent Chair",
+      "price": 16900,
+      "photo": "assets/cat-seating-1.jpg",
+      "images": [
+        "assets/cat-seating-1.jpg"
+      ],
+      "note": "Architectural curved arm · Statement piece",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "seating-2",
+      "categoryId": "seating",
+      "title": "Tufted Ivory Lounge Chair",
+      "price": 19500,
+      "photo": "assets/cat-seating-2.jpg",
+      "images": [
+        "assets/cat-seating-2.jpg"
+      ],
+      "note": "Soft buttoned shell · Classic silhouette",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "seating-3",
+      "categoryId": "seating",
+      "title": "Mustard Reading Chair",
+      "price": 14500,
+      "photo": "assets/cat-seating-3.jpg",
+      "images": [
+        "assets/cat-seating-3.jpg"
+      ],
+      "note": "Bold yellow upholstery · Corner accent",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "seating-4",
+      "categoryId": "seating",
+      "title": "Wood & Fabric Dining Chair",
+      "price": 7900,
+      "photo": "assets/cat-seating-4.jpg",
+      "images": [
+        "assets/cat-seating-4.jpg"
+      ],
+      "note": "Ergonomic winged back · Custom fabric",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "seating-5",
+      "categoryId": "seating",
+      "title": "Bistro & Cafe Seating",
+      "price": 6500,
+      "photo": "assets/cat-commercial-4.jpg",
+      "images": [
+        "assets/cat-commercial-4.jpg"
+      ],
+      "note": "Durable curved-back cafe chairs",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "interiors-1",
+      "categoryId": "interiors",
+      "title": "Feature Wall Panelling",
+      "price": 48000,
+      "photo": "assets/cat-interiors-1.jpg",
+      "images": [
+        "assets/cat-interiors-1.jpg"
+      ],
+      "note": "Fluted timber & stone-look TV backdrop",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": true
+    },
+    {
+      "id": "interiors-2",
+      "categoryId": "interiors",
+      "title": "Wooden Louver Wall",
+      "price": 54500,
+      "photo": "assets/cat-interiors-2.jpg",
+      "images": [
+        "assets/cat-interiors-2.jpg"
+      ],
+      "note": "Full-height vertical slats & arch niche",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "interiors-3",
+      "categoryId": "interiors",
+      "title": "TV & Display Showcase",
+      "price": 39900,
+      "photo": "assets/cat-interiors-3.jpg",
+      "images": [
+        "assets/cat-interiors-3.jpg"
+      ],
+      "note": "Backlit shelving & concealed storage",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "interiors-4",
+      "categoryId": "interiors",
+      "title": "False Ceiling & Cove Lights",
+      "price": 62000,
+      "photo": "assets/cat-interiors-4.jpg",
+      "images": [
+        "assets/cat-interiors-4.jpg"
+      ],
+      "note": "Coordinated ceiling & living finishes",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    },
+    {
+      "id": "interiors-5",
+      "categoryId": "interiors",
+      "title": "Backlit Mirror Feature Wall",
+      "price": 29500,
+      "photo": "assets/cat-decor-3.jpg",
+      "images": [
+        "assets/cat-decor-3.jpg"
+      ],
+      "note": "Warm architectural glow & custom paneling",
+      "description": "",
+      "material": "",
+      "finish": "",
+      "dimensions": "",
+      "stockStatus": "Made to order",
+      "isCutout": false,
+      "visible": true,
+      "featured": false
+    }
+  ],
+  "settings": {
+    "whatsappNumber": "",
+    "phone": "",
+    "email": "",
+    "address": "Shamli, Uttar Pradesh",
+    "hours": "",
+    "announcement": ""
+  }
+}

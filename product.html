@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f6c424">
+  <link rel="icon" type="image/png" href="assets/mangalam-favicon.png">
   <meta name="description" content="Product details and quote request for Mangalam Furniture, Shamli.">
   <title>Product details | The Mangalam Home Edit</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,33 +17,37 @@
 
   <header class="press-header">
     <div class="wrap press-header-inner">
-      <a class="masthead-brand" href="index.html" aria-label="The Mangalam Home Edit — Home">
-        <span class="masthead-tag">THE<br>HOME<br>EDIT</span>
-        <span class="masthead-word">
-          <strong>MANGALAM</strong>
-          <small>FURNITURE &amp; INTERIORS</small>
-        </span>
+      <a class="masthead-brand masthead-brand--open" href="index.html" aria-label="Mangalam Furnitures — Home">
+        <img class="header-logo-img" src="assets/mangalam-logo-a-header.png" alt="Mangalam Furnitures" width="160" height="56">
       </a>
 
       <nav class="press-nav" id="mainNav" aria-label="Main navigation">
         <a class="is-highlight" href="index.html#collection">Catalogue</a>
         <a href="index.html#categories">Categories</a>
-        <a href="index.html#workshop">Workshop</a>
         <a href="index.html#services">Services</a>
         <a href="index.html#faq">FAQs</a>
-        <a href="index.html#visit">Visit us</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
 
       <div class="header-tools">
-        <a class="btn-ticket" href="index.html#visit" aria-label="Visit showroom ticket">
-          <span class="t-top">MF-001 · SHAMLI</span>
-          <span class="t-main">VISIT SHOWROOM</span>
-          <span class="t-bar" aria-hidden="true"></span>
-        </a>
-        <button type="button" class="btn-riveted" data-quote="Furniture or interior project">
-          <span class="dot" aria-hidden="true"></span>
-          <span>Get a quote ↗</span>
+        <button type="button" class="header-action-btn header-auth-btn" data-open-auth aria-label="Sign in to your Mangalam account">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="8.2" r="3.6" fill="none" stroke="currentColor" stroke-width="2.1"/>
+            <path d="M4.8 19.5c1.5-3.4 4.1-5.1 7.2-5.1s5.7 1.7 7.2 5.1" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          </svg>
+          <span class="header-action-label" data-auth-label>Sign in</span>
         </button>
+
+        <button type="button" class="header-action-btn header-cart-btn" data-open-cart aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12zM6 6L5 3H2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="9.5" cy="19.5" r="1.4" fill="currentColor"/>
+            <circle cx="17.5" cy="19.5" r="1.4" fill="currentColor"/>
+          </svg>
+          <span class="header-action-label">Cart</span>
+          <b class="header-cart-badge" data-cart-count>0</b>
+        </button>
+
         <button type="button" class="mobile-menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Open navigation">
           Menu ☰
         </button>
@@ -71,7 +76,10 @@
 
   <dialog id="quoteDialog" aria-labelledby="quoteTitle">
     <button type="button" class="dialog-close" aria-label="Close quote request">×</button>
-    <p class="eyebrow">Let’s plan your space</p>
+    <div class="quote-dialog-brand">
+      <img src="assets/mangalam-crest-a.png" alt="" width="48" height="41">
+      <p class="eyebrow">Let’s plan your space</p>
+    </div>
     <h2 id="quoteTitle">Prepare your quote request</h2>
     <form id="quoteForm">
       <label>Product or project

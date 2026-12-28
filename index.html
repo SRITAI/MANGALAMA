@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f6c424">
-  <meta name="description" content="Explore furniture, modular kitchens, wardrobes and complete interior solutions at Mangalam Furniture, Shamli. Browse 83 product types and request a custom quote.">
+  <link rel="icon" type="image/png" href="assets/mangalam-favicon.png">
+  <meta name="description" content="Explore furniture, modular kitchens, wardrobes and complete interior solutions at Mangalam Furniture, Shamli. Browse 40 curated designs across 8 categories — 5 views each — and request a custom quote.">
   <title>The Mangalam Home Edit — Mangalam Furniture, Shamli</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,29 +18,36 @@
   <!-- STICKY NEWSPAPER MASTHEAD -->
   <header class="press-header">
     <div class="wrap press-header-inner">
-      <a class="masthead-brand" href="index.html" aria-label="The Mangalam Home Edit — Home">
-        <span class="masthead-tag">THE<br>HOME<br>EDIT</span>
-        <span class="masthead-word">
-          <strong>MANGALAM</strong>
-          <small>FURNITURE &amp; INTERIORS</small>
-        </span>
+      <a class="masthead-brand masthead-brand--open" href="index.html" aria-label="Mangalam Furnitures — Home">
+        <img class="header-logo-img" src="assets/mangalam-logo-a-header.png" alt="Mangalam Furnitures" width="160" height="56">
       </a>
 
       <nav class="press-nav" id="mainNav" aria-label="Main navigation">
         <a class="is-highlight" href="#collection">Catalogue</a>
         <a href="#categories">Categories</a>
-        <a href="#workshop">Workshop</a>
         <a href="#services">Services</a>
         <a href="#faq">FAQs</a>
-        <a href="#visit">Visit us</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="header-tools">
-        <a class="btn-ticket" href="#visit" aria-label="Visit showroom ticket">
-          <span class="t-top">MF-001 · SHAMLI</span>
-          <span class="t-main">VISIT SHOWROOM</span>
-          <span class="t-bar" aria-hidden="true"></span>
-        </a>
+        <button type="button" class="header-action-btn header-auth-btn" data-open-auth aria-label="Sign in to your Mangalam account">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="12" cy="8.2" r="3.6" fill="none" stroke="currentColor" stroke-width="2.1"/>
+            <path d="M4.8 19.5c1.5-3.4 4.1-5.1 7.2-5.1s5.7 1.7 7.2 5.1" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          </svg>
+          <span class="header-action-label" data-auth-label>Sign in</span>
+        </button>
+
+        <button type="button" class="header-action-btn header-cart-btn" data-open-cart aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12zM6 6L5 3H2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="9.5" cy="19.5" r="1.4" fill="currentColor"/>
+            <circle cx="17.5" cy="19.5" r="1.4" fill="currentColor"/>
+          </svg>
+          <span class="header-action-label">Cart</span>
+          <b class="header-cart-badge" data-cart-count>0</b>
+        </button>
 
         <div class="sofa-gauge" aria-label="Page reading progress">
           <svg viewBox="0 0 110 56" aria-hidden="true">
@@ -57,11 +65,6 @@
           <span id="sofaProgressPct">0%</span>
         </div>
 
-        <button type="button" class="btn-riveted" data-quote="Furniture or interior project">
-          <span class="dot" aria-hidden="true"></span>
-          <span>Get a quote ↗</span>
-        </button>
-
         <button type="button" class="mobile-menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Open navigation">
           Menu ☰
         </button>
@@ -70,8 +73,8 @@
   </header>
 
   <main id="main">
-    <!-- 1. IMMERSIVE FULL-WIDTH LAYERED COMIC HERO -->
-    <section class="comic-hero" aria-labelledby="heroTitle">
+    <!-- 1. IMMERSIVE FULL-WIDTH LAYERED COMIC HERO (WITH SHOWROOM FILM + LAMP ROOM TOGGLE) -->
+    <section class="comic-hero mode-film" aria-labelledby="heroTitle">
       <div class="comic-stage">
         <!-- Angled Halftone Comic Panels -->
         <div class="hero-panels" aria-hidden="true">
@@ -96,21 +99,41 @@
           <div class="hero-paper-card">
             <span class="hero-kicker">Shamli · The Mangalam Home Edit</span>
             <h1 id="heroTitle">
-              Your Home.<br>
-              <span class="hl-red">Main Character</span><br>
-              <span class="hl-marker">Energy.</span>
+              India’s First<br>
+              <span class="hl-red">Fully Customisable</span><br>
+              <span class="hl-marker">Furniture Brand.</span>
             </h1>
             <p class="hero-sub">
-              Furniture, modular kitchens and interiors. Made around the way you live.
+              Your furniture. Your rules.<br>
+              100% customisable.
             </p>
-            <div class="hero-ctas">
-              <a class="btn-ink" href="#collection">Find your furniture ↗</a>
-              <a class="btn-riveted" href="customise.html"><span class="dot" aria-hidden="true"></span>Make it custom ↗</a>
-            </div>
-            <p class="hero-note"><b>83+</b> product types across 13 categories · Quote-first showroom service.</p>
+            <p class="hero-note"><b>40</b> curated designs across 8 categories · 5 views per product.</p>
           </div>
 
-          <div class="hero-collage">
+          <div class="hero-media-stage">
+            <!-- Hero Film Panel (16:9 Desktop · 1:1 Mobile) -->
+            <div class="hero-film-panel" id="film">
+              <div class="promo-film-frame" id="promoFrame">
+                <span class="hero-film-stamp" id="promoRatioBadge">16:9 Widescreen</span>
+                <video
+                  id="promoVideo"
+                  playsinline
+                  autoplay
+                  loop
+                  preload="metadata"
+                  aria-label="Mangalam Furniture Shamli showroom and custom sofa film"
+                  data-src-desktop="videos/mangalam-promo-16x9.mp4?v=3"
+                  data-poster-desktop="assets/promo-poster-16x9.jpg"
+                  data-src-mobile="videos/mangalam-promo-1x1.mp4?v=4"
+                  data-poster-mobile="assets/promo-poster-1x1.jpg"
+                ></video>
+                <button type="button" class="promo-sound-overlay" id="promoSoundOverlay" aria-pressed="true" aria-label="Mute showroom film sound">
+                  <span class="promo-sound-label">Sound ON · Mute</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-collage" id="heroRoomPanel" hidden>
             <!-- Small Furniture Annotations -->
             <div class="hero-stamp hero-stamp--measure" aria-hidden="true">
               210 × 88 CM
@@ -122,7 +145,7 @@
 
             <!-- Interactive Lamp Switch -->
             <button type="button" class="lamp-switch-btn" id="lampToggleBtn" aria-pressed="false">
-              ○ Turn lamp ON
+              ○ Pull cord · Lamp OFF
             </button>
 
             <!-- Independent Furniture Cutout Layers -->
@@ -130,14 +153,45 @@
               <img src="assets/cutout-hero-plant.png" alt="Indoor Areca palm plant cutout" width="540" height="680">
             </div>
             <div class="cutout cutout--lamp">
-              <div class="lamp-bulb-halo" aria-hidden="true"></div>
-              <img src="assets/cutout-hero-lamp.png" alt="Walnut side table with brass lamp cutout" width="520" height="720">
+              <div class="lamp-light-cone" aria-hidden="true"></div>
+              <img class="lamp-img-off" src="assets/cutout-hero-lamp.png" alt="Walnut side table with brass lamp cutout" width="512" height="946">
+              <img class="lamp-img-on" src="assets/cutout-hero-lamp-on.png" alt="" aria-hidden="true" width="512" height="946">
+              <button type="button" class="lamp-pull-cord" id="lampPullCord" aria-pressed="false" aria-label="Pull the lamp cord down to turn the lamp on and have a reader sit in the chair">
+                <span class="cord-track" aria-hidden="true">
+                  <svg class="cord-rope-svg" viewBox="0 0 12 72" preserveAspectRatio="none" aria-hidden="true">
+                    <line x1="6" y1="0" x2="6" y2="72" stroke="#5b4328" stroke-width="2.6" stroke-linecap="round"/>
+                    <line x1="6" y1="0" x2="6" y2="72" stroke="#e9d29c" stroke-width="1.3" stroke-dasharray="3.5 3.5" stroke-linecap="round"/>
+                  </svg>
+                  <svg class="cord-tassel-svg" viewBox="0 0 24 32" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="brassCap" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#8b6928"/>
+                        <stop offset="45%" stop-color="#f2d683"/>
+                        <stop offset="100%" stop-color="#6e501b"/>
+                      </linearGradient>
+                      <linearGradient id="walnutKnob" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#3c2313"/>
+                        <stop offset="40%" stop-color="#8c5832"/>
+                        <stop offset="100%" stop-color="#2a160a"/>
+                      </linearGradient>
+                    </defs>
+                    <rect x="8.5" y="0" width="7" height="5" rx="1.5" fill="url(#brassCap)" stroke="#23180c" stroke-width="1.2"/>
+                    <path d="M5 13 C5 7 19 7 19 13 L17.5 23 C16.8 27.5 14.5 29.5 12 30 C9.5 29.5 7.2 27.5 6.5 23 Z" fill="url(#walnutKnob)" stroke="#23180c" stroke-width="1.2"/>
+                    <path d="M6.2 13 H17.8" stroke="#c89e46" stroke-width="1.4" opacity="0.85"/>
+                    <ellipse cx="9.6" cy="17.5" rx="1.6" ry="4.5" fill="#d9a473" opacity="0.38"/>
+                    <circle cx="12" cy="29.5" r="2.2" fill="url(#brassCap)" stroke="#23180c" stroke-width="0.9"/>
+                  </svg>
+                </span>
+                <span class="cord-tag" aria-hidden="true">Pull ↓</span>
+              </button>
             </div>
             <div class="cutout cutout--sofa">
               <img src="assets/cutout-hero-sofa.png" alt="Forest green velvet three-seater sofa cutout" fetchpriority="high" width="1050" height="520">
             </div>
             <div class="cutout cutout--chair">
-              <img src="assets/cutout-hero-chair.png" alt="Sculptural teak and woven cane armchair cutout" width="620" height="650">
+              <img class="chair-empty" src="assets/cutout-hero-chair.png" alt="Sculptural teak and woven cane armchair cutout" width="630" height="699">
+              <img class="chair-occupied" src="assets/cutout-hero-chair-man.png" alt="Man seated relaxed reading a newspaper in the cane armchair" width="560" height="797">
+            </div>
             </div>
           </div>
         </div>
@@ -147,156 +201,161 @@
       </div>
 
       <!-- Dark Charcoal 4-Column Index Bar -->
-      <div class="hero-index-bar" aria-label="Quick department jumps">
+      <div class="hero-index-bar" aria-label="Quick navigation and enquiries">
         <div class="wrap hero-index-grid">
-          <a href="#collection" data-jump-cat="living">
-            <b><i>01</i> Living &amp; Bedroom ↘</b>
-            <span>Sofas, beds, tables &amp; lounge seating</span>
+          <a href="factory.html">
+            <b><i>01</i> Our Factory ↘</b>
+            <span>Factory story &amp; live workshop reels</span>
           </a>
-          <a href="#collection" data-jump-cat="kitchen">
-            <b><i>02</i> Modular Kitchens ↘</b>
-            <span>L-shape, U-shape, island &amp; pantry units</span>
+          <a href="about.html">
+            <b><i>02</i> Who We Are ↘</b>
+            <span>Our story, values &amp; how we build</span>
           </a>
-          <a href="#collection" data-jump-cat="wardrobes">
-            <b><i>03</i> Wardrobes ↘</b>
-            <span>Sliding, hinged, fluted &amp; walk-in layouts</span>
-          </a>
-          <a href="#collection" data-jump-cat="interiors">
-            <b><i>04</i> Complete Interiors ↘</b>
-            <span>Wall panelling, mandir &amp; custom furniture</span>
-          </a>
+          <button type="button" id="heroWhatsappLink" data-quote="WhatsApp enquiry — furniture or interior project">
+            <b><i>03</i> Connect on WhatsApp ↗</b>
+            <span>Quick chat for designs, quotes &amp; visits</span>
+          </button>
+          <button type="button" data-quote="Business &amp; bulk furniture project (restaurant, cafe, office or hotel)">
+            <b><i>04</i> Business &amp; Bulk ↗</b>
+            <span>Restaurants, cafes, offices &amp; hotels</span>
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- 2. 13-CATEGORY 4-IMAGE LOOKBOOK GRID (ALL 52 INSPIRATION IMAGES) -->
-    <section class="category-strip-section wrap" id="categories" aria-labelledby="catHeading">
-      <div class="cat-strip-head">
-        <div>
-          <p class="eyebrow">Pick a section · 4 views each</p>
-          <h2 id="catHeading">13 categories. <span class="brush-yellow">Every room covered.</span></h2>
+    <!-- 1B. SAW A DESIGN ONLINE? OPEN PAPER EDITORIAL SECTION (NO BOX — IMAGE 2 STYLE) -->
+    <section class="make-it-section wrap" id="make-it" aria-labelledby="makeItTitle">
+      <div class="make-it-open">
+        <div class="make-it-heading-col">
+          <p class="eyebrow">Custom design upload</p>
+          <h2 id="makeItTitle" class="make-it-headline">
+            <span>Saw a design</span>
+            <span>online?</span>
+            <span class="make-it-paint">We’ll make it</span>
+            <span class="make-it-paint make-it-paint--2">for you.</span>
+          </h2>
         </div>
-        <p>Every category carries 4 style inspiration images. Tap any card to explore its products and gallery in the planning catalogue.</p>
+
+        <div class="make-it-art-col" aria-hidden="true">
+          <svg class="make-it-trail" viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 228 C 110 198, 225 118, 368 42" stroke="#cf2a1f" stroke-width="3.2" stroke-dasharray="11 9" stroke-linecap="round"/>
+            <path d="M352 38 L372 40 L363 58" stroke="#cf2a1f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M40 202 c-8 0-12-5-12-10s4-9 10-9c2-7 9-12 18-12 10 0 18 6 20 14 7 0 12 4 12 9 0 5-5 8-12 8z" fill="#faf6ed" stroke="#171512" stroke-width="1.6"/>
+            <path d="M294 64 c-6 0-10-4-10-8s3-7 8-7c2-6 8-10 15-10 8 0 15 5 17 12 6 0 10 3 10 7 0 4-4 6-10 6z" fill="#faf6ed" stroke="#171512" stroke-width="1.6"/>
+            <g transform="translate(88, 24)" stroke="#171512" stroke-width="1.4" stroke-linecap="round" opacity="0.55">
+              <path d="M0 0 h12 M6 -6 v12"/>
+            </g>
+            <g transform="translate(338, 198)" stroke="#cf2a1f" stroke-width="1.6" stroke-linecap="round" opacity="0.65">
+              <path d="M0 0 h10 M5 -5 v10"/>
+            </g>
+          </svg>
+          <img class="make-it-chair" src="assets/spot-custom-chair.png" alt="Illustration of a custom teak and cane armchair with yellow measuring tape and carpenter pencil" width="640" height="566" loading="lazy">
+        </div>
+
+        <div class="make-it-copy-col">
+          <p class="make-it-lead">Simply upload your favourite furniture design and we’ll customise it to your space, style and needs using premium-quality materials.</p>
+          <p class="make-it-punch">Built around <strong>your room &amp; finish.</strong> Or explore our <span class="sketch-u">ready-to-buy</span> collection.</p>
+          <div class="make-it-actions">
+            <a class="btn-perforated-ticket" href="customise.html">
+              <span class="pt-barcode" aria-hidden="true"></span>
+              <span class="pt-label">Upload your design ↗</span>
+            </a>
+            <a class="make-it-explore" href="#collection">Explore collection →</a>
+          </div>
+        </div>
       </div>
-      <div class="cat-lookbook-grid" id="categoryLookbook" aria-label="13 furniture and interior categories"></div>
-      <div class="cat-strip-label">Quick filter pills</div>
-      <div class="cat-strip" id="categoryStrip" role="group" aria-label="Filter catalogue by category"></div>
     </section>
 
-    <!-- 3. VISUAL FURNITURE CATALOGUE (ALL 83 ENTRIES PRESERVED) -->
+    <!-- 2. VISUAL FURNITURE CATALOGUE (8 CATEGORIES · 68 ENTRIES · SLIDING ARCH GALLERY) -->
     <section class="catalogue-section wrap" id="collection" aria-labelledby="catalogueTitle">
       <div class="manifest-board">
         <div class="manifest-top">
           <div>
-            <p class="eyebrow">The Mangalam catalogue</p>
             <h2 id="catalogueTitle">Find what you have <span style="color:var(--red)">in mind.</span></h2>
           </div>
-          <div class="manifest-stamp">
-            <span class="cmyk-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            <span class="stamp-pill">83 Product Types</span>
-          </div>
         </div>
 
-        <div class="catalogue-controls">
-          <label for="search">Search furniture or interiors
-            <input type="search" id="search" placeholder="Try sofa, kitchen, wardrobe, mandir…" autocomplete="off">
-          </label>
-          <label for="category">Browse a category
-            <select id="category">
-              <option value="all">All 13 categories</option>
-            </select>
-          </label>
-          <button type="button" class="btn-paper" id="clearFilters">Reset filters</button>
+        <span id="categories" class="cat-anchor" aria-hidden="true"></span>
+        <div class="cat-tab-bar" id="categoryStrip" role="tablist" aria-label="Browse 8 furniture categories"></div>
+
+        <div class="arch-carousel-shell" id="archCarouselShell" aria-label="Slide through 8 furniture categories">
+          <button type="button" class="arch-nav-btn arch-nav-btn--prev" id="archPrev" aria-label="Slide categories left">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="arch-track" id="archTrack" tabindex="0" aria-label="Category slider — swipe or use arrows to browse"></div>
+
+          <button type="button" class="arch-nav-btn arch-nav-btn--next" id="archNext" aria-label="Slide categories right">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
         </div>
 
-        <div class="result-line">
-          <span id="resultCount" role="status" aria-live="polite">Loading catalogue…</span>
-          <span>Planning catalogue · Confirm specs &amp; price in quote</span>
-        </div>
-
-        <div class="cat-inspiration-strip" id="catInspirationStrip" hidden aria-label="Selected category style inspiration gallery"></div>
-
-        <div class="product-grid" id="products"></div>
-
-        <div class="catalogue-foot">
-          <button type="button" class="btn-yellow" id="showMore">Show 12 more products ↓</button>
-          <p>Category inspiration photos are shown for planning only; actual product photos, specs &amp; prices are confirmed in your written quote.</p>
-        </div>
+        <div class="arch-pager" id="archPager" aria-label="Slider pages"></div>
       </div>
     </section>
 
-    <!-- 4. ONE INTERACTIVE CUSTOM-FURNITURE WORKSHOP (YELLOW FLIGHT-CASE BOARD) -->
-    <section class="workshop-section wrap" id="workshop" aria-labelledby="workshopTitle">
-      <div class="flight-case">
-        <span class="case-bumper tl" aria-hidden="true"></span>
-        <span class="case-bumper tr" aria-hidden="true"></span>
-        <span class="case-bumper bl" aria-hidden="true"></span>
-        <span class="case-bumper br" aria-hidden="true"></span>
-
-        <div class="case-top">
-          <div>
-            <p class="eyebrow" style="color:var(--ink)">MF-Workbench / Custom upholstery tester</p>
-            <h2 id="workshopTitle">Test your finish. Build it your way.</h2>
-          </div>
-          <span class="case-badge" id="workshopModeLabel">ILLUSTRATIVE PREVIEW</span>
+    <!-- 2B. SHAMLI FACTORY TOUR — 4 VERTICAL 9:16 REELS (OPEN PAPER LAYOUT) -->
+    <section class="factory-section wrap" id="factory" aria-labelledby="factoryTitle">
+      <div class="factory-head">
+        <div>
+          <p class="eyebrow">Inside our Shamli workshop</p>
+          <h2 id="factoryTitle">Real craftsmen. <span style="color:var(--red)">Real</span> <span class="brush-yellow">finish.</span></h2>
         </div>
+        <p class="factory-intro">Four short reels playing live from our factory floor — cutting, joinery, quilted stitching and mirror-gloss hand polish. Tap any reel for sound.</p>
+      </div>
 
-        <div class="workbench-grid">
-          <div class="workbench-stage">
-            <div class="workbench-photo-wrap">
-              <img id="workshopImage" src="assets/workshop-forest.jpg" alt="Illustrative sofa preview in Forest Velvet upholstery" loading="lazy">
-              <span class="workbench-illus-pill">Illustrative finish preview</span>
-            </div>
-            <div class="workbench-caption">
-              <span>Preview only — request real fabric &amp; polish samples at the showroom.</span>
-              <strong>Natural Teak Joinery</strong>
-            </div>
+      <div class="factory-grid" id="factoryGrid">
+        <article class="factory-card">
+          <div class="factory-reel-frame">
+            <video class="factory-video" autoplay muted loop playsinline preload="metadata" poster="assets/factory-1-poster.jpg" aria-label="Maker’s Story — Mangalam Furniture workshop reel">
+              <source src="videos/factory-1.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="factory-mute-btn" aria-pressed="false" aria-label="Turn sound on for Maker’s Story">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm10.6 3l2.7-2.7-1.4-1.4L13.2 10.6 10.5 7.9 9.1 9.3l2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z" fill="currentColor"/></svg>
+            </button>
           </div>
+          <h3>01 · Maker’s Story</h3>
+          <p>Hand-finishing, stitching &amp; frame assembly</p>
+        </article>
 
-          <div class="workbench-deck">
-            <div class="deck-readout" aria-live="polite">
-              <p class="deck-eyebrow">Finish selector · 04 swatches</p>
-              <h3 id="workshopName">Forest Velvet</h3>
-              <p id="workshopNote">Deep emerald velvet tone paired with warm teak joinery. Popular for living rooms that anchor neutral walls.</p>
-            </div>
-
-            <div class="swatch-grid" role="group" aria-label="Choose upholstery finish">
-              <button type="button" class="swatch-btn" data-finish="forest" aria-pressed="true">
-                <span class="swatch-chip" style="background:#1f4a36"></span>Forest Velvet
-              </button>
-              <button type="button" class="swatch-btn" data-finish="mustard" aria-pressed="false">
-                <span class="swatch-chip" style="background:#c99312"></span>Mustard Ochre
-              </button>
-              <button type="button" class="swatch-btn" data-finish="cobalt" aria-pressed="false">
-                <span class="swatch-chip" style="background:#2158c4"></span>Cobalt Blue
-              </button>
-              <button type="button" class="swatch-btn" data-finish="terracotta" aria-pressed="false">
-                <span class="swatch-chip" style="background:#b9412e"></span>Terracotta Coral
-              </button>
-            </div>
-
-            <div class="mode-toggle-row" role="group" aria-label="Compare bare frame and finished sofa">
-              <button type="button" class="mode-pill" data-wb-mode="finished" aria-pressed="true">Finished Sofa</button>
-              <button type="button" class="mode-pill" data-wb-mode="raw" aria-pressed="false">Raw Wood Frame</button>
-            </div>
-
-            <dl class="deck-specs">
-              <div>
-                <dt>Selected Finish</dt>
-                <dd id="workshopUpholstery">Forest Velvet</dd>
-              </div>
-              <div>
-                <dt>Sizing &amp; Quote</dt>
-                <dd>Confirmed after review</dd>
-              </div>
-            </dl>
-
-            <a class="btn-riveted" href="customise.html" style="width:100%">
-              <span class="dot" aria-hidden="true"></span>
-              <span>Customise this idea ↗</span>
-            </a>
+        <article class="factory-card">
+          <div class="factory-reel-frame">
+            <video class="factory-video" autoplay muted loop playsinline preload="metadata" poster="assets/factory-2-poster.jpg" aria-label="Carving and Joinery — Mangalam Furniture workshop reel">
+              <source src="videos/factory-2.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="factory-mute-btn" aria-pressed="false" aria-label="Turn sound on for Carving and Joinery">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm10.6 3l2.7-2.7-1.4-1.4L13.2 10.6 10.5 7.9 9.1 9.3l2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z" fill="currentColor"/></svg>
+            </button>
           </div>
-        </div>
+          <h3>02 · Carving &amp; Joinery</h3>
+          <p>Wood routing, frame work &amp; glossy teak chair</p>
+        </article>
+
+        <article class="factory-card">
+          <div class="factory-reel-frame">
+            <video class="factory-video" autoplay muted loop playsinline preload="metadata" poster="assets/factory-3-poster.jpg" aria-label="Artisan Craft — Mangalam Furniture workshop reel">
+              <source src="videos/factory-3.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="factory-mute-btn" aria-pressed="false" aria-label="Turn sound on for Artisan Craft">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm10.6 3l2.7-2.7-1.4-1.4L13.2 10.6 10.5 7.9 9.1 9.3l2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z" fill="currentColor"/></svg>
+            </button>
+          </div>
+          <h3>03 · Artisan Craft</h3>
+          <p>Quilted upholstery &amp; rich wood polish</p>
+        </article>
+
+        <article class="factory-card">
+          <div class="factory-reel-frame">
+            <video class="factory-video" autoplay muted loop playsinline preload="metadata" poster="assets/factory-4-poster.jpg" aria-label="Precision to Polish — Mangalam Furniture workshop reel">
+              <source src="videos/factory-4.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="factory-mute-btn" aria-pressed="false" aria-label="Turn sound on for Precision to Polish">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm10.6 3l2.7-2.7-1.4-1.4L13.2 10.6 10.5 7.9 9.1 9.3l2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z" fill="currentColor"/></svg>
+            </button>
+          </div>
+          <h3>04 · Precision to Polish</h3>
+          <p>Raw cutting to mirror-gloss finish</p>
+        </article>
       </div>
     </section>
 
@@ -312,7 +371,7 @@
       </div>
 
       <div class="services-grid">
-        <article class="service-card">
+        <article class="service-card service-card--link">
           <span class="service-stamp">MF-01 · Ready-made</span>
           <div class="service-stage bg-yellow">
             <img src="assets/cutout-service-readymade.png" alt="Mustard accent chair, cream throw and walnut coffee table illustration" loading="lazy">
@@ -320,7 +379,7 @@
           <span class="service-label-bar">Ready to explore.</span>
           <h3>Ready-made furniture</h3>
           <p>Browse sofas, beds, dining sets, lounge chairs and study furniture. Ask our showroom team about current availability and finishes.</p>
-          <a class="service-cta" href="#collection">Browse catalogue →</a>
+          <a class="service-cta" href="category.html?cat=all">Browse catalogue →</a>
         </article>
 
         <article class="service-card">
@@ -347,29 +406,6 @@
       </div>
     </section>
 
-    <!-- 6. SHOWROOM / CONTACT BOARDING PASS TICKET -->
-    <section class="visit-section wrap" id="visit" aria-labelledby="visitTitle">
-      <div class="boarding-pass">
-        <div class="bp-copy">
-          <span class="bp-top-strip">Manglam Showroom · Pass MF-001</span>
-          <h2 id="visitTitle">See the finish.<br>Find your fit.</h2>
-          <p>Bring your room measurements, floor plan or saved photos. Compare wood finishes, upholstery fabrics and fittings in person before placing an order.</p>
-          <p id="businessDetails" style="font-size:13.5px;font-weight:700;color:#3d3528">Shamli, Uttar Pradesh. Contact your showroom representative to confirm exact address and visiting hours.</p>
-          <div class="bp-barcode-row">
-            <button type="button" class="btn-ink" data-quote="Showroom visit and consultation">Plan your visit ↗</button>
-            <div class="bp-barcode" aria-hidden="true"></div>
-            <div class="bp-stamp" aria-hidden="true">SHAMLI<br>SHOWROOM</div>
-          </div>
-        </div>
-        <div class="bp-visual">
-          <figure class="bp-photo-frame" style="margin:0">
-            <img src="store.png" alt="Manglam Furniture storefront with Hindi signage" loading="lazy">
-            <figcaption>Manglam Furniture · Shamli</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
     <!-- COMPACT FAQ -->
     <section class="faq-section wrap" id="faq" aria-labelledby="faqTitle">
       <div>
@@ -383,7 +419,7 @@
           <p>Yes. Share your required dimensions, material, colour and a reference photo in the Design Studio. Feasibility and options are confirmed for your design.</p>
         </details>
         <details>
-          <summary>Are all 83 listed items live stock?</summary>
+          <summary>Are all 40 listed designs live stock?</summary>
           <p>No — this catalogue lists product types and interior solutions for planning and enquiries. Confirm current availability, actual photos and specs with the showroom.</p>
         </details>
         <details>
@@ -404,28 +440,23 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <a class="masthead-brand" href="index.html" aria-label="Mangalam Furniture home">
-            <span class="masthead-tag">THE<br>HOME<br>EDIT</span>
-            <span class="masthead-word">
-              <strong>MANGALAM</strong>
-              <small>FURNITURE &amp; INTERIORS</small>
-            </span>
+          <a class="footer-logo-link" href="index.html" aria-label="Mangalam Furnitures — Home">
+            <img class="footer-logo-full" src="assets/mangalam-logo-a-footer.png" alt="Mangalam Furnitures" width="156" height="133">
           </a>
-          <p style="margin:14px 0 0;font-size:14px;color:#cfc6b2;max-width:34ch">Ready-made furniture, factory-based custom builds, modular kitchens, wardrobes and complete home interiors in Shamli.</p>
+          <p style="margin:12px 0 0;font-size:14px;color:#cfc6b2;max-width:34ch">Ready-made furniture, factory-based custom builds, modular kitchens, wardrobes and complete home interiors in Shamli.</p>
         </div>
         <div>
           <h4>Explore</h4>
           <div class="footer-links">
-            <a href="#collection">Catalogue (83 product types)</a>
-            <a href="#workshop">Finish workbench</a>
-            <a href="#services">Our services</a>
+            <a href="factory.html">Our Factory</a>
+            <a href="about.html">Who We Are</a>
+            <a href="category.html?cat=all">Catalogue (40 curated designs)</a>
             <a href="customise.html">Custom Design Studio ↗</a>
           </div>
         </div>
         <div>
           <h4>Showroom &amp; Help</h4>
           <div class="footer-links">
-            <a href="#visit">Plan a visit</a>
             <a href="#faq">Quick FAQs</a>
             <a href="admin.html">Store Admin</a>
             <a href="#top">Back to top ↑</a>
@@ -442,7 +473,10 @@
   <!-- QUOTE REQUEST DIALOG -->
   <dialog id="quoteDialog" aria-labelledby="quoteTitle">
     <button type="button" class="dialog-close" aria-label="Close quote request">×</button>
-    <p class="eyebrow">Let’s plan your space</p>
+    <div class="quote-dialog-brand">
+      <img src="assets/mangalam-crest-a.png" alt="" width="48" height="41">
+      <p class="eyebrow">Let’s plan your space</p>
+    </div>
     <h2 id="quoteTitle">Prepare your quote request</h2>
     <form id="quoteForm">
       <label>Product or project

@@ -1,1 +1,300 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin · Manglam Furniture</title><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="admin.css"></head><body><header><a href="index.html" class="logo">M<span>◈</span>NGLAM <small>FURNITURE / ADMIN</small></a><div><a href="index.html" target="_blank">View store ↗</a><button id="logout" hidden>Sign out</button></div></header><main><section id="loginView" class="login"><span>THE BACK OFFICE</span><h1>Welcome back.</h1><p>Sign in to manage your store and customer enquiries.</p><form id="loginForm"><label>Admin password<input id="password" type="password" autocomplete="current-password" required></label><button>Sign in →</button><p id="loginError" role="alert"></p></form></section><div id="workspace" hidden><div class="admin-top"><div><span class="overline">MANGLAM / CONTROL ROOM</span><h1>STORE DESK.</h1><p>Catalogue, customer enquiries and order records in one place.</p></div><div class="date-tag">LOCAL ADMIN PANEL<br>YOUR STORE / YOUR DATA</div></div><div id="stats" class="stats"></div><nav aria-label="Admin sections"><button data-view="products" class="active">Furniture catalogue</button><button data-view="leads">CRM & enquiries</button><button data-view="orders">Orders</button></nav><section id="productsView" class="panel"><div class="panel-heading"><div><span class="overline">01 / CATALOGUE</span><h2>FURNITURE INVENTORY</h2></div><button id="newProduct" class="yellow">+ Add furniture</button></div><div class="toolbar"><input id="productSearch" type="search" placeholder="Search furniture…" aria-label="Search products"><select id="productCategory" aria-label="Filter by room"><option value="">All rooms</option><option>Living</option><option>Bedroom</option><option>Dining</option><option>Workspace</option></select></div><div id="productList" class="product-list"></div></section><section id="leadsView" class="panel" hidden><div class="panel-heading"><div><span class="overline">02 / CUSTOMER RELATIONSHIPS</span><h2>ENQUIRY DESK</h2></div><button id="newLead" class="yellow">+ Add lead</button></div><div class="toolbar"><input id="leadSearch" type="search" placeholder="Search name, phone, interest…" aria-label="Search leads"><select id="leadStatusFilter" aria-label="Filter by status"><option value="">All statuses</option><option value="awaiting-review">Awaiting review</option><option value="new">New</option><option value="contacted">Contacted</option><option value="qualified">Qualified</option><option value="quoted">Quoted</option><option value="won">Won</option><option value="lost">Lost</option></select></div><div id="leadList" class="lead-list"></div></section><section id="ordersView" class="panel" hidden><div class="panel-heading"><div><span class="overline">03 / ORDERS</span><h2>PAYMENT RECORDS</h2></div></div><p class="hint">Orders appear here when Razorpay creates them. Payment status comes from server verification.</p><div id="orderList" class="order-list"></div></section></div></main><dialog id="editor"><form id="editorForm"><div class="dialog-head"><h2 id="editorTitle">EDIT</h2><button type="button" id="closeEditor" aria-label="Close">×</button></div><div id="editorFields"></div><div class="dialog-actions"><button type="button" id="cancelEditor">Cancel</button><button class="yellow" type="submit">Save changes</button></div><p id="editorError" role="alert"></p></form></dialog><script src="admin.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171512">
+  <link rel="icon" type="image/png" href="assets/mangalam-favicon.png">
+  <title>Admin Desk · Mangalam Furnitures</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="adm-header">
+    <a href="index.html" class="adm-brand" aria-label="Mangalam Furnitures Admin Home">
+      <img src="assets/mangalam-logo-a-footer.png" alt="Mangalam Furnitures" width="44" height="37">
+      <div>
+        <strong>MANGALAM</strong>
+        <small>FURNITURES · ADMIN DESK</small>
+      </div>
+    </a>
+    <div class="adm-header-right">
+      <span id="modeBadge" class="mode-badge" hidden>Local mode</span>
+      <a class="adm-hdr-link" href="category.html?cat=all" target="_blank" rel="noopener">View store ↗</a>
+      <button type="button" id="logoutBtn" class="adm-hdr-btn" hidden>Sign out</button>
+    </div>
+  </header>
+
+  <main class="adm-main">
+    <!-- LOGIN -->
+    <section id="loginView" class="login-card">
+      <span class="adm-eyebrow">● THE BACK OFFICE · CONTROL ROOM</span>
+      <h1>Welcome back.</h1>
+      <p>Sign in to edit prices, upload photos, add new products, manage CRM enquiries, orders and showroom settings.</p>
+      <form id="loginForm">
+        <label>Admin password
+          <input id="loginPassword" type="password" autocomplete="current-password" required placeholder="Enter your admin password">
+        </label>
+        <button type="submit" class="btn-yellow">Open Admin Desk →</button>
+        <p id="loginError" class="form-err" role="alert"></p>
+      </form>
+    </section>
+
+    <!-- WORKSPACE -->
+    <div id="workspace" hidden>
+      <div class="adm-top">
+        <div>
+          <span class="adm-eyebrow">● MANGALAM / CONTROL ROOM</span>
+          <h1>STORE <span class="accent-red">DESK.</span></h1>
+          <p>Live catalogue pricing, image uploads, CRM pipeline, customer orders &amp; store settings — all in one place.</p>
+        </div>
+        <div class="adm-top-actions">
+          <button type="button" id="quickAddProduct" class="btn-yellow">+ Add product</button>
+          <button type="button" id="quickAddLead" class="btn-ink">+ Add lead</button>
+        </div>
+      </div>
+
+      <nav class="adm-tabs" aria-label="Admin sections">
+        <button type="button" data-view="dashboard" class="is-active">Overview</button>
+        <button type="button" data-view="products">Products <b id="tabCntProducts">0</b></button>
+        <button type="button" data-view="media">Media</button>
+        <button type="button" data-view="leads">CRM &amp; Leads <b id="tabCntLeads">0</b></button>
+        <button type="button" data-view="orders">Orders <b id="tabCntOrders">0</b></button>
+        <button type="button" data-view="customers">Customers</button>
+        <button type="button" data-view="settings">Settings</button>
+      </nav>
+
+      <!-- 1. OVERVIEW / DASHBOARD -->
+      <section id="dashboardView" class="adm-panel">
+        <div id="kpiGrid" class="kpi-grid"></div>
+        <div class="dash-split">
+          <div class="dash-card">
+            <div class="dash-card-head">
+              <h3>CRM Lead Funnel</h3>
+              <button type="button" class="link-btn" data-jump-view="leads">Open CRM →</button>
+            </div>
+            <div id="funnelBars" class="bar-list"></div>
+          </div>
+          <div class="dash-card">
+            <div class="dash-card-head">
+              <h3>Products by Category</h3>
+              <button type="button" class="link-btn" data-jump-view="products">Manage →</button>
+            </div>
+            <div id="catBars" class="bar-list"></div>
+          </div>
+        </div>
+        <div class="dash-split">
+          <div class="dash-card">
+            <div class="dash-card-head">
+              <h3>Follow-ups Due</h3>
+              <span class="mini-tag" id="followUpBadge">0 due</span>
+            </div>
+            <div id="dueList" class="mini-list"></div>
+          </div>
+          <div class="dash-card">
+            <div class="dash-card-head">
+              <h3>Recent Orders &amp; Requests</h3>
+              <button type="button" class="link-btn" data-jump-view="orders">All orders →</button>
+            </div>
+            <div id="recentOrders" class="mini-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. PRODUCTS -->
+      <section id="productsView" class="adm-panel" hidden>
+        <div class="panel-head">
+          <div>
+            <span class="adm-eyebrow">01 / CATALOGUE &amp; PRICING</span>
+            <h2>FURNITURE INVENTORY</h2>
+          </div>
+          <div class="panel-head-actions">
+            <button type="button" id="bulkPriceBtn" class="btn-paper">Bulk % Price</button>
+            <a class="btn-paper" href="/api/admin/export?type=products">Export CSV ↓</a>
+            <button type="button" id="newProductBtn" class="btn-yellow">+ Add product</button>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input id="productSearch" type="search" placeholder="Search title, ID, note, material…" aria-label="Search products">
+          <select id="productCatFilter" aria-label="Filter by category">
+            <option value="">All 8 categories</option>
+          </select>
+          <select id="productVisFilter" aria-label="Filter by visibility">
+            <option value="">All visibility</option>
+            <option value="visible">Visible on store</option>
+            <option value="hidden">Hidden / Draft</option>
+          </select>
+        </div>
+        <div id="productList" class="row-list"></div>
+      </section>
+
+      <!-- 3. MEDIA LIBRARY -->
+      <section id="mediaView" class="adm-panel" hidden>
+        <div class="panel-head">
+          <div>
+            <span class="adm-eyebrow">02 / PRODUCT PHOTOS</span>
+            <h2>MEDIA LIBRARY</h2>
+          </div>
+          <div class="panel-head-actions">
+            <label class="btn-yellow file-btn">
+              + Upload image
+              <input type="file" id="mediaUploadInput" accept="image/jpeg,image/png,image/webp" hidden>
+            </label>
+          </div>
+        </div>
+        <p class="hint">Upload JPEG, PNG or WEBP photos (up to 5 MB). Saved directly to <code>assets/</code> so you can attach them to any product.</p>
+        <div id="mediaGrid" class="media-grid"></div>
+      </section>
+
+      <!-- 4. CRM & LEADS -->
+      <section id="leadsView" class="adm-panel" hidden>
+        <div class="panel-head">
+          <div>
+            <span class="adm-eyebrow">03 / CUSTOMER RELATIONSHIPS</span>
+            <h2>CRM &amp; ENQUIRIES</h2>
+          </div>
+          <div class="panel-head-actions">
+            <div class="seg-toggle" role="group" aria-label="CRM view mode">
+              <button type="button" data-crm-mode="list" class="is-active">List</button>
+              <button type="button" data-crm-mode="kanban">Pipeline</button>
+            </div>
+            <a class="btn-paper" href="/api/admin/export?type=leads">Export CSV ↓</a>
+            <button type="button" id="newLeadBtn" class="btn-yellow">+ Add lead</button>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input id="leadSearch" type="search" placeholder="Search name, phone, city, interest…" aria-label="Search leads">
+          <select id="leadStatusFilter" aria-label="Filter by status">
+            <option value="">All statuses</option>
+            <option value="new">New</option>
+            <option value="awaiting-review">Awaiting review</option>
+            <option value="contacted">Contacted</option>
+            <option value="qualified">Qualified</option>
+            <option value="quoted">Quoted</option>
+            <option value="won">Won</option>
+            <option value="lost">Lost</option>
+          </select>
+          <select id="leadPriorityFilter" aria-label="Filter by priority">
+            <option value="">All priorities</option>
+            <option value="high">High</option>
+            <option value="normal">Normal</option>
+            <option value="low">Low</option>
+          </select>
+        </div>
+        <div id="leadList" class="row-list"></div>
+        <div id="leadKanban" class="kanban-board" hidden></div>
+      </section>
+
+      <!-- 5. ORDERS -->
+      <section id="ordersView" class="adm-panel" hidden>
+        <div class="panel-head">
+          <div>
+            <span class="adm-eyebrow">04 / ORDER REQUESTS &amp; SALES</span>
+            <h2>ORDERS DESK</h2>
+          </div>
+          <div class="panel-head-actions">
+            <a class="btn-paper" href="/api/admin/export?type=orders">Export CSV ↓</a>
+            <button type="button" id="newOrderBtn" class="btn-yellow">+ Showroom order</button>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input id="orderSearch" type="search" placeholder="Search order ID, customer, phone…" aria-label="Search orders">
+          <select id="orderStatusFilter" aria-label="Filter order status">
+            <option value="">All statuses</option>
+            <option value="pending">Pending</option>
+            <option value="confirmed">Confirmed</option>
+            <option value="in-production">In Production</option>
+            <option value="ready">Ready</option>
+            <option value="delivered">Delivered</option>
+            <option value="cancelled">Cancelled</option>
+          </select>
+        </div>
+        <div id="orderList" class="row-list"></div>
+      </section>
+
+      <!-- 6. CUSTOMERS -->
+      <section id="customersView" class="adm-panel" hidden>
+        <div class="panel-head">
+          <div>
+            <span class="adm-eyebrow">05 / DIRECTORY</span>
+            <h2>CUSTOMERS</h2>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input id="customerSearch" type="search" placeholder="Search customer name, phone, email…" aria-label="Search customers">
+        </div>
+        <div id="customerList" class="row-list"></div>
+      </section>
+
+      <!-- 7. SETTINGS -->
+      <section id="settingsView" class="adm-panel" hidden>
+        <div class="panel-head">
+          <div>
+            <span class="adm-eyebrow">06 / STOREFRONT CONFIGURATION</span>
+            <h2>STORE SETTINGS</h2>
+          </div>
+        </div>
+        <form id="settingsForm" class="settings-form">
+          <div class="editor-grid">
+            <label>WhatsApp Number (digits with country code)
+              <input name="whatsappNumber" placeholder="9198XXXXXXXX" inputmode="numeric">
+            </label>
+            <label>Showroom Phone
+              <input name="phone" placeholder="+91 98XXXXXXXX">
+            </label>
+            <label>Business Email
+              <input name="email" type="email" placeholder="hello@example.com">
+            </label>
+            <label>Opening Hours
+              <input name="hours" placeholder="Mon–Sun, 10 AM – 8 PM">
+            </label>
+            <label class="wide">Showroom Address
+              <textarea name="address" rows="2" placeholder="Street, area, Shamli, Uttar Pradesh"></textarea>
+            </label>
+            <label class="wide">Optional Top Announcement Note
+              <input name="announcement" placeholder="Example: Free local measurement in Shamli">
+            </label>
+          </div>
+          <div class="settings-actions">
+            <button type="submit" class="btn-yellow">Save settings</button>
+            <a class="btn-paper" href="/api/admin/backup">Download full JSON backup ↓</a>
+            <span id="settingsStatus" class="status-msg" role="status"></span>
+          </div>
+        </form>
+        <div class="info-box" id="connectionInfo"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- MAIN EDITOR DIALOG -->
+  <dialog id="editorDialog">
+    <form id="editorForm">
+      <div class="dialog-head">
+        <h2 id="editorTitle">EDIT</h2>
+        <button type="button" id="closeEditor" class="dialog-x" aria-label="Close">×</button>
+      </div>
+      <div id="editorFields"></div>
+      <p id="editorError" class="form-err" role="alert"></p>
+      <div class="dialog-actions">
+        <button type="button" id="cancelEditor" class="btn-paper">Cancel</button>
+        <button type="submit" id="saveEditorBtn" class="btn-yellow">Save changes</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ASSET PICKER DIALOG -->
+  <dialog id="assetPickerDialog">
+    <div class="dialog-head">
+      <h2>PICK AN IMAGE</h2>
+      <button type="button" id="closeAssetPicker" class="dialog-x" aria-label="Close">×</button>
+    </div>
+    <p class="hint">Click any existing or uploaded image to attach it to this slot.</p>
+    <div id="assetPickerGrid" class="media-grid media-grid--pick"></div>
+  </dialog>
+
+  <div id="toast" class="toast" hidden role="status"></div>
+  <script src="admin.js"></script>
+</body>
+</html>
