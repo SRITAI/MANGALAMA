@@ -78,14 +78,13 @@ module.exports = async (req, res) => {
   if (pathname === '/api/studio/config') return studioApi(req, res);
 
   if (pathname.startsWith('/api/studio/')) {
-    const auth = await customerAuth.getCustomerSession(req, res);
-    if (!auth) return sendJson(res, 401, { error: 'Sign in to continue.' });
     return studioApi(req, res);
   }
 
   if (pathname === '/api/custom-brief') {
-    const auth = await customerAuth.getCustomerSession(req, res);
-    if (!auth) return sendJson(res, 401, { error: 'Sign in to continue.' });
+    if (!allowOrigin(req, res)) return;
+    if (!checkPublicRate(req)) return sendJson(res, 429, { error: 'Too many requests. Try again shortly.' });
+    const auth = await customerAuth.getCustomerSession(req, res).catch(() => null);
     return customBrief(req, res, auth);
   }
 

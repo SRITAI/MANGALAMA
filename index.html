@@ -9,7 +9,7 @@
   <title>The Mangalam Home Edit — Mangalam Furniture, Shamli</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700;800;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="mangalam-press.css">
 </head>
 <body>
@@ -31,14 +31,6 @@
       </nav>
 
       <div class="header-tools">
-        <button type="button" class="header-action-btn header-auth-btn" data-open-auth aria-label="Sign in to your Mangalam account">
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-            <circle cx="12" cy="8.2" r="3.6" fill="none" stroke="currentColor" stroke-width="2.1"/>
-            <path d="M4.8 19.5c1.5-3.4 4.1-5.1 7.2-5.1s5.7 1.7 7.2 5.1" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
-          </svg>
-          <span class="header-action-label" data-auth-label>Sign in</span>
-        </button>
-
         <button type="button" class="header-action-btn header-cart-btn" data-open-cart aria-label="Open shopping cart">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
             <path d="M6 6h15l-1.5 9h-12zM6 6L5 3H2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -100,36 +92,46 @@
             <span class="hero-kicker">Shamli · The Mangalam Home Edit</span>
             <h1 id="heroTitle">
               India’s First<br>
-              <span class="hl-red">Fully Customisable</span><br>
+              <span class="hl-red script-hero">Fully Customisable</span><br>
               <span class="hl-marker">Furniture Brand.</span>
             </h1>
-            <p class="hero-sub">
-              Your furniture. Your rules.<br>
+            <p class="hero-sub hero-script-tag">
+              Your furniture. <span class="script-u">Your rules.</span><br>
               100% customisable.
             </p>
             <p class="hero-note"><b>40</b> curated designs across 8 categories · 5 views per product.</p>
           </div>
 
           <div class="hero-media-stage">
-            <!-- Hero Film Panel (16:9 Desktop · 1:1 Mobile) -->
+            <!-- Hero Film Panel — Framed Cinema Card on Halftone Stage -->
             <div class="hero-film-panel" id="film">
-              <div class="promo-film-frame" id="promoFrame">
-                <span class="hero-film-stamp" id="promoRatioBadge">16:9 Widescreen</span>
-                <video
-                  id="promoVideo"
-                  playsinline
-                  autoplay
-                  loop
-                  preload="metadata"
-                  aria-label="Mangalam Furniture Shamli showroom and custom sofa film"
-                  data-src-desktop="videos/mangalam-promo-16x9.mp4?v=3"
-                  data-poster-desktop="assets/promo-poster-16x9.jpg"
-                  data-src-mobile="videos/mangalam-promo-1x1.mp4?v=4"
-                  data-poster-mobile="assets/promo-poster-1x1.jpg"
-                ></video>
-                <button type="button" class="promo-sound-overlay" id="promoSoundOverlay" aria-pressed="true" aria-label="Mute showroom film sound">
-                  <span class="promo-sound-label">Sound ON · Mute</span>
-                </button>
+              <div class="hero-film-bezel">
+                <div class="hero-film-topbar">
+                  <span class="hero-film-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="hero-film-live"><i aria-hidden="true"></i>Showroom Film · Shamli</span>
+                  <span class="hero-film-stamp" id="promoRatioBadge">16:9 Widescreen</span>
+                </div>
+                <div class="promo-film-frame" id="promoFrame">
+                  <video
+                    id="promoVideo"
+                    playsinline
+                    autoplay
+                    loop
+                    preload="metadata"
+                    aria-label="Mangalam Furniture Shamli showroom and custom sofa film"
+                    data-src-desktop="videos/mangalam-promo-16x9.mp4?v=3"
+                    data-poster-desktop="assets/promo-poster-16x9.jpg"
+                    data-src-mobile="videos/mangalam-promo-1x1.mp4?v=4"
+                    data-poster-mobile="assets/promo-poster-1x1.jpg"
+                  ></video>
+                  <button type="button" class="promo-sound-overlay" id="promoSoundOverlay" aria-pressed="true" aria-label="Mute showroom film sound">
+                    <span class="promo-sound-label">Sound ON · Mute</span>
+                  </button>
+                </div>
+                <div class="hero-film-foot">
+                  <span class="hero-film-script">Inside our showroom &amp; workshop</span>
+                  <span class="hero-film-hint">Tap video to pause</span>
+                </div>
               </div>
             </div>
 
@@ -231,8 +233,8 @@
           <h2 id="makeItTitle" class="make-it-headline">
             <span>Saw a design</span>
             <span>online?</span>
-            <span class="make-it-paint">We’ll make it</span>
-            <span class="make-it-paint make-it-paint--2">for you.</span>
+            <span class="make-it-paint script-paint">We’ll make it</span>
+            <span class="make-it-paint make-it-paint--2 script-paint">for you.</span>
           </h2>
         </div>
 
@@ -271,7 +273,7 @@
       <div class="manifest-board">
         <div class="manifest-top">
           <div>
-            <h2 id="catalogueTitle">Find what you have <span style="color:var(--red)">in mind.</span></h2>
+            <h2 id="catalogueTitle">Find what you have <span class="script-accent script-red">in mind.</span></h2>
           </div>
         </div>
 
@@ -299,7 +301,7 @@
       <div class="factory-head">
         <div>
           <p class="eyebrow">Inside our Shamli workshop</p>
-          <h2 id="factoryTitle">Real craftsmen. <span style="color:var(--red)">Real</span> <span class="brush-yellow">finish.</span></h2>
+          <h2 id="factoryTitle">Real craftsmen. <span class="script-accent script-red">Real</span> <span class="brush-yellow script-accent">finish.</span></h2>
         </div>
         <p class="factory-intro">Four short reels playing live from our factory floor — cutting, joinery, quilted stitching and mirror-gloss hand polish. Tap any reel for sound.</p>
       </div>
@@ -365,7 +367,7 @@
       <div class="services-head">
         <div>
           <p class="eyebrow">Three ways we work</p>
-          <h2 id="servicesTitle">One piece or the <span style="color:var(--red)">whole house.</span></h2>
+          <h2 id="servicesTitle">One piece or the <span class="script-accent script-red">whole house.</span></h2>
         </div>
         <p>From ready-made living essentials to factory-built custom furniture and complete interior execution in Shamli.</p>
       </div>
@@ -411,16 +413,13 @@
       <div>
         <p class="eyebrow">Before you decide</p>
         <h2 id="faqTitle">Quick <span class="brush-yellow">FAQs.</span></h2>
-        <p style="font-size:14.5px;color:var(--ink-soft);margin-top:12px">Clear answers before you request a written quote or visit the showroom.</p>
+        <p class="script-note" style="margin:10px 0 4px">Honest answers, zero confusion.</p>
+        <p style="font-size:14.5px;color:var(--ink-soft);margin-top:6px">Clear answers before you request a written quote or visit the showroom.</p>
       </div>
       <div class="faq-list">
         <details>
           <summary>Can I customise the size, fabric or finish?</summary>
           <p>Yes. Share your required dimensions, material, colour and a reference photo in the Design Studio. Feasibility and options are confirmed for your design.</p>
-        </details>
-        <details>
-          <summary>Are all 40 listed designs live stock?</summary>
-          <p>No — this catalogue lists product types and interior solutions for planning and enquiries. Confirm current availability, actual photos and specs with the showroom.</p>
         </details>
         <details>
           <summary>What should I measure before ordering?</summary>
@@ -444,6 +443,7 @@
             <img class="footer-logo-full" src="assets/mangalam-logo-a-footer.png" alt="Mangalam Furnitures" width="156" height="133">
           </a>
           <p style="margin:12px 0 0;font-size:14px;color:#cfc6b2;max-width:34ch">Ready-made furniture, factory-based custom builds, modular kitchens, wardrobes and complete home interiors in Shamli.</p>
+          <p class="footer-script-sig">Crafted with care in Shamli</p>
         </div>
         <div>
           <h4>Explore</h4>

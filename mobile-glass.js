@@ -106,7 +106,6 @@
           <button type="button" class="mg-list-btn" data-mg-action="studio-brief">Review & Send Brief <span>→</span></button>
           <button type="button" class="mg-list-btn" data-mg-action="studio-new">New Furniture Brief <span>＋</span></button>
           <button type="button" class="mg-list-btn" data-mg-action="studio-attach">Add Reference Photo <span>＋</span></button>
-          <button type="button" class="mg-list-btn" data-mg-action="studio-account">Account / Sign In <span>↗</span></button>
         </div>
       </div>` : ''}
 
@@ -258,8 +257,6 @@
         document.getElementById('newBrief')?.click();
       } else if (action === 'studio-attach') {
         document.getElementById('attachButton')?.click();
-      } else if (action === 'studio-account') {
-        document.getElementById('accountButton')?.click();
       }
     });
   });
