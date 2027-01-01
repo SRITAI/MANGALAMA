@@ -9,7 +9,7 @@ const handler=(req,res)=>{
  if(req.url.startsWith('/api/')){Promise.resolve(apiRouter(req,res)).catch(err=>{console.error(err);if(!res.headersSent){res.writeHead(500,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Server error'}))}});return;}
  if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end()}
  if(req.url==='/favicon.ico'){res.writeHead(204);return res.end()}
- if(!/^\/(?:$|\?|index\.html(?:\?|$)|factory\.html(?:\?|$)|about\.html(?:\?|$)|category\.html(?:\?|$)|product\.html(?:\?|$)|checkout\.html(?:\?|$)|customise\.html(?:\?|$)|admin\.html(?:\?|$)|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/|assets\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|ttf)$|SOURCE-CATALOGUE\.pdf$)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
+ if(!/^\/(?:$|\?|index\.html(?:\?|$)|factory\.html(?:\?|$)|about\.html(?:\?|$)|category\.html(?:\?|$)|product\.html(?:\?|$)|checkout\.html(?:\?|$)|customise\.html(?:\?|$)|admin\.html(?:\?|$)|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/|assets\/catalogue\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$|assets\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|ttf)$|SOURCE-CATALOGUE\.pdf$)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
 
  let file;try{let url=decodeURIComponent(new URL(req.url,'http://localhost').pathname);file=path.resolve(root,'.'+(url==='/'?'/index.html':url));}catch{res.writeHead(400);return res.end()}
  if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end()}
@@ -29,7 +29,7 @@ function logStatus(){
  const provider=resolveProvider(process.env);
  const studioOn=!!(provider==='openrouter'?process.env.OPENROUTER_API_KEY:process.env.ANTHROPIC_API_KEY)?.trim();
  const razorOn=!!process.env.RAZORPAY_KEY_ID?.trim()&&!!process.env.RAZORPAY_KEY_SECRET?.trim();
- console.log('Manglam Furniture http://localhost:3001');
+ console.log('Mangalam Furniture http://localhost:3001');
  console.log(`Supabase: ${sb.hasPublic?(sb.hasAdmin?'connected (public + admin)':'connected (public only — add SUPABASE_SECRET_KEY for Admin/Orders)'):'not configured'}`);
  console.log(`Studio AI: ${studioOn?'enabled ('+provider+')':'guided mode (add OPENROUTER_API_KEY or ANTHROPIC_API_KEY in .env)'}`);
  console.log(`Razorpay: ${razorOn?(process.env.RAZORPAY_KEY_ID.startsWith('rzp_test_')?'test mode':'live keys set (CATALOGUE_APPROVED='+(process.env.CATALOGUE_APPROVED==='true')+')'):'disabled (add RAZORPAY_KEY_ID & RAZORPAY_KEY_SECRET in .env)'}`);

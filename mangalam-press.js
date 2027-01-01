@@ -326,64 +326,990 @@
     });
   }
 
-  /* ---------- Curated 8-Category × 5-Product Showcase (40 products, 5 consistent views each) ---------- */
+  /* ---------- Curated 8-Category × 5-Product Showcase (40 products, 4 studio angles each) ---------- */
   const FEATURED_CAT_IDS = ['living', 'bedroom', 'kitchen', 'wardrobes', 'dining', 'office', 'seating', 'interiors'];
   const CURATED_BY_CAT = {
     living: [
-      { id: 'living-1', title: 'Forest Velvet Sofa Set', price: 42900, photo: 'assets/prod-sofa-forest-1.jpg', note: '2, 3 & 5-seater options · Custom fabrics' },
-      { id: 'living-2', title: 'Curved Olive L-Shape Sofa', price: 58500, photo: 'assets/cat-living-1.jpg', note: 'Organic modular seating · Custom size' },
-      { id: 'living-3', title: 'Classic Tufted Sofa', price: 36900, photo: 'assets/cat-living-3.jpg', note: 'Plush buttoned back · Multiple shades' },
-      { id: 'living-4', title: 'Mustard Teak Frame Sofa', price: 44500, photo: 'assets/workshop-mustard.jpg', note: 'Solid teak joinery · Velvet upholstery' },
-      { id: 'living-5', title: 'Complete Living Room Suite', price: 89000, photo: 'assets/cat-living-4.jpg', note: 'Coordinated sofa, chairs & centre table' },
+      {
+        "id": "living-1",
+        "title": "Aarav 3-Seater Contemporary Fabric Sofa",
+        "price": 35900,
+        "photo": "assets/catalogue/living/aarav-3-seater-fabric-sofa/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/aarav-3-seater-fabric-sofa/01-hero.webp",
+          "assets/catalogue/living/aarav-3-seater-fabric-sofa/02-front.webp",
+          "assets/catalogue/living/aarav-3-seater-fabric-sofa/03-side.webp",
+          "assets/catalogue/living/aarav-3-seater-fabric-sofa/04-detail.webp"
+        ],
+        "note": "Sofa Sets (2, 3 and 5 Seater) · Warm Beige & more",
+        "description": "Low-profile modern 3-seater sofa crafted for Indian living rooms with breathable warm beige linen-weave upholstery, high-density pocket-spring cushions, solid ash tapered legs, and four coordinated accent pillows.",
+        "material": "Kiln-dried Solid Pine & Neem Wood Frame, High-Density 40D Foam, Linen-Weave Performance Fabric, Solid Ash Legs",
+        "finish": "Natural Matte Walnut Leg Polish, Stain-Resistant Textured Fabric",
+        "dimensions": "84 L × 34 W × 33 H in (213 × 86 × 84 cm)",
+        "colours": [
+          "Warm Beige",
+          "Slate Grey",
+          "Olive Green",
+          "Terracotta Clay"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "living-2",
+        "title": "Vihaan L-Shape Lounge Sectional Sofa",
+        "price": 55900,
+        "photo": "assets/catalogue/living/vihaan-l-shape-sectional-sofa/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/vihaan-l-shape-sectional-sofa/01-hero.webp",
+          "assets/catalogue/living/vihaan-l-shape-sectional-sofa/02-front.webp",
+          "assets/catalogue/living/vihaan-l-shape-sectional-sofa/03-side.webp",
+          "assets/catalogue/living/vihaan-l-shape-sectional-sofa/04-detail.webp"
+        ],
+        "note": "L Shape Sofa · Dove Grey & more",
+        "description": "Spacious 5-to-6-seater right-aligned L-shaped sectional sofa designed for apartment corners and open-plan halls. Soft dove-grey chenille upholstery with wide cushioned armrests, deep lounger chaise, and sturdy recessed black plinth legs.",
+        "material": "Seasoned Hardwood Frame, HR Foam + Feather-Touch Fiber Backrest, Performance Chenille Fabric",
+        "finish": "Matte Woven Chenille, Recessed Ebony Wooden Legs",
+        "dimensions": "102 L × 64 W (chaise) × 33 H in (259 × 163 × 84 cm)",
+        "colours": [
+          "Dove Grey",
+          "Warm Oatmeal",
+          "Charcoal Blue",
+          "Sand Taupe"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "living-3",
+        "title": "Nivaan Convertible Pull-Out Sofa Cum Bed",
+        "price": 38900,
+        "photo": "assets/catalogue/living/nivaan-pull-out-sofa-cum-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/nivaan-pull-out-sofa-cum-bed/01-hero.webp",
+          "assets/catalogue/living/nivaan-pull-out-sofa-cum-bed/02-front.webp",
+          "assets/catalogue/living/nivaan-pull-out-sofa-cum-bed/03-side.webp",
+          "assets/catalogue/living/nivaan-pull-out-sofa-cum-bed/04-detail.webp"
+        ],
+        "note": "Sofa Cum Bed · Slate Blue & more",
+        "description": "Dual-purpose compact 3-seater sofa that smoothly converts into a comfortable double guest bed using a heavy-duty metal pull-out trundle mechanism. Framed with warm honey Sheesham wooden side arms for enduring Indian elegance.",
+        "material": "Solid Sheesham Wood Armrests & Base Frame, Steel Pull-Out Mechanism, Breathable Cotton-Linen Fabric",
+        "finish": "Honey Teak Matte Wood Polish, Textured Slate-Blue Fabric",
+        "dimensions": "76 L × 36 W (sofa) / 72 W (bed) × 32 H in (193 × 91/183 × 81 cm)",
+        "colours": [
+          "Slate Blue",
+          "Muted Sage",
+          "Warm Charcoal",
+          "Oat Beige"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "living-4",
+        "title": "Kabir Travertine & Fluted Walnut Nested Coffee Table Set",
+        "price": 21900,
+        "photo": "assets/catalogue/living/kabir-nested-travertine-coffee-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/kabir-nested-travertine-coffee-table/01-hero.webp",
+          "assets/catalogue/living/kabir-nested-travertine-coffee-table/02-front.webp",
+          "assets/catalogue/living/kabir-nested-travertine-coffee-table/03-side.webp",
+          "assets/catalogue/living/kabir-nested-travertine-coffee-table/04-detail.webp"
+        ],
+        "note": "Centre Tables / Coffee Tables · Beige Travertine / Walnut & more",
+        "description": "Sculptural round nested coffee table duo combining honed beige travertine-finish sintered stone tops with curved fluted walnut-wood drum bases. Slides partially together to conserve floor space or separates for effortless hosting.",
+        "material": "Sintered Travertine-Look Stone Top, Bent Fluted Ash/Walnut Veneer over BWP Ply Drum Base",
+        "finish": "Matte Honed Beige Stone, Warm Natural Walnut Wood Polish",
+        "dimensions": "Large: 34 Dia × 16 H in | Small: 24 Dia × 13 H in (86×41 cm | 61×33 cm)",
+        "colours": [
+          "Beige Travertine / Walnut",
+          "White Marble / Smoked Oak",
+          "Matte Black / Honey Teak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "living-5",
+        "title": "Ishaan Fluted Sheesham TV Unit & Media Console",
+        "price": 25900,
+        "photo": "assets/catalogue/living/ishaan-fluted-sheesham-tv-unit/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/ishaan-fluted-sheesham-tv-unit/01-hero.webp",
+          "assets/catalogue/living/ishaan-fluted-sheesham-tv-unit/02-front.webp",
+          "assets/catalogue/living/ishaan-fluted-sheesham-tv-unit/03-side.webp",
+          "assets/catalogue/living/ishaan-fluted-sheesham-tv-unit/04-detail.webp"
+        ],
+        "note": "TV Units and TV Cabinets · Warm Walnut & more",
+        "description": "Streamlined 6-foot media console handcrafted from solid Sheesham wood featuring rounded vertical fluted tambour shutters, two soft-close drawers with brushed brass knobs, concealed rear cable routing, and sleek tapered metal-tipped legs.",
+        "material": "Solid Sheesham Wood Frame & Fluted Shutters, Brass Hardware, Matte Black Steel Legs",
+        "finish": "Warm Walnut Satin PU Finish, Brushed Antique Brass",
+        "dimensions": "72 L × 17 W × 20 H in (183 × 43 × 51 cm)",
+        "colours": [
+          "Warm Walnut",
+          "Honey Teak",
+          "Dark Espresso",
+          "Natural Oak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      }
     ],
     bedroom: [
-      { id: 'bedroom-1', title: 'Fluted Teak King Bed', price: 54900, photo: 'assets/cat-bedroom-1.jpg', note: 'Wide wood headboard & floating side units' },
-      { id: 'bedroom-2', title: 'Solid Wood Queen Bed', price: 41500, photo: 'assets/cat-bedroom-2.jpg', note: 'Warm timber platform · Custom storage' },
-      { id: 'bedroom-3', title: 'Arched Upholstered Bed', price: 48900, photo: 'assets/cat-bedroom-3.jpg', note: 'Soft fabric headboard · Classic curve' },
-      { id: 'bedroom-4', title: 'Tufted Storage Bed & Bench', price: 52000, photo: 'assets/cat-bedroom-4.jpg', note: 'Box/hydraulic storage options available' },
-      { id: 'bedroom-5', title: 'Panelled Platform Bed Set', price: 46500, photo: 'assets/cat-bedding-1.jpg', note: 'Minimal low frame with wall panelling' },
+      {
+        "id": "bedroom-1",
+        "title": "Reyaansh King Size Hydraulic Storage Bed",
+        "price": 48500,
+        "photo": "assets/catalogue/bedroom/reyaansh-king-hydraulic-storage-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/reyaansh-king-hydraulic-storage-bed/01-hero.webp",
+          "assets/catalogue/bedroom/reyaansh-king-hydraulic-storage-bed/02-front.webp",
+          "assets/catalogue/bedroom/reyaansh-king-hydraulic-storage-bed/03-side.webp",
+          "assets/catalogue/bedroom/reyaansh-king-hydraulic-storage-bed/04-detail.webp"
+        ],
+        "note": "King Size Beds / Hydraulic Storage Beds · Warm Walnut & more",
+        "description": "Heavy-duty Indian king-size bed engineered with dual gas-lift hydraulic pumps for effortless under-bed access. Showcases rich warm walnut Sheesham grain, gently angled slatted headboard with recessed accent groove, and smooth chamfered corners.",
+        "material": "Solid Sheesham Wood & Marine-Grade Ply Base, 150 kg German-Style Gas Hydraulic Lift Mechanism",
+        "finish": "Warm Walnut Natural Satin Polish",
+        "dimensions": "82 L × 76 W × 42 H in | Mattress: 78 × 72 in (208 × 193 × 107 cm)",
+        "colours": [
+          "Warm Walnut",
+          "Honey Oak",
+          "Classic Teak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-2",
+        "title": "Ananya Upholstered Boucle Queen Platform Bed",
+        "price": 41900,
+        "photo": "assets/catalogue/bedroom/ananya-upholstered-boucle-queen-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/ananya-upholstered-boucle-queen-bed/01-hero.webp",
+          "assets/catalogue/bedroom/ananya-upholstered-boucle-queen-bed/02-front.webp",
+          "assets/catalogue/bedroom/ananya-upholstered-boucle-queen-bed/03-side.webp",
+          "assets/catalogue/bedroom/ananya-upholstered-boucle-queen-bed/04-detail.webp"
+        ],
+        "note": "Queen Size Beds / Upholstered Beds · Oatmeal Cream & more",
+        "description": "Boutique-hotel inspired upholstered queen bed wrapped in soft cream oatmeal boucle fabric with dramatic rounded vertical channel tufting on a tall cushioned headboard and gently padded perimeter rails atop low solid oak tapered legs.",
+        "material": "Solid Hardwood Internal Structure, High-Density Foam Padding, Textured Boucle Fabric, Solid Oak Legs",
+        "finish": "Cream Oatmeal Woven Boucle, Natural Matte Oak Legs",
+        "dimensions": "84 L × 66 W × 48 H in | Mattress: 78 × 60 in (213 × 168 × 122 cm)",
+        "colours": [
+          "Oatmeal Cream",
+          "Warm Taupe",
+          "Dusty Sage",
+          "Dove Grey"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-3",
+        "title": "Samar Box Storage Solid Wood Bed with Side Drawers",
+        "price": 43500,
+        "photo": "assets/catalogue/bedroom/samar-box-storage-brass-inlay-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/samar-box-storage-brass-inlay-bed/01-hero.webp",
+          "assets/catalogue/bedroom/samar-box-storage-brass-inlay-bed/02-front.webp",
+          "assets/catalogue/bedroom/samar-box-storage-brass-inlay-bed/03-side.webp",
+          "assets/catalogue/bedroom/samar-box-storage-brass-inlay-bed/04-detail.webp"
+        ],
+        "note": "Box Storage Beds · Rich Teak & more",
+        "description": "Crafted from solid teak-toned Sheesham wood featuring an understated geometric chevron brass inlay across the headboard and smooth ball-bearing side pull-out box drawers for effortless everyday linen and clothing storage.",
+        "material": "Solid Sheesham Wood, Brushed Brass Inlay Strips, Soft-Close Telescopic Drawer Channels",
+        "finish": "Rich Teak Satin Polish, Antique Brushed Brass",
+        "dimensions": "82 L × 75 W × 40 H in | Mattress: 78 × 72 in (208 × 191 × 102 cm)",
+        "colours": [
+          "Rich Teak",
+          "Warm Walnut",
+          "Dark Espresso"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-4",
+        "title": "Mira Rattan Cane & Walnut Bedside Table",
+        "price": 8490,
+        "photo": "assets/catalogue/bedroom/mira-fluted-cane-bedside-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/mira-fluted-cane-bedside-table/01-hero.webp",
+          "assets/catalogue/bedroom/mira-fluted-cane-bedside-table/02-front.webp",
+          "assets/catalogue/bedroom/mira-fluted-cane-bedside-table/03-side.webp",
+          "assets/catalogue/bedroom/mira-fluted-cane-bedside-table/04-detail.webp"
+        ],
+        "note": "Bedside Tables · Walnut / Natural Cane & more",
+        "description": "Compact two-drawer nightstand uniting rich warm walnut wood with airy handwoven hexagonal rattan cane paneling on the upper drawer, finished with turned antique brass knobs and mid-century splayed solid wood legs.",
+        "material": "Solid Mango/Sheesham Wood Frame, Natural Rattan Cane Webbing, Antique Brass Knobs",
+        "finish": "Natural Matte Walnut Polish, Clear-Coated Cane",
+        "dimensions": "20 L × 16 W × 22 H in (51 × 41 × 56 cm)",
+        "colours": [
+          "Walnut / Natural Cane",
+          "Honey Oak / Natural Cane",
+          "Matte Black / Natural Cane"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-5",
+        "title": "Kavya Arched Mirror Dressing Table with Stool",
+        "price": 19500,
+        "photo": "assets/catalogue/bedroom/kavya-arched-vanity-dressing-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/kavya-arched-vanity-dressing-table/01-hero.webp",
+          "assets/catalogue/bedroom/kavya-arched-vanity-dressing-table/02-front.webp",
+          "assets/catalogue/bedroom/kavya-arched-vanity-dressing-table/03-side.webp",
+          "assets/catalogue/bedroom/kavya-arched-vanity-dressing-table/04-detail.webp"
+        ],
+        "note": "Dressing Tables · Warm Oak / Cream & more",
+        "description": "Refined compact bedroom vanity showcasing a tall arched brass-bezel mirror, warm oak fluted-front organizer drawers with soft velvet divider trays, curved side edges, and a matching cream boucle cushioned dressing stool that tucks neatly underneath.",
+        "material": "HDHMR / Solid Oak Veneer Frame, 5 mm Copper-Free Mirror, Brushed Brass Rim, Boucle Stool",
+        "finish": "Natural Matte Warm Oak, Satin Brushed Brass",
+        "dimensions": "36 L × 17 W × 66 H in (table height 30 in) (91 × 43 × 168 cm)",
+        "colours": [
+          "Warm Oak / Cream",
+          "Walnut / Beige",
+          "Matte Ivory / Brass"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      }
     ],
     kitchen: [
-      { id: 'kitchen-1', title: 'Sage L-Shape Kitchen', price: 145000, photo: 'assets/cat-kitchen-1.jpg', note: 'Open shelving & matte cabinetry' },
-      { id: 'kitchen-2', title: 'White U-Shape Kitchen', price: 185000, photo: 'assets/cat-kitchen-2.jpg', note: 'High-utility wrap-around layout' },
-      { id: 'kitchen-3', title: 'Bright Island Kitchen', price: 225000, photo: 'assets/cat-kitchen-3.jpg', note: 'Central prep island & tall pantry' },
-      { id: 'kitchen-4', title: 'Charcoal Parallel Kitchen', price: 168000, photo: 'assets/cat-kitchen-4.jpg', note: 'Gloss shutters & marble counter pairing' },
-      { id: 'kitchen-5', title: 'Custom Island Kitchen Plan', price: 195000, photo: 'assets/cutout-service-interiors.png', isCutout: true, note: 'Oak flutes, sage shutters & blueprint plan' },
+      {
+        "id": "kitchen-1",
+        "title": "Verma Heritage L-Shape Modular Kitchen",
+        "price": 189000,
+        "photo": "assets/catalogue/kitchen/verma-l-shape-sage-oak-kitchen/01-hero.webp",
+        "images": [
+          "assets/catalogue/kitchen/verma-l-shape-sage-oak-kitchen/01-hero.webp",
+          "assets/catalogue/kitchen/verma-l-shape-sage-oak-kitchen/02-front.webp",
+          "assets/catalogue/kitchen/verma-l-shape-sage-oak-kitchen/03-side.webp",
+          "assets/catalogue/kitchen/verma-l-shape-sage-oak-kitchen/04-detail.webp"
+        ],
+        "note": "L Shape Kitchen · Sage Green / Warm Oak & more",
+        "description": "India's bestselling 2BHK/3BHK L-shaped kitchen layout balancing an ergonomic work triangle with effortless elegance. Features handleless J-pull matte sage-green lower cabinets, warm fluted oak overhead shutters, crisp white quartz worktop, and tandem drawer organizers.",
+        "material": "BWR Marine Plywood Carcass, HDHMR Shutters, 18 mm Engineered Quartz Top, Hettich/Hafele Soft-Close",
+        "finish": "Super-Matte Anti-Fingerprint Sage Green Laminate & Warm Oak Veneer",
+        "dimensions": "10 ft × 8 ft Standard L-Run (Customisable to site)",
+        "colours": [
+          "Sage Green / Warm Oak",
+          "Olive / Ivory",
+          "Dusty Blue / Walnut"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "kitchen-2",
+        "title": "Aurelia U-Shape Luxury Acrylic Modular Kitchen",
+        "price": 295000,
+        "photo": "assets/catalogue/kitchen/aurelia-u-shape-luxury-acrylic-kitchen/01-hero.webp",
+        "images": [
+          "assets/catalogue/kitchen/aurelia-u-shape-luxury-acrylic-kitchen/01-hero.webp",
+          "assets/catalogue/kitchen/aurelia-u-shape-luxury-acrylic-kitchen/02-front.webp",
+          "assets/catalogue/kitchen/aurelia-u-shape-luxury-acrylic-kitchen/03-side.webp",
+          "assets/catalogue/kitchen/aurelia-u-shape-luxury-acrylic-kitchen/04-detail.webp"
+        ],
+        "note": "U Shape Kitchen · Champagne / Smoked Walnut & more",
+        "description": "Generous U-shaped modular kitchen engineered for independent homes and joint families needing maximum countertop prep space. Pairs high-gloss champagne taupe acrylic uppers with rich smoked charcoal-walnut lowers, tall oven tower, and white veined quartz wrap-around counters.",
+        "material": "HDHMR / BWP Ply Carcass, 1.5 mm High-Gloss German Acrylic Shutters, Calacatta Quartz",
+        "finish": "Champagne Taupe Gloss Acrylic & Matte Smoked Walnut Woodgrain",
+        "dimensions": "12 ft × 10 ft U-Layout (Customisable)",
+        "colours": [
+          "Champagne / Smoked Walnut",
+          "Pearl White / Charcoal",
+          "Cashmere / Teak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "kitchen-3",
+        "title": "Solace Compact Straight-Line Modular Kitchen",
+        "price": 128000,
+        "photo": "assets/catalogue/kitchen/solace-compact-straight-kitchen/01-hero.webp",
+        "images": [
+          "assets/catalogue/kitchen/solace-compact-straight-kitchen/01-hero.webp",
+          "assets/catalogue/kitchen/solace-compact-straight-kitchen/02-front.webp",
+          "assets/catalogue/kitchen/solace-compact-straight-kitchen/03-side.webp",
+          "assets/catalogue/kitchen/solace-compact-straight-kitchen/04-detail.webp"
+        ],
+        "note": "Straight Kitchen · Ivory / Terracotta-Oak & more",
+        "description": "Smart single-wall modular kitchen designed for sleek studio flats and compact Indian builder floors. Features warm terracotta-teak base cabinets, airy matte ivory upper shutters, concealed hood fascia, pull-out bottle rack, and brushed brass faucet accents.",
+        "material": "BWR Marine Ply Carcass, Zero-Bubble Matte Laminate HDHMR Shutters, Engineered White Quartz",
+        "finish": "Matte Ivory Upper & Warm Muted Terracotta-Oak Lower",
+        "dimensions": "10 ft Linear Run × 2 ft Depth (Customisable)",
+        "colours": [
+          "Ivory / Terracotta-Oak",
+          "Beige / Walnut",
+          "Soft Grey / Honey Teak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "kitchen-4",
+        "title": "Zenith Parallel Galley Modular Kitchen",
+        "price": 225000,
+        "photo": "assets/catalogue/kitchen/zenith-parallel-fluted-glass-kitchen/01-hero.webp",
+        "images": [
+          "assets/catalogue/kitchen/zenith-parallel-fluted-glass-kitchen/01-hero.webp",
+          "assets/catalogue/kitchen/zenith-parallel-fluted-glass-kitchen/02-front.webp",
+          "assets/catalogue/kitchen/zenith-parallel-fluted-glass-kitchen/03-side.webp",
+          "assets/catalogue/kitchen/zenith-parallel-fluted-glass-kitchen/04-detail.webp"
+        ],
+        "note": "Parallel Kitchen · Slate Navy / White & more",
+        "description": "High-efficiency twin-counter parallel kitchen cleanly separating wet washing and dry cooking zones. Elevated with deep slate-navy matte base cabinets, backlit ribbed fluted-glass overhead shutters in matte-black aluminium frames, and pure white quartz worktops.",
+        "material": "BWP Waterproof Ply, Fluted Toughened Glass with Aluminium Profile, HDHMR Matte PU Shutters",
+        "finish": "Matte Slate Navy & Warm White Quartz, Backlit Ribbed Glass",
+        "dimensions": "11 ft × 8 ft Twin Parallel Runs (4 ft Clear Aisle)",
+        "colours": [
+          "Slate Navy / White",
+          "Forest Green / Oak",
+          "Charcoal / Greige"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "kitchen-5",
+        "title": "Imperial Island Modular Kitchen with Breakfast Counter",
+        "price": 465000,
+        "photo": "assets/catalogue/kitchen/imperial-island-modular-kitchen/01-hero.webp",
+        "images": [
+          "assets/catalogue/kitchen/imperial-island-modular-kitchen/01-hero.webp",
+          "assets/catalogue/kitchen/imperial-island-modular-kitchen/02-front.webp",
+          "assets/catalogue/kitchen/imperial-island-modular-kitchen/03-side.webp",
+          "assets/catalogue/kitchen/imperial-island-modular-kitchen/04-detail.webp"
+        ],
+        "note": "Island Kitchen · Warm Walnut / White Quartz & more",
+        "description": "Architectural showpiece kitchen designed for luxury villas and open-plan living-dining halls. Anchored by a monolithic waterfall white Calacatta quartz island with fluted walnut front panel, three upholstered counter stools, and a floor-to-ceiling warm walnut tall cabinetry wall.",
+        "material": "Marine BWP Ply, Natural Walnut Veneer with Matte PU, Bookmatched Calacatta Quartz Waterfall",
+        "finish": "Satin Warm Walnut Veneer, Veined White Quartz, Brushed Brass Accents",
+        "dimensions": "14 ft × 12 ft | Island: 7 ft × 3 ft (Customisable)",
+        "colours": [
+          "Warm Walnut / White Quartz",
+          "Smoked Oak / Grey Marble",
+          "Cashmere / Travertine"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      }
     ],
     wardrobes: [
-      { id: 'wardrobes-1', title: 'Hinged Ivory Wardrobe', price: 68000, photo: 'assets/cat-wardrobes-1.jpg', note: 'Floor-to-ceiling with wooden handles' },
-      { id: 'wardrobes-2', title: 'Walk-in Closet Layout', price: 135000, photo: 'assets/cat-wardrobes-2.jpg', note: 'Open rails, drawers & custom lighting' },
-      { id: 'wardrobes-3', title: 'Sliding Door Wardrobe', price: 79500, photo: 'assets/cat-wardrobes-3.jpg', note: 'Space-saving tracks · Custom interiors' },
-      { id: 'wardrobes-4', title: 'Fluted Timber Wardrobe', price: 74900, photo: 'assets/cat-wardrobes-4.jpg', note: 'Warm vertical grain · Soft-close hinges' },
-      { id: 'wardrobes-5', title: 'Wardrobe & Bench Set', price: 56000, photo: 'assets/cat-kids-1.jpg', note: 'Two-tone shutters with storage bench' },
+      {
+        "id": "wardrobes-1",
+        "title": "Aaradhya 2-Door Sliding Mirror & Walnut Wardrobe",
+        "price": 64900,
+        "photo": "assets/catalogue/wardrobes/aaradhya-sliding-mirror-walnut-wardrobe/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/aaradhya-sliding-mirror-walnut-wardrobe/01-hero.webp",
+          "assets/catalogue/wardrobes/aaradhya-sliding-mirror-walnut-wardrobe/02-front.webp",
+          "assets/catalogue/wardrobes/aaradhya-sliding-mirror-walnut-wardrobe/03-side.webp",
+          "assets/catalogue/wardrobes/aaradhya-sliding-mirror-walnut-wardrobe/04-detail.webp"
+        ],
+        "note": "Sliding Door Wardrobe / Mirror Wardrobe · Walnut / Mirror & more",
+        "description": "Space-saving floor-to-ceiling 2-door sliding wardrobe eliminating swing clearance in urban bedrooms. Combines a warm horizontal-grain matte walnut sliding panel with a champagne-bronze aluminium framed full-length dressing mirror panel.",
+        "material": "BWR Ply / HDHMR Carcass, 5 mm Tempered Mirror, Soft-Close Aluminium Sliding Tracks",
+        "finish": "Matte Warm Walnut Laminate & Champagne Bronze Anodized Frame",
+        "dimensions": "72 L × 24 W × 84 H in (6 ft × 2 ft × 7 ft; loft optional to 9 ft)",
+        "colours": [
+          "Walnut / Mirror",
+          "Ivory / Mirror",
+          "Smoked Oak / Tinted Mirror"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-2",
+        "title": "Eshan 4-Door Hinged Matte Wardrobe with Loft",
+        "price": 82500,
+        "photo": "assets/catalogue/wardrobes/eshan-4-door-hinged-loft-wardrobe/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/eshan-4-door-hinged-loft-wardrobe/01-hero.webp",
+          "assets/catalogue/wardrobes/eshan-4-door-hinged-loft-wardrobe/02-front.webp",
+          "assets/catalogue/wardrobes/eshan-4-door-hinged-loft-wardrobe/03-side.webp",
+          "assets/catalogue/wardrobes/eshan-4-door-hinged-loft-wardrobe/04-detail.webp"
+        ],
+        "note": "Hinged Door Wardrobe / Loft Wardrobe · Cashmere Greige / Oak & more",
+        "description": "Floor-to-ceiling 4-door hinged wardrobe topped with matching seamless overhead loft cabinets. Finished in calming anti-fingerprint cashmere greige matte laminate accented by elongated integrated warm oak recessed handles.",
+        "material": "HDHMR Shutters, BWR Ply Internal Carcass, Soft-Close Concealed Hinges",
+        "finish": "Super-Matte Cashmere Greige & Warm Natural Oak Handles",
+        "dimensions": "84 L × 24 W × 96 H in (7 ft × 2 ft × 8 ft incl. loft)",
+        "colours": [
+          "Cashmere Greige / Oak",
+          "Pearl White / Walnut",
+          "Sage Mist / Oak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-3",
+        "title": "Celeste Bronze Tinted Glass-Door Display Wardrobe",
+        "price": 108000,
+        "photo": "assets/catalogue/wardrobes/celeste-bronze-glass-door-wardrobe/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/celeste-bronze-glass-door-wardrobe/01-hero.webp",
+          "assets/catalogue/wardrobes/celeste-bronze-glass-door-wardrobe/02-front.webp",
+          "assets/catalogue/wardrobes/celeste-bronze-glass-door-wardrobe/03-side.webp",
+          "assets/catalogue/wardrobes/celeste-bronze-glass-door-wardrobe/04-detail.webp"
+        ],
+        "note": "Glass Door Wardrobe · Bronze Glass / Black Frame & more",
+        "description": "Boutique-luxury 3-door hinged display wardrobe featuring translucent smoky bronze toughened glass framed in ultra-slim matte-black aluminium profiles. Integrated vertical warm LED interior lighting reveals dark walnut shelves, hanging rails, and sleek organizers.",
+        "material": "Anodized Aluminium Frame, 6 mm Tinted Bronze Toughened Glass, Walnut Veneer HDHMR Interior",
+        "finish": "Smoky Bronze Glass, Matte Black Aluminium, Warm 3000K Internal LED",
+        "dimensions": "72 L × 24 W × 84 H in (6 ft × 2 ft × 7 ft)",
+        "colours": [
+          "Bronze Glass / Black Frame",
+          "Smoky Grey Glass / Champagne Frame",
+          "Fluted Clear / Black"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-4",
+        "title": "Veda Fluted Oak & Champagne Gold Wardrobe",
+        "price": 88500,
+        "photo": "assets/catalogue/wardrobes/veda-fluted-oak-champagne-wardrobe/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/veda-fluted-oak-champagne-wardrobe/01-hero.webp",
+          "assets/catalogue/wardrobes/veda-fluted-oak-champagne-wardrobe/02-front.webp",
+          "assets/catalogue/wardrobes/veda-fluted-oak-champagne-wardrobe/03-side.webp",
+          "assets/catalogue/wardrobes/veda-fluted-oak-champagne-wardrobe/04-detail.webp"
+        ],
+        "note": "Fluted Wardrobe · Warm Oak / Champagne & more",
+        "description": "Statement 3-door modern bedroom wardrobe wrapped in finely machined vertical fluted oak wood slats contrasted with a sleek recessed matte ivory center band and tall brushed champagne-gold tubular bar handles.",
+        "material": "CNC-Machined Fluted Oak Veneer HDHMR, Solid Brass-Plated Long Handles, Soft-Close Hardware",
+        "finish": "Natural Warm Matte Fluted Oak, Matte Ivory Center Trim, Champagne Gold",
+        "dimensions": "72 L × 24 W × 84 H in (6 ft × 2 ft × 7 ft)",
+        "colours": [
+          "Warm Oak / Champagne",
+          "Rich Walnut / Brass",
+          "Espresso / Matte Black"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-5",
+        "title": "Monarch L-Corner Walk-In Open Wardrobe System",
+        "price": 168000,
+        "photo": "assets/catalogue/wardrobes/monarch-l-corner-walk-in-wardrobe/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/monarch-l-corner-walk-in-wardrobe/01-hero.webp",
+          "assets/catalogue/wardrobes/monarch-l-corner-walk-in-wardrobe/02-front.webp",
+          "assets/catalogue/wardrobes/monarch-l-corner-walk-in-wardrobe/03-side.webp",
+          "assets/catalogue/wardrobes/monarch-l-corner-walk-in-wardrobe/04-detail.webp"
+        ],
+        "note": "Walk-in Wardrobe / Open Wardrobe · Smoked Walnut & more",
+        "description": "Modular boutique open walk-in closet unit crafted in dark smoked walnut veneer. Configured with illuminated double hanging bays, adjustable fold shelves, glass-top pull-out jewelry drawer, dedicated shoe tiers, and sleek trouser organizer.",
+        "material": "BWR Ply & Smoked Walnut Veneer, Matte Black Steel Rails, Tempered Clear Glass Tray",
+        "finish": "Smoked Dark Walnut Matte PU, Warm Recessed Shelf LEDs",
+        "dimensions": "84 L × 60 W (return) × 84 H in (Customisable to room)",
+        "colours": [
+          "Smoked Walnut",
+          "Natural Oak",
+          "Charcoal Linen Laminate"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      }
     ],
     dining: [
-      { id: 'dining-1', title: '6-Seater Teak & Cane Set', price: 49900, photo: 'assets/cat-dining-1.jpg', note: 'Sculpted pedestal base · Woven chairs' },
-      { id: 'dining-2', title: '8-Seater Velvet Dining', price: 72500, photo: 'assets/cat-dining-2.jpg', note: 'Statement marble top & emerald chairs' },
-      { id: 'dining-3', title: 'Round Dining Table Set', price: 42000, photo: 'assets/cat-dining-3.jpg', note: 'Intimate curved seating for 4 to 6' },
-      { id: 'dining-4', title: 'Dining & Crockery Cabinet', price: 61500, photo: 'assets/cat-dining-4.jpg', note: 'Coordinated dining chairs & sideboard' },
-      { id: 'dining-5', title: 'Cafe & Bistro Dining Set', price: 34900, photo: 'assets/cat-commercial-2.jpg', note: 'Commercial-ready solid timber & steel' },
+      {
+        "id": "dining-1",
+        "title": "Aaravya 6-Seater Sintered Stone Dining Set",
+        "price": 92500,
+        "photo": "assets/catalogue/dining/aaravya-6-seater-sintered-stone-dining-set/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/aaravya-6-seater-sintered-stone-dining-set/01-hero.webp",
+          "assets/catalogue/dining/aaravya-6-seater-sintered-stone-dining-set/02-front.webp",
+          "assets/catalogue/dining/aaravya-6-seater-sintered-stone-dining-set/03-side.webp",
+          "assets/catalogue/dining/aaravya-6-seater-sintered-stone-dining-set/04-detail.webp"
+        ],
+        "note": "4, 6 and 8 Seater Dining Sets · White Stone / Taupe Chairs & more",
+        "description": "Showstopping contemporary 6-seater dining set combining a heat- and stain-resistant white matte sintered stone tabletop over dual fluted dark walnut pedestal legs, accompanied by six curved-back upholstered warm taupe dining chairs.",
+        "material": "15 mm Matte Sintered Stone Top, Fluted Solid Walnut Pedestal, Performance Fabric Chairs",
+        "finish": "Honed Veined White Stone, Rich Dark Walnut Matte PU, Warm Taupe Fabric",
+        "dimensions": "Table: 72 L × 36 W × 30 H in | Chair: 19 L × 21 W × 32 H in",
+        "colours": [
+          "White Stone / Taupe Chairs",
+          "Grey Stone / Charcoal",
+          "Travertine / Ivory"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "dining-2",
+        "title": "Taksh 4-Seater Solid Sheesham & Cane Dining Set",
+        "price": 42900,
+        "photo": "assets/catalogue/dining/taksh-4-seater-sheesham-cane-dining-set/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/taksh-4-seater-sheesham-cane-dining-set/01-hero.webp",
+          "assets/catalogue/dining/taksh-4-seater-sheesham-cane-dining-set/02-front.webp",
+          "assets/catalogue/dining/taksh-4-seater-sheesham-cane-dining-set/03-side.webp",
+          "assets/catalogue/dining/taksh-4-seater-sheesham-cane-dining-set/04-detail.webp"
+        ],
+        "note": "4, 6 and 8 Seater Dining Sets · Honey Teak & more",
+        "description": "Compact warm dining ensemble built for modern urban apartments. Features a chamfered solid honey-teak Sheesham tabletop on flared legs paired with four breathable woven rattan cane-back wooden chairs with removable ivory linen seat cushions.",
+        "material": "100% Solid Sheesham Wood, Natural Rattan Cane Backrest, Ivory Cotton-Linen Cushions",
+        "finish": "Natural Honey Teak Matte Wood Polish",
+        "dimensions": "Table: 48 L × 34 W × 30 H in | Chair: 18 L × 19 W × 33 H in",
+        "colours": [
+          "Honey Teak",
+          "Warm Walnut",
+          "Natural Oak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "dining-3",
+        "title": "Navya 8-Seater Live-Edge Royal Teak Dining Table",
+        "price": 74900,
+        "photo": "assets/catalogue/dining/navya-8-seater-live-edge-teak-dining-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/navya-8-seater-live-edge-teak-dining-table/01-hero.webp",
+          "assets/catalogue/dining/navya-8-seater-live-edge-teak-dining-table/02-front.webp",
+          "assets/catalogue/dining/navya-8-seater-live-edge-teak-dining-table/03-side.webp",
+          "assets/catalogue/dining/navya-8-seater-live-edge-teak-dining-table/04-detail.webp"
+        ],
+        "note": "Dining Tables · Natural Teak / Black Steel & more",
+        "description": "Statement architectural 8-seater dining table milled from solid seasoned teak planks showcasing subtle organic live-edge contours, rich matte timber grain, and sculptural matte-black powder-coated steel trestle legs with brass tie-rod accents.",
+        "material": "Solid Seasoned Teak Wood Slab (40 mm thick), Powder-Coated Heavy Gauge Steel Base",
+        "finish": "Natural Raw Matte Teak Oil, Textured Matte Black Steel",
+        "dimensions": "96 L × 40 W × 30 H in (244 × 102 × 76 cm)",
+        "colours": [
+          "Natural Teak / Black Steel",
+          "Walnut Teak / Bronze Base"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "dining-4",
+        "title": "Vesper Fluted Walnut & Brass Home Bar Cabinet",
+        "price": 38500,
+        "photo": "assets/catalogue/dining/vesper-fluted-walnut-bar-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/vesper-fluted-walnut-bar-cabinet/01-hero.webp",
+          "assets/catalogue/dining/vesper-fluted-walnut-bar-cabinet/02-front.webp",
+          "assets/catalogue/dining/vesper-fluted-walnut-bar-cabinet/03-side.webp",
+          "assets/catalogue/dining/vesper-fluted-walnut-bar-cabinet/04-detail.webp"
+        ],
+        "note": "Bar Cabinets · Dark Walnut / Brass & more",
+        "description": "Compact luxury home bar cabinet styled with curved fluted dark walnut tambour doors, brushed brass frame legs, and a white veined marble top serving ledge. Opens to reveal diamond wine-bottle cubbies, hanging stemware rails, and warm internal lighting.",
+        "material": "Walnut Veneer over BWR Ply, Natural White Marble Top Ledge, Brushed Brass Steel Base",
+        "finish": "Rich Dark Walnut Satin PU, Honed White Marble, Antique Brushed Brass",
+        "dimensions": "36 L × 18 W × 54 H in (91 × 46 × 137 cm)",
+        "colours": [
+          "Dark Walnut / Brass",
+          "Natural Oak / Brass",
+          "Matte Black / Gold"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "dining-5",
+        "title": "Riva Crockery Display Unit & Sideboard Buffet",
+        "price": 49500,
+        "photo": "assets/catalogue/dining/riva-crockery-display-buffet-unit/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/riva-crockery-display-buffet-unit/01-hero.webp",
+          "assets/catalogue/dining/riva-crockery-display-buffet-unit/02-front.webp",
+          "assets/catalogue/dining/riva-crockery-display-buffet-unit/03-side.webp",
+          "assets/catalogue/dining/riva-crockery-display-buffet-unit/04-detail.webp"
+        ],
+        "note": "Crockery Units / Buffet Cabinets · Warm Oak / Ivory & more",
+        "description": "Dual-zone dining storage uniting a warm oak 3-door lower buffet sideboard with an upper tall twin fluted-glass display hutch illuminated by subtle warm strip LEDs—ideal for showcasing fine dinnerware while hiding everyday serveware.",
+        "material": "BWR Ply & Warm Oak Veneer, Ribbed Fluted Toughened Glass, Brushed Brass Pulls",
+        "finish": "Natural Warm Oak & Soft Matte Ivory Interior",
+        "dimensions": "48 L × 18 W × 76 H in (122 × 46 × 193 cm)",
+        "colours": [
+          "Warm Oak / Ivory",
+          "Walnut / Bronze Glass",
+          "Teak / Clear Glass"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      }
     ],
     office: [
-      { id: 'office-1', title: 'Solid Walnut Executive Desk', price: 28900, photo: 'assets/cat-office-1.jpg', note: 'Hand-finished desk with curved chair' },
-      { id: 'office-2', title: 'Home Studio Workstation', price: 36500, photo: 'assets/cat-office-2.jpg', note: 'Wide dual-screen setup & open shelving' },
-      { id: 'office-3', title: 'Modern Study Table', price: 14900, photo: 'assets/cat-office-3.jpg', note: 'Clean trestle frame · Compact rooms' },
-      { id: 'office-4', title: 'Conference & Window Desk', price: 64000, photo: 'assets/cat-office-4.jpg', note: 'Long span office table · Custom wiring' },
-      { id: 'office-5', title: 'Minimal Study Corner', price: 16500, photo: 'assets/cat-decor-4.jpg', note: 'Light matte finish for focused workspaces' },
+      {
+        "id": "office-1",
+        "title": "Apex Walnut & Matte-Black Executive Director Desk",
+        "price": 44900,
+        "photo": "assets/catalogue/office/apex-walnut-executive-director-desk/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/apex-walnut-executive-director-desk/01-hero.webp",
+          "assets/catalogue/office/apex-walnut-executive-director-desk/02-front.webp",
+          "assets/catalogue/office/apex-walnut-executive-director-desk/03-side.webp",
+          "assets/catalogue/office/apex-walnut-executive-director-desk/04-detail.webp"
+        ],
+        "note": "Executive Desks / Office Tables · Smoked Walnut / Black & more",
+        "description": "Commanding 6-foot director desk crafted in rich smoked walnut veneer with chamfered edges, integrated dark charcoal leatherette writing pad, fluted modesty front panel, concealed flip-top wire-management box, and side 3-drawer lockable credenza pedestal.",
+        "material": "BWR Ply & Smoked Walnut Veneer, Powder-Coated Steel Frame, PU Leatherette Pad",
+        "finish": "Rich Smoked Walnut Satin PU, Matte Black Powder Coat",
+        "dimensions": "72 L × 34 W × 30 H in (183 × 86 × 76 cm)",
+        "colours": [
+          "Smoked Walnut / Black",
+          "Warm Teak / Charcoal",
+          "Dark Espresso / Brass"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "office-2",
+        "title": "ErgoPro High-Back Mesh Ergonomic Office Chair",
+        "price": 15500,
+        "photo": "assets/catalogue/office/ergopro-high-back-mesh-office-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/ergopro-high-back-mesh-office-chair/01-hero.webp",
+          "assets/catalogue/office/ergopro-high-back-mesh-office-chair/02-front.webp",
+          "assets/catalogue/office/ergopro-high-back-mesh-office-chair/03-side.webp",
+          "assets/catalogue/office/ergopro-high-back-mesh-office-chair/04-detail.webp"
+        ],
+        "note": "Office Chairs · Charcoal Black & more",
+        "description": "All-day posture-support ergonomic chair tailored for corporate executives and hybrid home offices. Features breathable charcoal elastic mesh, adaptive dynamic lumbar cushion, adjustable headrest, 3D PU armrests, multi-lock synchro-tilt, and polished aluminium caster base.",
+        "material": "Breathable Korean Mesh, Molded Cold-Cure Foam Seat, Die-Cast Aluminium 5-Star Base",
+        "finish": "Matte Charcoal Black & Brushed Silver Aluminium",
+        "dimensions": "26 L × 26 W × 46–50 H in (Adjustable Seat: 18–22 in)",
+        "colours": [
+          "Charcoal Black",
+          "Slate Grey",
+          "Space Black / Chrome"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "office-3",
+        "title": "Scholar Compact Solid Oak Study Table with Hutch",
+        "price": 17500,
+        "photo": "assets/catalogue/office/scholar-compact-oak-study-table-hutch/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/scholar-compact-oak-study-table-hutch/01-hero.webp",
+          "assets/catalogue/office/scholar-compact-oak-study-table-hutch/02-front.webp",
+          "assets/catalogue/office/scholar-compact-oak-study-table-hutch/03-side.webp",
+          "assets/catalogue/office/scholar-compact-oak-study-table-hutch/04-detail.webp"
+        ],
+        "note": "Study Tables · Natural Oak & more",
+        "description": "Clutter-free 4-foot Scandinavian-Indian study desk built for students and home offices. Offers two under-desk stationery drawers, a raised minimalist rear desktop hutch shelf with brass retaining bar, smooth chamfered edges, and integrated cable port.",
+        "material": "Solid White Oak / Ash Wood Frame, Soft-Close Drawers, Brushed Brass Bar Accent",
+        "finish": "Clear Matte Natural Oak Polish",
+        "dimensions": "48 L × 24 W × 38 H in (Desk Surface: 30 in) (122 × 61 × 97 cm)",
+        "colours": [
+          "Natural Oak",
+          "Honey Teak",
+          "Warm Walnut"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "office-4",
+        "title": "Atlas Modular 5-Tier Arched Open Bookshelf",
+        "price": 19900,
+        "photo": "assets/catalogue/office/atlas-modular-arched-bookshelf/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/atlas-modular-arched-bookshelf/01-hero.webp",
+          "assets/catalogue/office/atlas-modular-arched-bookshelf/02-front.webp",
+          "assets/catalogue/office/atlas-modular-arched-bookshelf/03-side.webp",
+          "assets/catalogue/office/atlas-modular-arched-bookshelf/04-detail.webp"
+        ],
+        "note": "Bookshelves · Walnut / Matte Black & more",
+        "description": "Architectural arched-crown tall bookshelf pairing rich warm walnut shelves with a slender matte-black steel frame and two lower closed fluted wooden drawers—striking the ideal balance between open display and concealed office/home storage.",
+        "material": "Solid Walnut / Veneered HDHMR Shelves, Matte Black Powder-Coated Steel Frame",
+        "finish": "Warm Natural Walnut Matte PU, Fine-Textured Matte Black Steel",
+        "dimensions": "36 L × 14 W × 76 H in (91 × 36 × 193 cm)",
+        "colours": [
+          "Walnut / Matte Black",
+          "Natural Oak / Brushed Brass",
+          "Espresso / Black"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "office-5",
+        "title": "Crest Modern Curved Reception Desk",
+        "price": 61500,
+        "photo": "assets/catalogue/office/crest-modern-curved-reception-desk/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/crest-modern-curved-reception-desk/01-hero.webp",
+          "assets/catalogue/office/crest-modern-curved-reception-desk/02-front.webp",
+          "assets/catalogue/office/crest-modern-curved-reception-desk/03-side.webp",
+          "assets/catalogue/office/crest-modern-curved-reception-desk/04-detail.webp"
+        ],
+        "note": "Reception Desks · White / Walnut & more",
+        "description": "Welcoming 6-foot commercial reception counter tailored for boutiques, clinics, hotels, and corporate offices. Contrasts seamless crisp matte-white curved Corian paneling with warm vertical walnut wood slat accents and a soft recessed warm LED toe-kick glow.",
+        "material": "BWR Ply, Seamless White Acrylic/Corian Solid Surface, Vertical Walnut Wood Slats",
+        "finish": "Matte Pure White Solid Surface, Satin Warm Walnut, 3000K LED Cove Base",
+        "dimensions": "72 L × 28 W × 42 H in (Inner Worktop: 30 in) (183 × 71 × 107 cm)",
+        "colours": [
+          "White / Walnut",
+          "White / Light Oak",
+          "Charcoal / Teak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      }
     ],
     seating: [
-      { id: 'seating-1', title: 'Boucle & Leather Accent Chair', price: 16900, photo: 'assets/cat-seating-1.jpg', note: 'Architectural curved arm · Statement piece' },
-      { id: 'seating-2', title: 'Tufted Ivory Lounge Chair', price: 19500, photo: 'assets/cat-seating-2.jpg', note: 'Soft buttoned shell · Classic silhouette' },
-      { id: 'seating-3', title: 'Mustard Reading Chair', price: 14500, photo: 'assets/cat-seating-3.jpg', note: 'Bold yellow upholstery · Corner accent' },
-      { id: 'seating-4', title: 'Wood & Fabric Dining Chair', price: 7900, photo: 'assets/cat-seating-4.jpg', note: 'Ergonomic winged back · Custom fabric' },
-      { id: 'seating-5', title: 'Bistro & Cafe Seating', price: 6500, photo: 'assets/cat-commercial-4.jpg', note: 'Durable curved-back cafe chairs' },
+      {
+        "id": "seating-1",
+        "title": "Sora Velvet Scalloped Accent Armchair",
+        "price": 14500,
+        "photo": "assets/catalogue/seating/sora-velvet-scalloped-accent-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/sora-velvet-scalloped-accent-chair/01-hero.webp",
+          "assets/catalogue/seating/sora-velvet-scalloped-accent-chair/02-front.webp",
+          "assets/catalogue/seating/sora-velvet-scalloped-accent-chair/03-side.webp",
+          "assets/catalogue/seating/sora-velvet-scalloped-accent-chair/04-detail.webp"
+        ],
+        "note": "Accent Chairs · Olive Green & more",
+        "description": "Statement living-room or bedroom corner armchair upholstered in plush matte olive-green velvet. Sculpted enveloping barrel backrest with subtle vertical channel stitching pairs effortlessly with slim tapered brushed antique-brass steel legs.",
+        "material": "Kiln-Dried Frame, 40D Comfort Foam, Stain-Resistant Matte Velvet, Brushed Brass Steel Legs",
+        "finish": "Deep Olive Matte Velvet, Satin Antique Brass",
+        "dimensions": "30 L × 29 W × 32 H in (Seat Height: 18 in)",
+        "colours": [
+          "Olive Green",
+          "Terracotta Rust",
+          "Oatmeal Cream",
+          "Midnight Teal"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "seating-2",
+        "title": "Terra Mid-Century Walnut & Tan Leather Lounge Chair",
+        "price": 24900,
+        "photo": "assets/catalogue/seating/terra-walnut-leather-lounge-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/terra-walnut-leather-lounge-chair/01-hero.webp",
+          "assets/catalogue/seating/terra-walnut-leather-lounge-chair/02-front.webp",
+          "assets/catalogue/seating/terra-walnut-leather-lounge-chair/03-side.webp",
+          "assets/catalogue/seating/terra-walnut-leather-lounge-chair/04-detail.webp"
+        ],
+        "note": "Lounge Chairs · Cognac Tan / Walnut & more",
+        "description": "Iconic wide low-slung lounge chair handcrafted with a sculpted solid walnut bent-wood frame cradling rich cognac-tan button-tufted leatherette seat and backrest cushions—an effortless reading or living-room focal point.",
+        "material": "Solid Walnut Wood Frame, Top-Grain Look Matte Tan Leatherette, High-Density Foam",
+        "finish": "Natural Satin Walnut Wood, Pull-Up Cognac Tan Leather",
+        "dimensions": "29 L × 32 W × 30 H in (Seat Height: 16 in)",
+        "colours": [
+          "Cognac Tan / Walnut",
+          "Espresso Brown / Teak",
+          "Charcoal / Oak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "seating-3",
+        "title": "Aangan Classic Sheesham Rocking Chair",
+        "price": 19500,
+        "photo": "assets/catalogue/seating/aangan-sheesham-rocking-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/aangan-sheesham-rocking-chair/01-hero.webp",
+          "assets/catalogue/seating/aangan-sheesham-rocking-chair/02-front.webp",
+          "assets/catalogue/seating/aangan-sheesham-rocking-chair/03-side.webp",
+          "assets/catalogue/seating/aangan-sheesham-rocking-chair/04-detail.webp"
+        ],
+        "note": "Rocking Chairs · Honey Walnut / Cream & more",
+        "description": "Timeless Indian verandah and living-room rocking chair turned from solid Sheesham wood. Features an ergonomic high slatted spindle backrest, smooth curved armrests, sturdy rockers, and a removable tie-on cream cotton-linen cushion set.",
+        "material": "100% Solid Seasoned Sheesham Wood, Removable Cotton-Linen Cushions with Zippers",
+        "finish": "Warm Honey Walnut Satin Polish",
+        "dimensions": "26 L × 37 W × 40 H in (102 cm tall)",
+        "colours": [
+          "Honey Walnut / Cream",
+          "Rich Teak / Beige",
+          "Dark Espresso / Grey"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "seating-4",
+        "title": "Malabar Rattan Cane & Teak Armchair",
+        "price": 15500,
+        "photo": "assets/catalogue/seating/malabar-rattan-cane-teak-armchair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/malabar-rattan-cane-teak-armchair/01-hero.webp",
+          "assets/catalogue/seating/malabar-rattan-cane-teak-armchair/02-front.webp",
+          "assets/catalogue/seating/malabar-rattan-cane-teak-armchair/03-side.webp",
+          "assets/catalogue/seating/malabar-rattan-cane-teak-armchair/04-detail.webp"
+        ],
+        "note": "Rattan Cane Chairs · Natural Teak / Cane & more",
+        "description": "Airy tropical-modern accent chair honoring Indian cane craftsmanship. Built on a geometric solid golden teak wood frame wrapped with handwoven hexagonal natural rattan cane on the angled backrest and wide side panels, paired with an oatmeal linen seat cushion.",
+        "material": "Solid Seasoned Teak Wood, Handwoven Natural Rattan Cane Webbing, Oatmeal Linen Cushion",
+        "finish": "Clear Matte Natural Teak Oil, Natural Sealed Cane",
+        "dimensions": "26 L × 29 W × 31 H in (Seat Height: 17 in)",
+        "colours": [
+          "Natural Teak / Cane",
+          "Walnut / Cane",
+          "Matte Black / Cane"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "seating-5",
+        "title": "Bistro Swivel Counter Bar Stool",
+        "price": 8200,
+        "photo": "assets/catalogue/seating/bistro-swivel-counter-bar-stool/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/bistro-swivel-counter-bar-stool/01-hero.webp",
+          "assets/catalogue/seating/bistro-swivel-counter-bar-stool/02-front.webp",
+          "assets/catalogue/seating/bistro-swivel-counter-bar-stool/03-side.webp",
+          "assets/catalogue/seating/bistro-swivel-counter-bar-stool/04-detail.webp"
+        ],
+        "note": "Bar Stools · Saddle Brown / Walnut & more",
+        "description": "Versatile height-adjustable swivel bar stool suited for kitchen islands and home bars. Combines a contoured saddle-brown PU leather low-back seat with a sleek matte-black gas-lift column, circular footrest ring, and wide anti-tip weighted base.",
+        "material": "Matte Saddle-Brown PU Leather, Molded Bentwood Trim Shell, Powder-Coated Steel Pedestal",
+        "finish": "Saddle Brown Stitched Leatherette, Warm Walnut Shell, Matte Black Steel",
+        "dimensions": "18 L × 19 W × 34–42 H in (Seat Adjusts: 24–32 in)",
+        "colours": [
+          "Saddle Brown / Walnut",
+          "Charcoal / Black",
+          "Olive Tan / Oak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      }
     ],
     interiors: [
-      { id: 'interiors-1', title: 'Feature Wall Panelling', price: 48000, photo: 'assets/cat-interiors-1.jpg', note: 'Fluted timber & stone-look TV backdrop' },
-      { id: 'interiors-2', title: 'Wooden Louver Wall', price: 54500, photo: 'assets/cat-interiors-2.jpg', note: 'Full-height vertical slats & arch niche' },
-      { id: 'interiors-3', title: 'TV & Display Showcase', price: 39900, photo: 'assets/cat-interiors-3.jpg', note: 'Backlit shelving & concealed storage' },
-      { id: 'interiors-4', title: 'False Ceiling & Cove Lights', price: 62000, photo: 'assets/cat-interiors-4.jpg', note: 'Coordinated ceiling & living finishes' },
-      { id: 'interiors-5', title: 'Backlit Mirror Feature Wall', price: 29500, photo: 'assets/cat-decor-3.jpg', note: 'Warm architectural glow & custom paneling' },
+      {
+        "id": "interiors-1",
+        "title": "Aura Fluted Walnut WPC Wall Panelling System",
+        "price": 42500,
+        "photo": "assets/catalogue/interiors/aura-fluted-walnut-wpc-wall-panelling/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/aura-fluted-walnut-wpc-wall-panelling/01-hero.webp",
+          "assets/catalogue/interiors/aura-fluted-walnut-wpc-wall-panelling/02-front.webp",
+          "assets/catalogue/interiors/aura-fluted-walnut-wpc-wall-panelling/03-side.webp",
+          "assets/catalogue/interiors/aura-fluted-walnut-wpc-wall-panelling/04-detail.webp"
+        ],
+        "note": "Wall Panelling / Wooden Louvers · Warm Walnut & more",
+        "description": "Termite-proof architectural WPC wooden louver wall panelling paired with a smooth matte travertine accent section and recessed vertical 3000K warm LED strip. Instantly elevates TV accent walls, master bed backdrops, and foyers.",
+        "material": "High-Density Water/Termite-Proof WPC Louvers & Fluted Charcoal / Veneer Sheet",
+        "finish": "Natural Warm Walnut Woodgrain Matte Finish, Recessed LED Channel",
+        "dimensions": "Standard Panel: 9.5 ft H × 6.3 in W (Custom Wall Coverage)",
+        "colours": [
+          "Warm Walnut",
+          "Honey Teak",
+          "Smoked Charcoal",
+          "Natural Oak"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "interiors-2",
+        "title": "Kalpana CNC Wooden & Brass Decorative Partition",
+        "price": 38900,
+        "photo": "assets/catalogue/interiors/kalpana-cnc-wooden-brass-partition/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/kalpana-cnc-wooden-brass-partition/01-hero.webp",
+          "assets/catalogue/interiors/kalpana-cnc-wooden-brass-partition/02-front.webp",
+          "assets/catalogue/interiors/kalpana-cnc-wooden-brass-partition/03-side.webp",
+          "assets/catalogue/interiors/kalpana-cnc-wooden-brass-partition/04-detail.webp"
+        ],
+        "note": "Decorative Partitions · Warm Teak / Brass & more",
+        "description": "Airy floor-to-ceiling hall divider designed to subtly zone foyers, living areas, and dining spaces without blocking natural daylight or Vastu flow. Unites slim vertical solid teak rafters with a laser-cut brass-trimmed geometric jali inset panel.",
+        "material": "Solid Teak / HDHMR Rafters, Precision CNC-Cut Jali Core, Brushed Brass Edge Trim",
+        "finish": "Satin Warm Teak Polish, Matte Brushed Brass",
+        "dimensions": "4 ft W × 9 ft H × 3 in D (Custom Site Height)",
+        "colours": [
+          "Warm Teak / Brass",
+          "Walnut / Matte Black",
+          "Ivory / Gold"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "interiors-3",
+        "title": "Lumina Modern Layered Cove False Ceiling Design",
+        "price": 24900,
+        "photo": "assets/catalogue/interiors/lumina-layered-cove-false-ceiling/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/lumina-layered-cove-false-ceiling/01-hero.webp",
+          "assets/catalogue/interiors/lumina-layered-cove-false-ceiling/02-front.webp",
+          "assets/catalogue/interiors/lumina-layered-cove-false-ceiling/03-side.webp",
+          "assets/catalogue/interiors/lumina-layered-cove-false-ceiling/04-detail.webp"
+        ],
+        "note": "False Ceiling · Pure White / Warm Teak & more",
+        "description": "Sleek architectural gypsum false ceiling engineered for modern Indian living and dining halls. Replaces bulky POP with crisp recessed 3000K perimeter cove lighting, slim black magnetic track LEDs, warm teak slat centerpiece strip, and integrated fan mount.",
+        "material": "Saint-Gobain / Equivalent Moisture-Resistant Gypsum Board, GI Grid, WPC Wooden Accent Band",
+        "finish": "Smooth Matte Architectural White & Warm Teak Slats, 3000K Warm Cove LEDs",
+        "dimensions": "Custom Room Area (Shown: 16 ft × 12 ft Living Zone)",
+        "colours": [
+          "Pure White / Warm Teak",
+          "Ivory / Walnut",
+          "Minimal Monochrome White"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "interiors-4",
+        "title": "Devotion Backlit Corian & Teak Mandir Unit",
+        "price": 46900,
+        "photo": "assets/catalogue/interiors/devotion-backlit-corian-teak-mandir/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/devotion-backlit-corian-teak-mandir/01-hero.webp",
+          "assets/catalogue/interiors/devotion-backlit-corian-teak-mandir/02-front.webp",
+          "assets/catalogue/interiors/devotion-backlit-corian-teak-mandir/03-side.webp",
+          "assets/catalogue/interiors/devotion-backlit-corian-teak-mandir/04-detail.webp"
+        ],
+        "note": "Mandir Units · Warm Teak / White Corian & more",
+        "description": "Serene contemporary home temple crafted for Indian apartments and bungalows. Pairs solid teak wood base storage drawers and pull-out pooja thali tray with an arched white Corian backlit Om CNC jali backdrop, fluted glass side borders, and tiny brass bells.",
+        "material": "Solid Teak / HDHMR Base, Translucent Backlit White Corian Jali, Brushed Brass Bells & Trim",
+        "finish": "Warm Teak Satin Finish, Glowing Matte White Corian, 2700K Warm Halo LED",
+        "dimensions": "36 L × 18 W × 72 H in (91 × 46 × 183 cm)",
+        "colours": [
+          "Warm Teak / White Corian",
+          "Walnut / Ivory",
+          "Pure White / Antique Gold"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      },
+      {
+        "id": "interiors-5",
+        "title": "Veda Foyer Louvered Shoe Cabinet with Bench",
+        "price": 31500,
+        "photo": "assets/catalogue/interiors/veda-foyer-louvered-shoe-cabinet-bench/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/veda-foyer-louvered-shoe-cabinet-bench/01-hero.webp",
+          "assets/catalogue/interiors/veda-foyer-louvered-shoe-cabinet-bench/02-front.webp",
+          "assets/catalogue/interiors/veda-foyer-louvered-shoe-cabinet-bench/03-side.webp",
+          "assets/catalogue/interiors/veda-foyer-louvered-shoe-cabinet-bench/04-detail.webp"
+        ],
+        "note": "Shoe Cabinets · Warm Oak / Ivory & more",
+        "description": "Thoughtful Indian entryway unit integrating ventilated horizontal louvered shoe-cabinet shutters (holds 16–20 pairs), a cushioned oatmeal seating bench for effortless wear, vertical oak slatted backing, concealed brass coat hooks, and floating display ledge.",
+        "material": "BWR Ply & Warm Oak Laminate/Veneer, Solid Wood Louvers, Oatmeal Linen Seat Cushion",
+        "finish": "Matte Warm Oak & Soft Ivory Cream, Brushed Brass Hooks",
+        "dimensions": "54 L × 15 W × 78 H in (Bench: 18 H in) (137 × 38 × 198 cm)",
+        "colours": [
+          "Warm Oak / Ivory",
+          "Walnut / Beige",
+          "Honey Teak / Grey"
+        ],
+        "stockStatus": "Made to order",
+        "isCutout": false
+      }
     ],
   };
   let CURATED_LIST = FEATURED_CAT_IDS.flatMap((cid) => (CURATED_BY_CAT[cid] || []).map((item) => ({ ...item, categoryId: cid })));
@@ -393,9 +1319,11 @@
   const fmtINR = (n) => '₹' + Number(n || 0).toLocaleString('en-IN');
 
   const applyStorefrontSettings = (s = {}) => {
-    if (typeof s.whatsappNumber === 'string') config.whatsappNumber = s.whatsappNumber;
-    if (typeof s.address === 'string') config.address = s.address;
-    if (typeof s.hours === 'string') config.hours = s.hours;
+    if (typeof s.whatsappNumber === 'string' && /^[1-9]\d{9,14}$/.test(s.whatsappNumber.replace(/\D+/g, ''))) {
+      config.whatsappNumber = s.whatsappNumber.replace(/\D+/g, '');
+    }
+    if (typeof s.address === 'string' && s.address.trim()) config.address = s.address;
+    if (typeof s.hours === 'string' && s.hours.trim()) config.hours = s.hours;
     if ($('#businessDetails') && (config.address || config.hours)) {
       $('#businessDetails').textContent = [config.address, config.hours].filter(Boolean).join(' · ');
     }
@@ -413,11 +1341,16 @@
     if (heroWa && validWa && !heroWa.dataset.waBound) {
       heroWa.dataset.waBound = '1';
       heroWa.removeAttribute('data-quote');
-      heroWa.addEventListener('click', () => {
+      heroWa.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
         window.open(`https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent('Hi Mangalam Furniture — I would like to enquire about furniture / interior work.')}`, '_blank', 'noopener,noreferrer');
       });
     }
   };
+  applyStorefrontSettings(config);
+
+  const isQuoteOnly = (item) => Boolean(!item || item.quoteOnly || item.price == null || Number(item.price) <= 0);
 
   const syncFromStorefrontApi = () => {
     fetch('/api/storefront')
@@ -428,10 +1361,18 @@
         data.products.forEach((item) => {
           const cid = item.categoryId;
           if (!CURATED_BY_CAT[cid]) CURATED_BY_CAT[cid] = [];
-          CURATED_BY_CAT[cid].push(item);
+          CURATED_BY_CAT[cid].push({ ...item, quoteOnly: Boolean(item.quoteOnly || item.price == null || Number(item.price) <= 0) });
         });
         CURATED_LIST = FEATURED_CAT_IDS.flatMap((cid) => (CURATED_BY_CAT[cid] || []).map((item) => ({ ...item, categoryId: cid })));
         CURATED_BY_ID = Object.fromEntries(CURATED_LIST.map((x) => [x.id, x]));
+        document.querySelectorAll('.arch-card[data-cat-card]').forEach((card) => {
+          const cid = card.dataset.catCard;
+          const cnt = (CURATED_BY_CAT[cid] || []).length;
+          const meta = card.querySelector('.arch-meta');
+          if (meta) meta.textContent = `${cnt} designs`;
+          const cname = categories.find((c) => c.id === cid)?.name || cid;
+          card.setAttribute('aria-label', `Open ${cname} (${cnt} designs)`);
+        });
         if (data.settings) applyStorefrontSettings(data.settings);
         if (typeof rerenderCategoryPage === 'function') rerenderCategoryPage();
         if (typeof rerenderProductPage === 'function') rerenderProductPage();
@@ -445,7 +1386,7 @@
   const loadCart = () => {
     try {
       const raw = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
-      return Array.isArray(raw) ? raw.filter((x) => x && x.id && CURATED_BY_ID[x.id] && Number(x.qty) > 0) : [];
+      return Array.isArray(raw) ? raw.filter((x) => x && x.id && CURATED_BY_ID[x.id] && !isQuoteOnly(CURATED_BY_ID[x.id]) && Number(x.qty) > 0) : [];
     } catch {
       return [];
     }
@@ -458,12 +1399,14 @@
   const cartTotal = (items = loadCart()) => items.reduce((s, x) => s + Number(x.qty || 0) * Number(CURATED_BY_ID[x.id]?.price || 0), 0);
 
   const addToCart = (id, qty = 1) => {
-    if (!CURATED_BY_ID[id]) return;
+    const item = CURATED_BY_ID[id];
+    if (!item || isQuoteOnly(item)) return false;
     const items = loadCart();
     const existing = items.find((x) => x.id === id);
     if (existing) existing.qty = Math.min(20, Number(existing.qty) + qty);
     else items.push({ id, qty: Math.min(20, qty) });
     saveCart(items);
+    return true;
   };
   const updateCartQty = (id, delta) => {
     const items = loadCart()
@@ -616,25 +1559,9 @@
     const buyBtn = e.target.closest('[data-buy-now]');
     if (buyBtn) {
       e.preventDefault();
-      addToCart(buyBtn.dataset.buyNow, 1);
-      location.href = 'checkout.html';
+      if (addToCart(buyBtn.dataset.buyNow, 1)) location.href = 'checkout.html';
     }
   });
-
-  /* Consistent same-product 5-view gallery builder (zero random mixed products) */
-  const MULTI_ANGLE_5 = {
-    'living-1': {
-      badge: 'Same sofa · 4 studio angles + detail',
-      note: 'Illustrative 5-view preview of the exact same forest green velvet & teak sofa. Actual showroom photos, fabrics & dimensions are confirmed in your written quote.',
-      views: [
-        { src: 'assets/prod-sofa-forest-1.jpg', label: 'Front-left', alt: 'Forest green velvet & teak sofa — front-left angle', pos: '50% 50%', origin: '50% 50%', scale: 1 },
-        { src: 'assets/prod-sofa-forest-2.jpg', label: 'Side angle', alt: 'Same sofa — front-right side profile', pos: '50% 50%', origin: '50% 50%', scale: 1 },
-        { src: 'assets/prod-sofa-forest-3.jpg', label: 'Joinery', alt: 'Same sofa — velvet cushion piping & teak joinery', pos: '50% 50%', origin: '50% 50%', scale: 1 },
-        { src: 'assets/prod-sofa-forest-4.jpg', label: 'Back view', alt: 'Same sofa — rear sculpted teak spindle backrest', pos: '50% 50%', origin: '50% 50%', scale: 1 },
-        { src: 'assets/prod-sofa-forest-3.jpg', label: 'Close-up', alt: 'Same sofa — close-up velvet weave & wood finish', pos: '52% 52%', origin: '52% 52%', scale: 1.6 },
-      ],
-    },
-  };
 
   /* ---------- Visual Furniture Catalogue (8 curated categories · 40 designs · sliding arch gallery) ---------- */
   const productGrid = $('#products');
@@ -667,14 +1594,14 @@
       interiors: 'Interior Solutions',
     };
     const archHeroImages = {
-      living: 'assets/cat-living-2.jpg',
-      bedroom: 'assets/cat-bedroom-1.jpg',
-      kitchen: 'assets/cat-kitchen-1.jpg',
-      wardrobes: 'assets/cat-wardrobes-1.jpg',
-      dining: 'assets/cat-dining-1.jpg',
-      office: 'assets/cat-office-1.jpg',
-      seating: 'assets/cat-seating-3.jpg',
-      interiors: 'assets/cat-interiors-2.jpg',
+      living: "assets/catalogue/living/aarav-3-seater-fabric-sofa/01-hero.webp",
+      bedroom: "assets/catalogue/bedroom/reyaansh-king-hydraulic-storage-bed/01-hero.webp",
+      kitchen: "assets/catalogue/kitchen/verma-l-shape-sage-oak-kitchen/01-hero.webp",
+      wardrobes: "assets/catalogue/wardrobes/aaradhya-sliding-mirror-walnut-wardrobe/01-hero.webp",
+      dining: "assets/catalogue/dining/aaravya-6-seater-sintered-stone-dining-set/01-hero.webp",
+      office: "assets/catalogue/office/apex-walnut-executive-director-desk/01-hero.webp",
+      seating: "assets/catalogue/seating/sora-velvet-scalloped-accent-chair/01-hero.webp",
+      interiors: "assets/catalogue/interiors/aura-fluted-walnut-wpc-wall-panelling/01-hero.webp",
     };
 
     const archPrev = $('#archPrev');
@@ -750,14 +1677,14 @@
         const imgs = getCatImages(c.id);
         const heroSrc = archHeroImages[c.id] || imgs[0] || '';
         const count = countByCat(c.id);
-        return `<a class="arch-card" href="category.html?cat=${encodeURIComponent(c.id)}" data-cat-card="${esc(c.id)}" aria-label="Open ${esc(c.name)} (${count} designs, 5 views each)">
+        return `<a class="arch-card" href="category.html?cat=${encodeURIComponent(c.id)}" data-cat-card="${esc(c.id)}" aria-label="Open ${esc(c.name)} (${count} designs)">
           <span class="arch-frame">
             ${heroSrc
               ? `<img src="${esc(heroSrc)}" alt="${esc(c.name)} style preview" loading="lazy" width="480" height="600" draggable="false">`
               : catIcon(c.id)}
           </span>
           <span class="arch-title">${esc(getArchLabel(c))}</span>
-          <span class="arch-meta">${count} designs · 5 views each</span>
+          <span class="arch-meta">${count} designs</span>
         </a>`;
       }).join('');
     }
@@ -918,7 +1845,7 @@
     const render = (immediate = false) => {
       if (countEl) {
         const catObj = activeCats.find((c) => c.id === activeCat);
-        countEl.textContent = catObj ? `5 designs · ${catObj.name}` : `40 curated designs across 8 categories`;
+        countEl.textContent = catObj ? `${countByCat(catObj.id)} designs · ${catObj.name}` : `${CURATED_LIST.length} curated designs across ${displayCategories.length} categories`;
       }
       syncPills(immediate);
     };
@@ -1033,7 +1960,7 @@
       const catTitle = isAll ? 'All Products' : (catObj ? catObj.name : 'Category Collection');
       document.title = isAll
         ? `All Products (${items.length} Designs) | Mangalam Furnitures`
-        : `${catTitle} (5 Designs) | Mangalam Furnitures`;
+        : `${catTitle} (${items.length} Designs) | Mangalam Furnitures`;
       if ($('#catCrumb')) $('#catCrumb').textContent = catTitle;
       if ($('#catPageTitle')) {
         if (isAll) {
@@ -1047,30 +1974,36 @@
       if ($('#catPageDesc')) {
         $('#catPageDesc').textContent = isAll
           ? `Browse all ${items.length} curated designs across 8 categories — switch tabs above to filter smoothly by room.`
-          : `${catObj?.description || ''} Showing 5 curated designs — each with 5 consistent views of the same piece.`;
+          : `${catObj?.description || ''} Showing ${items.length} designs.`;
       }
 
       catGrid.style.setProperty('--cat-dir', String(dir));
       catGrid.classList.remove('is-entering', 'is-exiting');
-      catGrid.innerHTML = items.map((item, idx) => `
+      catGrid.innerHTML = items.map((item, idx) => {
+        const quoteItem = isQuoteOnly(item);
+        return `
         <article class="cat-prod-card" style="--i:${Math.min(idx, 8)}">
-          <a class="cat-prod-media${item.isCutout ? ' is-cutout' : ''}" href="product.html?id=${encodeURIComponent(item.id)}" aria-label="View 5 images of ${esc(item.title)}">
-            <img src="${esc(item.photo)}" alt="${esc(item.title)} — ${esc(catTitle)}" loading="${idx < (isAll ? 6 : 5) ? 'eager' : 'lazy'}" width="640" height="480">
+          <a class="cat-prod-media${item.isCutout ? ' is-cutout' : ''}" href="product.html?id=${encodeURIComponent(item.id)}" aria-label="View details for ${esc(item.title)}">
+            <img src="${esc(item.photo)}" alt="${esc(item.title)} — ${esc(catTitle)}" loading="${idx < 6 ? 'eager' : 'lazy'}" width="640" height="480">
           </a>
           <div class="cat-prod-body">
             <h2><a href="product.html?id=${encodeURIComponent(item.id)}">${esc(item.title)}</a></h2>
             <p class="cat-prod-note">${esc(item.note)}</p>
             <div class="price-row">
-              <strong>${fmtINR(item.price)}</strong>
+              <strong>${quoteItem ? 'Quote on request' : fmtINR(item.price) + ' · estimate'}</strong>
             </div>
-            <div class="buy-actions-grid">
-              <button type="button" class="btn-yellow btn-cart-add" data-add-cart="${esc(item.id)}" aria-label="Add ${esc(item.title)} to cart">Add to Cart</button>
-              <button type="button" class="btn-riveted btn-buy-now" data-buy-now="${esc(item.id)}" aria-label="Buy ${esc(item.title)} now"><span>Buy Now ↗</span></button>
-            </div>
-            <a class="cat-prod-viewlink" href="product.html?id=${encodeURIComponent(item.id)}">View 5 images &amp; details →</a>
+            ${quoteItem
+              ? `<div class="buy-actions-grid buy-actions-grid--single">
+                  <button type="button" class="btn-yellow btn-quote-only" data-quote="${esc(item.title)}" aria-label="Request a quote for ${esc(item.title)}">Request a quote ↗</button>
+                </div>`
+              : `<div class="buy-actions-grid">
+                  <button type="button" class="btn-yellow btn-cart-add" data-add-cart="${esc(item.id)}" aria-label="Add ${esc(item.title)} to cart">Add to Cart</button>
+                  <button type="button" class="btn-riveted btn-buy-now" data-buy-now="${esc(item.id)}" aria-label="Buy ${esc(item.title)} now"><span>Buy Now ↗</span></button>
+                </div>`}
+            <a class="cat-prod-viewlink" href="product.html?id=${encodeURIComponent(item.id)}">View details →</a>
           </div>
-        </article>
-      `).join('');
+        </article>`;
+      }).join('');
 
       if (animate && !prefersReducedMotion()) {
         // Trigger fresh staggered entrance keyframes
@@ -1170,68 +2103,24 @@
       document.title = `${displayName} | Mangalam Furnitures`;
       if ($('#crumb')) $('#crumb').textContent = displayName;
 
+      const record = curated || p;
+      const quoteItem = !curated || isQuoteOnly(record);
       const specs = [
-        ['Dimensions (L × W × H)', curated?.dimensions || p.dimensions || 'Confirm for your selected design'],
-        ['Material', curated?.material || p.material || 'To be confirmed in your quote'],
-        ['Finish', curated?.finish || p.finish || 'To be confirmed in your quote'],
-        ['Availability', curated?.stockStatus || 'Made to order'],
-        ['Available colours', Array.isArray(p.colours) && p.colours.length ? p.colours.join(', ') : 'Ask for current samples'],
-        ['Price', samplePrice == null ? 'Get a quote' : `${fmtINR(samplePrice)} (Sample est. — confirm in quote)`],
-      ];
-
-      const catObj = categories.find((c) => c.id === p.categoryId);
-      const hasOwnPhotos = Array.isArray(p.images) && p.images.length > 0;
-      const adminImgs = Array.isArray(curated?.images) ? curated.images.filter(Boolean) : [];
-      const catImgs = catObj && Array.isArray(catObj.images) ? catObj.images : catObj?.image ? [catObj.image] : [];
-      const catSiblings = products.filter((x) => x.categoryId === p.categoryId);
-      const prodIdx = Math.max(0, catSiblings.findIndex((x) => x.id === p.id));
-      const singlePieceSrc = curated?.photo || adminImgs[0] || (catImgs.length ? catImgs[prodIdx % catImgs.length] : '');
-      const isCutoutPiece = Boolean(curated?.isCutout);
-
-      let views = [];
-      let badgeText = '';
-      let noteText = '';
-      if (hasOwnPhotos) {
-        views = p.images.map((src, i) => ({ src, label: `View 0${i + 1}`, alt: `${displayName} view ${i + 1}`, pos: '50% 50%', origin: '50% 50%', scale: 1 }));
-        noteText = 'Confirm finish, fabric and sizing in your written quote.';
-      } else if (adminImgs.length >= 2) {
-        views = adminImgs.slice(0, 5).map((src, i) => ({ src, label: `View 0${i + 1}`, alt: `${displayName} — view ${i + 1}`, pos: '50% 50%', origin: '50% 50%', scale: 1 }));
-        while (views.length < 5) {
-          const z = views.length === 4 ? 1.6 : 1.35;
-          views.push({ src: adminImgs[0], label: 'Close-up', alt: `${displayName} — surface detail`, pos: '52% 52%', origin: '52% 52%', scale: z });
-        }
-        noteText = 'Illustrative preview. Actual showroom photos, fabrics & dimensions are confirmed in your written quote.';
-      } else if (MULTI_ANGLE_5[p.id] && (!curated?.photo || curated.photo === MULTI_ANGLE_5[p.id].views[0].src)) {
-        views = MULTI_ANGLE_5[p.id].views;
-        badgeText = MULTI_ANGLE_5[p.id].badge;
-        noteText = MULTI_ANGLE_5[p.id].note;
-      } else if (singlePieceSrc) {
-        views = [
-          { src: singlePieceSrc, label: 'Full view', alt: `${displayName} — full view (illustrative)`, pos: '50% 50%', origin: '50% 50%', scale: 1 },
-          { src: singlePieceSrc, label: 'Centre', alt: `${displayName} — close-up centre detail (illustrative)`, pos: '50% 48%', origin: '50% 48%', scale: 1.65 },
-          { src: singlePieceSrc, label: 'Left view', alt: `${displayName} — left framing & silhouette (illustrative)`, pos: '22% 54%', origin: '18% 55%', scale: 1.5 },
-          { src: singlePieceSrc, label: 'Right view', alt: `${displayName} — right corner & finish (illustrative)`, pos: '78% 54%', origin: '82% 55%', scale: 1.5 },
-          { src: singlePieceSrc, label: 'Close-up', alt: `${displayName} — material & surface close-up (illustrative)`, pos: '52% 60%', origin: '52% 60%', scale: 1.95 },
-        ];
-        badgeText = 'Same piece · 5 views';
-        noteText = 'All 5 views show the same illustrative piece (no random mixed products). Actual showroom photos & samples are shared with your written quote.';
-      }
-
-      const visual = views.length
-        ? `<div class="detail-photo-frame${isCutoutPiece ? ' is-cutout' : ''}">
-             <img class="detail-photo" id="detailPhoto" src="${esc(views[0].src)}" alt="${esc(views[0].alt)}" style="object-position:${views[0].pos};transform-origin:${views[0].origin};transform:scale(${views[0].scale})" width="800" height="600">
-           </div>
-           <div class="gallery-thumbs gallery-thumbs--5" role="group" aria-label="Same product 5 views">
-             ${views.map((v, i) => `<button type="button" data-photo="${i}" aria-pressed="${i === 0}" aria-label="${esc(v.label)} (${i + 1} of ${views.length})">
-               <span class="thumb-crop${isCutoutPiece ? ' is-cutout' : ''}"><img src="${esc(v.src)}" alt="" style="object-position:${v.pos};transform-origin:${v.origin};transform:scale(${v.scale})" width="200" height="150"></span>
-               <span class="thumb-label">${esc(v.label)}</span>
-             </button>`).join('')}
-           </div>
-           <p class="detail-gallery-note">${esc(noteText)}</p>`
-        : `${catIcon(p.categoryId)}
-           <h3 class="cond" style="font-size:24px;margin:0 0 6px">${esc(p.category)}</h3>
-           <p style="margin:0 0 6px;max-width:34ch">Actual product photos will be shared with your written quote.</p>
-           <span style="font-size:12px;color:#5d5649;font-weight:700">Category illustration · Not a product photograph</span>`;
+        ['Dimensions', record.dimensions], ['Material', record.material],
+        ['Finish', record.finish], ['Availability', record.stockStatus],
+        ['Colours', Array.isArray(record.colours) && record.colours.join(', ')]
+      ].filter(([,value]) => value);
+      const sources = [...new Set([record.photo, ...(Array.isArray(record.images) ? record.images : [])].filter(Boolean))];
+      const visual = sources.length ? `
+        <button type="button" class="mf-expand" aria-label="Enlarge product image">
+          <img id="detailPhoto" src="${esc(sources[0])}" alt="${esc(displayName)}" fetchpriority="high">
+          <span>Enlarge ＋</span>
+        </button>
+        <div class="mf-strip">${sources.length > 1 ? sources.map((src,i)=>`
+          <button type="button" data-photo="${i}" aria-label="View photo ${i+1}" aria-pressed="${!i}"><img src="${esc(src)}" alt=""></button>`).join('') : ''}</div>
+        <small role="status" hidden></small>
+        <dialog class="mf-light" aria-label="Product photograph"><form method="dialog"><button aria-label="Close photo">Close ×</button></form><img alt="${esc(displayName)}"></dialog>`
+        : '<p>Ask the showroom for photos of this design.</p>';
 
       const backHref = FEATURED_CAT_IDS.includes(p.categoryId)
         ? `category.html?cat=${encodeURIComponent(p.categoryId)}`
@@ -1242,13 +2131,24 @@
         <div class="detail-info">
           <p class="eyebrow">${esc(p.category)}</p>
           <h1>${esc(displayName)}</h1>
-          ${samplePrice != null ? `<div class="detail-price-box"><strong>${fmtINR(samplePrice)}</strong><span>Sample estimate · Final price confirmed in quote</span></div>` : ''}
-          <p style="font-size:15.5px;color:#3f3a31">${esc(curated?.description || (curated?.note ? curated.note + ' — share your measurements, preferred materials and finish to discuss a custom quote with Mangalam Furnitures.' : p.description))}</p>
-          <dl class="specs">${specs.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+          ${quoteItem
+            ? `<div class="detail-price-box"><strong>Quote on request</strong><span>Confirmed after showroom review</span></div>`
+            : (samplePrice != null ? `<div class="detail-price-box"><strong>${fmtINR(samplePrice)}</strong><span>Sample estimate · Final price confirmed in quote</span></div>` : '')}
+          <p class="mf-note">${esc(record.note || record.description || '')}</p>
           <div class="detail-buy-row">
-            ${curated ? `<button type="button" class="btn-riveted" data-buy-now="${esc(p.id)}"><span class="dot"></span><span>Buy Now ↗</span></button>
-            <button type="button" class="btn-yellow btn-cart-add" data-add-cart="${esc(p.id)}">Add to Cart</button>` : `<button type="button" class="btn-riveted" data-quote="${esc(displayName)}"><span class="dot"></span>Get a quote ↗</button>`}
-            <a class="btn-paper" href="customise.html">Make it custom ↗</a>
+            ${!quoteItem
+              ? `<button type="button" class="btn-riveted" data-buy-now="${esc(p.id)}"><span class="dot"></span><span>Buy Now ↗</span></button>
+                 <button type="button" class="btn-yellow btn-cart-add" data-add-cart="${esc(p.id)}">Add to Cart</button>`
+              : `<button type="button" class="btn-riveted mf-quote-primary" data-quote="${esc(displayName)}"><span class="dot"></span><span>Request a quote ↗</span></button>`}
+          </div>
+          <div class="mf-links">
+            ${!quoteItem ? `<button type="button" data-quote="${esc(displayName)}">Request a quote</button>` : ''}
+            <a href="customise.html">Customise ↗</a>
+          </div>
+          <div class="mf-facts">
+            ${record.note && record.description ? `<p>${esc(record.description)}</p>` : ''}
+            <dl class="specs">${specs.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+            <p>Ask for exact dimensions, materials and finish options with your quote.</p>
           </div>
           <div class="checklist">
             <h2>Before you order</h2>
@@ -1262,22 +2162,56 @@
         </div>
       </div>`;
 
-      detailHost.querySelectorAll('[data-photo]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const idx = Number(btn.dataset.photo);
-          const v = views[idx];
-          const main = $('#detailPhoto');
-          if (main && v) {
-            main.src = v.src;
-            main.alt = v.alt;
-            main.style.objectPosition = v.pos;
-            main.style.transformOrigin = v.origin;
-            main.style.transform = `scale(${v.scale})`;
-          }
-          detailHost.querySelectorAll('[data-photo]').forEach((b) => {
-            b.setAttribute('aria-pressed', String(b === btn));
-          });
-        });
+      const photo = $('#detailPhoto');
+      if (!photo) return;
+      const modal = detailHost.querySelector('.mf-light');
+      const expand = detailHost.querySelector('.mf-expand');
+      const status = detailHost.querySelector('small');
+      const buttons = [...detailHost.querySelectorAll('[data-photo]')];
+      const check = () => {
+        expand.disabled = !photo.naturalWidth;
+        status.textContent = expand.disabled ? 'Photo unavailable. Request showroom photos.' : '';
+        status.hidden = !expand.disabled;
+      };
+      photo.onload = photo.onerror = check;
+      if (photo.complete) check();
+      expand.onclick = () => {
+        if (expand.disabled) return;
+        modal.querySelector('img').src = photo.src;
+        modal.showModal();
+      };
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.close();
+      });
+      let current = 0;
+      function select(i) {
+        current = (i + sources.length) % sources.length;
+        photo.src = sources[current];
+        photo.alt = displayName + ' — photo ' + (current+1);
+        if (modal.open) modal.querySelector('img').src = sources[current];
+        buttons.forEach((b,j)=>b.setAttribute('aria-pressed', String(j===current)));
+      }
+      buttons.forEach((btn,i)=>btn.onclick=()=>select(i));
+      const visualBox = detailHost.querySelector('.detail-visual');
+      visualBox?.addEventListener('keydown', (e) => {
+        if (sources.length < 2) return;
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          select(current + 1);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          select(current - 1);
+        }
+      });
+      let start;
+      expand.addEventListener('touchstart',e=>{start=e.touches[0]}, {passive:true});
+      expand.addEventListener('touchend',e=>{
+        if (!start || sources.length < 2) return;
+        const end=e.changedTouches[0], dx=end.clientX-start.clientX;
+        if (Math.abs(dx)>45 && Math.abs(dx)>Math.abs(end.clientY-start.clientY)) {
+          if(e.cancelable) e.preventDefault();
+          select(current+(dx<0?1:-1));
+        }
       });
     };
 

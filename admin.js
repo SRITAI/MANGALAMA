@@ -9,7 +9,7 @@
   const KANBAN_COLS = ['new', 'contacted', 'qualified', 'quoted', 'won', 'lost'];
   const ORDER_STATUSES = ['pending', 'confirmed', 'in-production', 'ready', 'delivered', 'cancelled'];
   const PAYMENT_STATUSES = ['unpaid', 'advance-paid', 'paid'];
-  const STOCK_STATUSES = ['Made to order', 'In showroom', 'Custom only', 'Out of stock'];
+  const STOCK_STATUSES = ['Made to order', 'In showroom', 'Custom only', 'Enquire for availability', 'Out of stock'];
 
   const state = {
     csrf: '',
@@ -170,7 +170,7 @@
           <div class="prod-cat"><span class="badge">${esc(catName(p.categoryId).replace(/ Furniture| Solutions/g, ''))}</span></div>
           <div class="prod-price inline-price">
             <span>₹</span>
-            <input type="number" min="1" max="10000000" value="${Number(p.price || 0)}" data-price-input="${esc(p.id)}" aria-label="Price for ${esc(p.title)}">
+            <input type="number" min="1" max="10000000" value="${p.price != null ? Number(p.price) : ''}" placeholder="Quote" data-price-input="${esc(p.id)}" aria-label="Price for ${esc(p.title)}">
             <button type="button" class="btn-yellow btn-sm" data-save-price="${esc(p.id)}">Save</button>
           </div>
           <div class="prod-stock">
@@ -373,8 +373,8 @@
             ${state.categories.map((c) => `<option value="${esc(c.id)}" ${p?.categoryId === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}
           </select>
         </label>
-        <label>Price (₹ INR) *
-          <input name="price" type="number" min="1" max="10000000" required value="${esc(p?.price || '')}" placeholder="42900">
+        <label>Price (₹ INR — leave blank for Quote only)
+          <input name="price" type="number" min="1" max="10000000" value="${p?.price != null ? esc(p.price) : ''}" placeholder="Quote on request">
         </label>
         <label>Availability / Stock Label
           <select name="stockStatus">
@@ -531,7 +531,7 @@
         <label class="wide">Delivery Address<input name="address" maxlength="400"></label>
         <label class="wide">Select Product *
           <select name="productId">
-            ${state.products.map((p) => `<option value="${esc(p.id)}">${esc(p.title)} (${inr(p.price)})</option>`).join('')}
+            ${state.products.filter((p) => !p.quoteOnly && p.price != null && Number(p.price) > 0).map((p) => `<option value="${esc(p.id)}">${esc(p.title)} (${inr(p.price)})</option>`).join('')}
           </select>
         </label>
         <label>Quantity<input name="qty" type="number" min="1" max="50" value="1" required></label>
@@ -790,7 +790,8 @@
         const product = {
           title: data.title,
           categoryId: data.categoryId,
-          price: Number(data.price),
+          price: String(data.price || '').trim() === '' ? null : Number(data.price),
+          quoteOnly: String(data.price || '').trim() === '',
           stockStatus: data.stockStatus,
           note: data.note,
           material: data.material,

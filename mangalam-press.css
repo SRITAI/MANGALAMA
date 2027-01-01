@@ -467,7 +467,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  min-height: 64px;
+  min-height: 82px;
   padding-block: 6px;
 }
 
@@ -514,7 +514,7 @@ button {
 }
 .header-logo-img {
   display: block;
-  height: 52px;
+  height: 70px;
   width: auto;
 }
 .masthead-crest {
@@ -541,7 +541,7 @@ button {
 }
 .footer-logo-full {
   display: block;
-  width: 128px;
+  width: 168px;
   height: auto;
 }
 .quote-dialog-brand {
@@ -4590,7 +4590,7 @@ dialog#quoteDialog h2 {
     flex-shrink: 0;
   }
   .footer-logo-full {
-    width: 72px;
+    width: 96px;
   }
   .footer-grid > div:first-child p {
     margin: 0 !important;
@@ -4682,10 +4682,10 @@ dialog#quoteDialog h2 {
 
 @media (max-width: 720px) {
   .wrap { width: min(100% - 24px, 1360px); }
-  .press-header-inner { min-height: 66px; gap: 10px; }
+  .press-header-inner { min-height: 74px; gap: 10px; }
   .masthead-word strong { font-size: 22px; }
   .masthead-word small { font-size: 6.5px; letter-spacing: 0.12em; }
-  .header-logo-img { height: 38px; width: auto; }
+  .header-logo-img { height: 56px; width: auto; }
   .header-tools { gap: 6px; }
   .header-action-btn {
     width: 44px;
@@ -5173,7 +5173,7 @@ dialog#quoteDialog h2 {
     grid-template-columns: 1fr;
   }
   .masthead-word strong { font-size: 19px; }
-  .header-logo-img { height: 34px; }
+  .header-logo-img { height: 48px; }
   .header-tools .btn-riveted { font-size: 13px; padding: 8px 9px; }
   .mobile-menu-btn { font-size: 15px; padding: 6px 9px; }
   .cat-prod-body { padding: 12px; }
@@ -5769,4 +5769,48 @@ dialog#accountDialog h2 {
     opacity: 1 !important;
     transform: none !important;
   }
+}
+
+/* Mangalam catalogue and product refresh */
+#catProductsGrid {grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px}
+#catProductsGrid .cat-prod-card,#productDetail .detail-visual {border:1px solid #d7cfbe;border-radius:18px;box-shadow:0 6px 24px #40280f0c;background:#fffdf8}
+#catProductsGrid .cat-prod-card {position:relative}
+#catProductsGrid .cat-prod-media {border:0;background:#ffffff;aspect-ratio:1/1;border-bottom:1px solid #ede6d9}
+#catProductsGrid .cat-prod-media img {object-fit:contain;background:#ffffff;width:100%;height:100%}
+#catProductsGrid .cat-prod-body {padding:20px;gap:12px}
+#catProductsGrid h2,#productDetail h1 {font:500 clamp(26px,2.2vw,34px)/1.1 Georgia,serif;text-transform:none;letter-spacing:-.03em;overflow-wrap:anywhere}
+#catProductsGrid h2 a:after {content:"";position:absolute;inset:0;z-index:1}
+#catProductsGrid :is(button,.cat-prod-viewlink) {position:relative;z-index:2}
+#catProductsGrid .price-row strong {font:700 18px Arial}
+#productDetail .detail-layout {align-items:start;gap:clamp(18px,4vw,62px);grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+#productDetail .detail-visual {padding:0 0 14px;overflow:hidden;min-height:0;gap:12px}
+.mf-expand {position:relative;cursor:zoom-in;border:0;padding:0;width:100%;background:#ffffff;touch-action:pan-y pinch-zoom}
+#detailPhoto {width:100%;aspect-ratio:1/1;display:block;object-fit:contain;background:#ffffff}
+.mf-expand span,.mf-light button {position:absolute;bottom:12px;right:12px;background:#fffdf8;padding:10px 16px;border-radius:32px;font:600 14px Arial;border:1px solid #ddd}
+.mf-strip {display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.mf-strip:empty {display:none}
+.mf-strip button {border:2px solid transparent;padding:2px;background:#fff;border-radius:10px}
+.mf-strip button[aria-pressed=true] {border-color:#873720}
+.mf-strip img {width:clamp(60px,7vw,86px);aspect-ratio:1/1;display:block;object-fit:contain;background:#fff;border:1px solid #ece5d8;border-radius:6px}
+#productDetail small {font:13px/1.45 Arial;color:#605744;padding:0 10px}
+#productDetail .mf-light {position:fixed;inset:0;margin:auto;width:94vw;max-width:1300px;padding:0;border:0;background:#171510}
+.mf-light::backdrop {background:#15120fe0}
+.mf-light img {width:100%;height:85dvh;object-fit:contain}
+#productDetail h1 {font-size:clamp(33px,4vw,62px);margin:10px 0 16px}
+#productDetail .detail-price-box {background:none;padding:0;border:none;box-shadow:none;display:grid;gap:4px;margin:0}
+#productDetail .detail-price-box strong {font:700 28px Arial;color:#372b20}
+#productDetail .detail-buy-row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+#productDetail .detail-buy-row button {min-width:0;padding:12px 6px;font-size:17px;border-radius:10px;min-height:48px}
+#catProductsGrid .buy-actions-grid--single {grid-template-columns:1fr}
+#catProductsGrid .btn-quote-only {width:100%;justify-content:center}
+#productDetail .mf-quote-primary {grid-column:1 / -1;justify-content:center}
+.mf-links {display:flex;gap:24px;align-items:center;border-bottom:1px solid #d3cab9;padding-bottom:12px}
+.mf-links>* {background:none;border:0;padding:10px 0;text-decoration:underline;text-underline-offset:4px;color:#713419;font:600 15px Arial;cursor:pointer}
+#productDetail :is(.mf-note,.mf-facts p) {font:16px/1.5 Arial;color:#544c42;margin:12px 0}
+@media(max-width:850px){
+#productDetail .detail-layout {grid-template-columns:minmax(0,1fr)}
+#productDetail .detail-info {padding:0;min-width:0}
+#productDetail .eyebrow {display:none}
+#productDetail h1 {margin:0 0 8px}
+#detailPhoto {max-height:36svh}
 }

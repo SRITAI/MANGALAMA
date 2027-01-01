@@ -57,14 +57,14 @@
   sheet.id = 'mgOptionsSheet';
   sheet.setAttribute('role', 'dialog');
   sheet.setAttribute('aria-modal', 'true');
-  sheet.setAttribute('aria-label', 'All Manglam Furniture options');
+  sheet.setAttribute('aria-label', 'All Mangalam Furniture options');
   sheet.setAttribute('aria-hidden', 'true');
 
   sheet.innerHTML = `
     <div class="mg-sheet-handle" aria-hidden="true"></div>
     <div class="mg-sheet-head">
       <div>
-        <small>Manglam Mobile Menu</small>
+        <small>Mangalam Mobile Menu</small>
         <strong>All Options</strong>
       </div>
       <button type="button" class="mg-sheet-close" aria-label="Close options">×</button>
@@ -112,7 +112,7 @@
       <div>
         <div class="mg-sheet-group-title">Shop By Room</div>
         <div class="mg-room-chips">
-          <button type="button" class="mg-chip" data-mg-category="All">All 50 Pieces</button>
+          <button type="button" class="mg-chip" data-mg-category="All">All 40 Pieces</button>
           <button type="button" class="mg-chip" data-mg-category="Living">Living</button>
           <button type="button" class="mg-chip" data-mg-category="Bedroom">Bedroom</button>
           <button type="button" class="mg-chip" data-mg-category="Dining">Dining</button>
@@ -128,7 +128,7 @@
           <a class="mg-list-btn" href="${isHome ? '#playroom' : 'index.html#playroom'}">Workshop Play <span>↗</span></a>
           <a class="mg-list-btn" href="${isHome ? '#videos' : 'index.html#videos'}">Factory Videos <span>↗</span></a>
           <a class="mg-list-btn" href="${isHome ? '#roomJournal' : 'index.html#roomJournal'}">Room Ideas <span>↗</span></a>
-          <a class="mg-list-btn" href="${isHome ? '#whyManglam' : 'index.html#whyManglam'}">Why Manglam <span>↗</span></a>
+          <a class="mg-list-btn" href="${isHome ? '#whyManglam' : 'index.html#whyManglam'}">Why Mangalam <span>↗</span></a>
           <a class="mg-list-btn" href="${isHome ? '#story' : 'index.html#story'}">Our Story <span>↗</span></a>
           <button type="button" class="mg-list-btn" data-mg-action="care">Furniture Care <span>↗</span></button>
         </div>

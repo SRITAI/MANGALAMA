@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "commonjs",
-  "description": "Manglam Furniture storefront, custom design studio, and CRM backed by Supabase on Vercel",
+  "description": "Mangalam Furniture storefront, custom design studio, and CRM backed by Supabase on Vercel",
   "scripts": {
     "start": "node server.cjs",
     "preview": "node preview.cjs",
