@@ -1,8 +1,11 @@
 (() => {
-  const rawSeg = location.pathname.split('/').pop() || '';
+  const cleanPath = location.pathname.replace(/\/+$/, '') || '/';
+  const rawSeg = cleanPath.split('/').pop() || '';
   const path = rawSeg.replace(/\.html$/i, '') || 'index';
+  const catSegs = new Set(['catalogue', 'living', 'bedroom', 'kitchen', 'wardrobes', 'dining', 'office', 'seating', 'interiors']);
   const isHome = path === 'index';
-  const isProduct = path === 'product';
+  const isProduct = path === 'product' || /^\/(living|bedroom|kitchen|wardrobes|dining|office|seating|interiors|catalogue)\/[a-z0-9-]+$/i.test(cleanPath);
+  const isCategory = path === 'category' || catSegs.has(path);
   const isCheckout = path === 'checkout';
   const isStudio = path === 'customise';
 

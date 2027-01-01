@@ -14,9 +14,16 @@ const handler=(req,res)=>{
  if(pathname==='/index.html'){res.writeHead(308,{Location:'/'+qs});return res.end()}
  const redirMatch=/^\/(factory|about|category|product|checkout|customise|admin)(?:\.html|\/)$/.exec(pathname);
  if(redirMatch){res.writeHead(308,{Location:'/'+redirMatch[1]+qs});return res.end()}
+ const catSlash=/^\/(catalogue|living|bedroom|kitchen|wardrobes|dining|office|seating|interiors)\/$/.exec(pathname);
+ if(catSlash){res.writeHead(308,{Location:'/'+catSlash[1]+qs});return res.end()}
+ const prodSlash=/^\/(living|bedroom|kitchen|wardrobes|dining|office|seating|interiors|catalogue)\/([a-z0-9-]+)\/$/.exec(pathname);
+ if(prodSlash){res.writeHead(308,{Location:'/'+prodSlash[1]+'/'+prodSlash[2]+qs});return res.end()}
  const cleanMatch=/^\/(factory|about|category|product|checkout|customise|admin)$/.exec(pathname);
- const mappedReqPath=cleanMatch?'/'+cleanMatch[1]+'.html':(pathname==='/'?'/index.html':pathname);
- if(!cleanMatch&&!/^\/(?:$|\?|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/|assets\/catalogue\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$|assets\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|ttf)$|SOURCE-CATALOGUE\.pdf$)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
+ const catMatch=/^\/(catalogue|living|bedroom|kitchen|wardrobes|dining|office|seating|interiors)$/.exec(pathname);
+ const prodMatch=/^\/(living|bedroom|kitchen|wardrobes|dining|office|seating|interiors|catalogue)\/([a-z0-9-]+)$/.exec(pathname);
+ const isCleanHtml=Boolean(cleanMatch||catMatch||prodMatch);
+ const mappedReqPath=prodMatch?'/product.html':(catMatch?'/category.html':(cleanMatch?'/'+cleanMatch[1]+'.html':(pathname==='/'?'/index.html':pathname)));
+ if(!isCleanHtml&&!/^\/(?:$|\?|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/|assets\/catalogue\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$|assets\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|ttf)$|SOURCE-CATALOGUE\.pdf$)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
 
  let file;try{file=path.resolve(root,'.'+decodeURIComponent(mappedReqPath));}catch{res.writeHead(400);return res.end()}
  if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end()}

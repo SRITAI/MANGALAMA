@@ -1381,6 +1381,44 @@
       .catch(() => {});
   };
 
+  /* ---------- Clean Slug URL Helpers ---------- */
+  const CAT_URL_SLUGS = new Set(['living', 'bedroom', 'kitchen', 'wardrobes', 'dining', 'office', 'seating', 'interiors']);
+  const assetUrl = (src) => {
+    const s = String(src || '').trim();
+    if (!s) return '';
+    return /^(https?:|data:|\/)/i.test(s) ? s : '/' + s;
+  };
+  const getProductSlug = (item) => {
+    const m = String(item?.photo || '').match(/catalogue\/[^/]+\/([^/]+)\//i);
+    if (m) return m[1].toLowerCase();
+    const fallback = String(item?.title || item?.name || item?.id || 'item')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '');
+    return fallback || String(item?.id || 'item');
+  };
+  const categoryUrl = (catId) => (!catId || catId === 'all' ? '/catalogue' : `/${encodeURIComponent(catId)}`);
+  const productUrl = (item) => {
+    const cat = CAT_URL_SLUGS.has(item?.categoryId) ? item.categoryId : 'catalogue';
+    return `/${cat}/${encodeURIComponent(getProductSlug(item))}`;
+  };
+  const readCatFromLocation = () => {
+    const seg = location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+    if (seg === 'catalogue') return 'all';
+    if (CAT_URL_SLUGS.has(seg)) return seg;
+    return new URLSearchParams(location.search).get('cat') || 'living';
+  };
+  const resolveProductFromLocation = () => {
+    const m = location.pathname.match(/^\/(living|bedroom|kitchen|wardrobes|dining|office|seating|interiors|catalogue)\/([a-z0-9-]+)\/?$/i);
+    if (m) {
+      const slug = decodeURIComponent(m[2]).toLowerCase();
+      const bySlug = CURATED_LIST.find((x) => getProductSlug(x) === slug || x.id.toLowerCase() === slug)
+        || products.find((x) => getProductSlug(x) === slug || String(x.id).toLowerCase() === slug);
+      if (bySlug) return bySlug.id;
+    }
+    return new URLSearchParams(location.search).get('id');
+  };
+
   /* ---------- Persistent Cart (localStorage) + Slide-Over Drawer + Floating Pill ---------- */
   const CART_KEY = 'mangalam_cart_v1';
   const loadCart = () => {
@@ -1496,13 +1534,13 @@
     const footEl = $('#cartDrawerFoot');
     if (bodyEl && footEl) {
       if (!items.length) {
-        bodyEl.innerHTML = `<div class="cart-empty"><p>Your cart is empty.</p><a class="btn-yellow" href="/category?cat=living">Browse products →</a></div>`;
+        bodyEl.innerHTML = `<div class="cart-empty"><p>Your cart is empty.</p><a class="btn-yellow" href="/living">Browse products →</a></div>`;
         footEl.innerHTML = '';
       } else {
         bodyEl.innerHTML = items.map((entry) => {
           const item = CURATED_BY_ID[entry.id];
           return `<div class="cart-row">
-            <img src="${esc(item.photo)}" alt="${esc(item.title)}" width="76" height="58">
+            <img src="${esc(assetUrl(item.photo))}" alt="${esc(item.title)}" width="76" height="58">
             <div class="cart-row-info">
               <strong>${esc(item.title)}</strong>
               <span class="cart-row-price">${fmtINR(item.price)} <small>Sample est.</small></span>
@@ -1677,10 +1715,10 @@
         const imgs = getCatImages(c.id);
         const heroSrc = archHeroImages[c.id] || imgs[0] || '';
         const count = countByCat(c.id);
-        return `<a class="arch-card" href="/category?cat=${encodeURIComponent(c.id)}" data-cat-card="${esc(c.id)}" aria-label="Open ${esc(c.name)} (${count} designs)">
+        return `<a class="arch-card" href="${categoryUrl(c.id)}" data-cat-card="${esc(c.id)}" aria-label="Open ${esc(c.name)} (${count} designs)">
           <span class="arch-frame">
             ${heroSrc
-              ? `<img src="${esc(heroSrc)}" alt="${esc(c.name)} style preview" loading="lazy" width="480" height="600" draggable="false">`
+              ? `<img src="${esc(assetUrl(heroSrc))}" alt="${esc(c.name)} style preview" loading="lazy" width="480" height="600" draggable="false">`
               : catIcon(c.id)}
           </span>
           <span class="arch-title">${esc(getArchLabel(c))}</span>
@@ -1894,8 +1932,11 @@
   if (catGrid && categories.length) {
     const ALL_TAB_ORDER = ['all', ...FEATURED_CAT_IDS];
     const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const reqCat = new URLSearchParams(location.search).get('cat') || 'living';
+    const reqCat = readCatFromLocation();
     let currentCatId = ALL_TAB_ORDER.includes(reqCat) ? reqCat : 'living';
+    if (location.pathname.replace(/\/+$/, '') === '/category' || new URLSearchParams(location.search).has('cat')) {
+      history.replaceState({ cat: currentCatId }, '', categoryUrl(currentCatId));
+    }
     let switchToken = 0;
     let exitTimer = null;
 
@@ -1922,7 +1963,7 @@
         `<span class="cat-tab-slider is-instant" aria-hidden="true"></span>` +
         ALL_TAB_ORDER.map((cid) => {
           const active = cid === currentCatId;
-          return `<a class="cat-tab${active ? ' is-active' : ''}" role="tab" data-cat-tab="${esc(cid)}" aria-selected="${active}" href="/category?cat=${encodeURIComponent(cid)}">${esc(tabNames[cid] || cid)}</a>`;
+          return `<a class="cat-tab${active ? ' is-active' : ''}" role="tab" data-cat-tab="${esc(cid)}" aria-selected="${active}" href="${categoryUrl(cid)}">${esc(tabNames[cid] || cid)}</a>`;
         }).join('');
 
       const sliderEl = catPageTabs.querySelector('.cat-tab-slider');
@@ -1983,11 +2024,11 @@
         const quoteItem = isQuoteOnly(item);
         return `
         <article class="cat-prod-card" style="--i:${Math.min(idx, 8)}">
-          <a class="cat-prod-media${item.isCutout ? ' is-cutout' : ''}" href="/product?id=${encodeURIComponent(item.id)}" aria-label="View details for ${esc(item.title)}">
-            <img src="${esc(item.photo)}" alt="${esc(item.title)} — ${esc(catTitle)}" loading="${idx < 6 ? 'eager' : 'lazy'}" width="640" height="480">
+          <a class="cat-prod-media${item.isCutout ? ' is-cutout' : ''}" href="${productUrl(item)}" aria-label="View details for ${esc(item.title)}">
+            <img src="${esc(assetUrl(item.photo))}" alt="${esc(item.title)} — ${esc(catTitle)}" loading="${idx < 6 ? 'eager' : 'lazy'}" width="640" height="480">
           </a>
           <div class="cat-prod-body">
-            <h2><a href="/product?id=${encodeURIComponent(item.id)}">${esc(item.title)}</a></h2>
+            <h2><a href="${productUrl(item)}">${esc(item.title)}</a></h2>
             <p class="cat-prod-note">${esc(item.note)}</p>
             <div class="price-row">
               <strong>${quoteItem ? 'Quote on request' : fmtINR(item.price) + ' · estimate'}</strong>
@@ -2000,7 +2041,7 @@
                   <button type="button" class="btn-yellow btn-cart-add" data-add-cart="${esc(item.id)}" aria-label="Add ${esc(item.title)} to cart">Add to Cart</button>
                   <button type="button" class="btn-riveted btn-buy-now" data-buy-now="${esc(item.id)}" aria-label="Buy ${esc(item.title)} now"><span>Buy Now ↗</span></button>
                 </div>`}
-            <a class="cat-prod-viewlink" href="/product?id=${encodeURIComponent(item.id)}">View details →</a>
+            <a class="cat-prod-viewlink" href="${productUrl(item)}">View details →</a>
           </div>
         </article>`;
       }).join('');
@@ -2031,15 +2072,13 @@
       pageSlider?.move(false, true);
 
       if (pushUrl) {
-        const url = new URL(location.href);
-        url.searchParams.set('cat', currentCatId);
-        history.pushState({ cat: currentCatId }, '', url);
+        history.pushState({ cat: currentCatId }, '', categoryUrl(currentCatId));
       }
 
       // Warm up first batch of next category's photos while exiting
       getItemsForCat(currentCatId).slice(0, 9).forEach((item) => {
         const img = new Image();
-        img.src = item.photo;
+        img.src = assetUrl(item.photo);
       });
 
       clearTimeout(exitTimer);
@@ -2067,7 +2106,7 @@
     });
 
     window.addEventListener('popstate', () => {
-      const cid = new URLSearchParams(location.search).get('cat') || 'living';
+      const cid = readCatFromLocation();
       switchCategoryPage(ALL_TAB_ORDER.includes(cid) ? cid : 'living', false);
     });
 
@@ -2079,9 +2118,8 @@
   /* ---------- Product Detail Page (5 consistent views per product — supports Admin products too) ---------- */
   const detailHost = $('#productDetail');
   if (detailHost && products.length) {
-    const prodPageId = new URLSearchParams(location.search).get('id');
     const renderProductDetail = () => {
-      const id = prodPageId;
+      const id = resolveProductFromLocation();
       const curated = CURATED_BY_ID[id] || null;
       const p = products.find((x) => x.id === id) || (curated ? {
         id: curated.id,
@@ -2095,8 +2133,12 @@
         description: curated.description || curated.note,
       } : null);
       if (!p) {
-        detailHost.innerHTML = `<section class="manifest-board" style="margin-bottom:50px"><h1>Product not found</h1><p>This product link may belong to the previous catalogue.</p><a class="btn-yellow" href="/category?cat=all">Browse all products →</a></section>`;
+        detailHost.innerHTML = `<section class="manifest-board" style="margin-bottom:50px"><h1>Product not found</h1><p>This product link may belong to the previous catalogue.</p><a class="btn-yellow" href="/catalogue">Browse all products →</a></section>`;
         return;
+      }
+      const canonical = productUrl(curated || p);
+      if (location.pathname !== canonical || location.search) {
+        history.replaceState(null, '', canonical);
       }
       const displayName = curated?.title || p.name;
       const samplePrice = curated?.price ?? p.price;
@@ -2110,7 +2152,7 @@
         ['Finish', record.finish], ['Availability', record.stockStatus],
         ['Colours', Array.isArray(record.colours) && record.colours.join(', ')]
       ].filter(([,value]) => value);
-      const sources = [...new Set([record.photo, ...(Array.isArray(record.images) ? record.images : [])].filter(Boolean))];
+      const sources = [...new Set([record.photo, ...(Array.isArray(record.images) ? record.images : [])].filter(Boolean).map(assetUrl))];
       const visual = sources.length ? `
         <button type="button" class="mf-expand" aria-label="Enlarge product image">
           <img id="detailPhoto" src="${esc(sources[0])}" alt="${esc(displayName)}" fetchpriority="high">
@@ -2123,8 +2165,8 @@
         : '<p>Ask the showroom for photos of this design.</p>';
 
       const backHref = FEATURED_CAT_IDS.includes(p.categoryId)
-        ? `/category?cat=${encodeURIComponent(p.categoryId)}`
-        : `/category?cat=all`;
+        ? categoryUrl(p.categoryId)
+        : '/catalogue';
 
       detailHost.innerHTML = `<div class="detail-layout">
         <div class="detail-visual">${visual}</div>
@@ -2541,7 +2583,7 @@
       root.innerHTML = `<div class="checkout-empty">
         <h2>Your cart is empty.</h2>
         <p>Pick any design from our 8 categories to add it to your cart or place a quick order request.</p>
-        <a class="btn-yellow" href="/category?cat=living">Browse Living Room →</a>
+        <a class="btn-yellow" href="/living">Browse Living Room →</a>
       </div>`;
       return;
     }
@@ -2554,9 +2596,9 @@
           ${items.map((entry) => {
             const it = CURATED_BY_ID[entry.id];
             return `<article class="checkout-item">
-              <img src="${esc(it.photo)}" alt="${esc(it.title)}" width="120" height="90">
+              <img src="${esc(assetUrl(it.photo))}" alt="${esc(it.title)}" width="120" height="90">
               <div class="checkout-item-info">
-                <h3><a href="/product?id=${encodeURIComponent(entry.id)}">${esc(it.title)}</a></h3>
+                <h3><a href="${productUrl(it)}">${esc(it.title)}</a></h3>
                 <p>${esc(it.note)}</p>
                 <div class="checkout-item-bottom">
                   <div class="cart-qty-bar">

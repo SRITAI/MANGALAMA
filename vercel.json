@@ -10,6 +10,10 @@
     { "src": "^/(?:.*\\.cjs|package(?:-lock)?\\.json|vercel\\.json|.*\\.md|lib(?:/.*)?|supabase(?:/.*)?|private-data(?:/.*)?|\\.env.*)$", "status": 404 },
     { "src": "^/index\\.html$", "status": 308, "headers": { "Location": "/" } },
     { "src": "^/(category|product|customise|factory|about|checkout|admin)(?:\\.html|/)$", "status": 308, "headers": { "Location": "/$1" } },
+    { "src": "^/(catalogue|living|bedroom|kitchen|wardrobes|dining|office|seating|interiors)/$", "status": 308, "headers": { "Location": "/$1" } },
+    { "src": "^/(catalogue|living|bedroom|kitchen|wardrobes|dining|office|seating|interiors)$", "dest": "/category.html" },
+    { "src": "^/(living|bedroom|kitchen|wardrobes|dining|office|seating|interiors|catalogue)/([a-z0-9-]+)/$", "status": 308, "headers": { "Location": "/$1/$2" } },
+    { "src": "^/(living|bedroom|kitchen|wardrobes|dining|office|seating|interiors|catalogue)/([a-z0-9-]+)$", "dest": "/product.html" },
     { "src": "^/(category|product|customise|factory|about|checkout|admin)$", "dest": "/$1.html" }
   ]
 }
