@@ -1,9 +1,10 @@
 (() => {
-  const path = location.pathname.split('/').pop() || 'index.html';
-  const isHome = path === '' || path === 'index.html';
-  const isProduct = path === 'product.html';
-  const isCheckout = path === 'checkout.html';
-  const isStudio = path === 'customise.html';
+  const rawSeg = location.pathname.split('/').pop() || '';
+  const path = rawSeg.replace(/\.html$/i, '') || 'index';
+  const isHome = path === 'index';
+  const isProduct = path === 'product';
+  const isCheckout = path === 'checkout';
+  const isStudio = path === 'customise';
 
   if (isStudio) {
     document.body.classList.add('mg-studio-page');
@@ -70,7 +71,7 @@
       <button type="button" class="mg-sheet-close" aria-label="Close options">×</button>
     </div>
     <div class="mg-sheet-body">
-      <a class="mg-sheet-cta" href="customise.html">
+      <a class="mg-sheet-cta" href="/customise">
         <div>
           <small>Made For Your Home</small>
           <b>Custom Furniture Studio</b>
@@ -89,7 +90,7 @@
             ${icons.heart}<span>Saved</span>
             <span class="mg-tile-badge" data-mg-saved-badge hidden>0</span>
           </button>
-          <a class="mg-tile" href="checkout.html">
+          <a class="mg-tile" href="/checkout">
             ${icons.bag}<span>My Bag</span>
             <span class="mg-tile-badge" data-mg-bag-badge hidden>0</span>
           </a>
@@ -123,13 +124,13 @@
       <div>
         <div class="mg-sheet-group-title">Explore Everything</div>
         <div class="mg-list-grid">
-          <a class="mg-list-btn" href="${isHome ? '#rooms' : 'index.html#rooms'}">Categories <span>↗</span></a>
-          <a class="mg-list-btn" href="${isHome ? '#collection' : 'index.html#collection'}">Full Collection <span>↗</span></a>
-          <a class="mg-list-btn" href="${isHome ? '#playroom' : 'index.html#playroom'}">Workshop Play <span>↗</span></a>
-          <a class="mg-list-btn" href="${isHome ? '#videos' : 'index.html#videos'}">Factory Videos <span>↗</span></a>
-          <a class="mg-list-btn" href="${isHome ? '#roomJournal' : 'index.html#roomJournal'}">Room Ideas <span>↗</span></a>
-          <a class="mg-list-btn" href="${isHome ? '#whyManglam' : 'index.html#whyManglam'}">Why Mangalam <span>↗</span></a>
-          <a class="mg-list-btn" href="${isHome ? '#story' : 'index.html#story'}">Our Story <span>↗</span></a>
+          <a class="mg-list-btn" href="${isHome ? '#rooms' : '/#rooms'}">Categories <span>↗</span></a>
+          <a class="mg-list-btn" href="${isHome ? '#collection' : '/#collection'}">Full Collection <span>↗</span></a>
+          <a class="mg-list-btn" href="${isHome ? '#playroom' : '/#playroom'}">Workshop Play <span>↗</span></a>
+          <a class="mg-list-btn" href="${isHome ? '#videos' : '/#videos'}">Factory Videos <span>↗</span></a>
+          <a class="mg-list-btn" href="${isHome ? '#roomJournal' : '/#roomJournal'}">Room Ideas <span>↗</span></a>
+          <a class="mg-list-btn" href="${isHome ? '#whyManglam' : '/#whyManglam'}">Why Mangalam <span>↗</span></a>
+          <a class="mg-list-btn" href="${isHome ? '#story' : '/#story'}">Our Story <span>↗</span></a>
           <button type="button" class="mg-list-btn" data-mg-action="care">Furniture Care <span>↗</span></button>
         </div>
       </div>
@@ -159,16 +160,16 @@
     dock.setAttribute('role', 'navigation');
     dock.setAttribute('aria-label', 'Mobile quick navigation');
     dock.innerHTML = `
-      <a class="mg-dock-item${isHome ? ' is-active' : ''}" href="${isHome ? '#' : 'index.html'}">
+      <a class="mg-dock-item${isHome ? ' is-active' : ''}" href="${isHome ? '#' : '/'}">
         ${icons.home}<span>Home</span>
       </a>
-      <a class="mg-dock-item${isProduct ? ' is-active' : ''}" href="${isHome ? '#collection' : 'index.html#collection'}">
+      <a class="mg-dock-item${isProduct ? ' is-active' : ''}" href="${isHome ? '#collection' : '/#collection'}">
         ${icons.shop}<span>Shop</span>
       </a>
-      <a class="mg-dock-item mg-dock-item--custom" href="customise.html" aria-label="Custom Furniture Studio">
+      <a class="mg-dock-item mg-dock-item--custom" href="/customise" aria-label="Custom Furniture Studio">
         ${icons.custom}<span>Custom</span>
       </a>
-      <a class="mg-dock-item${isCheckout ? ' is-active' : ''}" href="checkout.html">
+      <a class="mg-dock-item${isCheckout ? ' is-active' : ''}" href="/checkout">
         ${icons.bag}<span>Bag</span>
         <span class="mg-badge" data-mg-bag-badge hidden>0</span>
       </a>
@@ -216,7 +217,7 @@
         if (filterBtn) filterBtn.click();
         document.getElementById('collection')?.scrollIntoView({ behavior: 'smooth' });
       } else {
-        location.href = `index.html?category=${encodeURIComponent(category)}#collection`;
+        location.href = `/?category=${encodeURIComponent(category)}#collection`;
       }
     });
   });
@@ -230,26 +231,26 @@
         if (isHome && document.getElementById('searchButton')) {
           document.getElementById('searchButton').click();
         } else {
-          location.href = 'index.html#collection';
+          location.href = '/#collection';
         }
       } else if (action === 'saved') {
         if (isHome && document.getElementById('savedButton')) {
           document.getElementById('savedButton').click();
         } else {
-          location.href = 'index.html#collection';
+          location.href = '/#collection';
         }
       } else if (action === 'visit') {
         if (isHome) {
           document.getElementById('visit')?.scrollIntoView({ behavior: 'smooth' });
           document.getElementById('visitButton')?.click();
         } else {
-          location.href = 'index.html#visit';
+          location.href = '/#visit';
         }
       } else if (action === 'care') {
         if (isHome && document.getElementById('careButton')) {
           document.getElementById('careButton').click();
         } else {
-          location.href = 'index.html#story';
+          location.href = '/#story';
         }
       } else if (action === 'studio-brief') {
         document.getElementById('reviewBrief')?.click();

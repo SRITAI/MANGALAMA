@@ -9,9 +9,16 @@ const handler=(req,res)=>{
  if(req.url.startsWith('/api/')){Promise.resolve(apiRouter(req,res)).catch(err=>{console.error(err);if(!res.headersSent){res.writeHead(500,{'Content-Type':'application/json'});res.end(JSON.stringify({error:'Server error'}))}});return;}
  if(!['GET','HEAD'].includes(req.method)){res.writeHead(405);return res.end()}
  if(req.url==='/favicon.ico'){res.writeHead(204);return res.end()}
- if(!/^\/(?:$|\?|index\.html(?:\?|$)|factory\.html(?:\?|$)|about\.html(?:\?|$)|category\.html(?:\?|$)|product\.html(?:\?|$)|checkout\.html(?:\?|$)|customise\.html(?:\?|$)|admin\.html(?:\?|$)|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/|assets\/catalogue\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$|assets\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|ttf)$|SOURCE-CATALOGUE\.pdf$)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
+ let parsed;try{parsed=new URL(req.url,'http://localhost')}catch{res.writeHead(400);return res.end()}
+ const pathname=parsed.pathname,qs=parsed.search||'';
+ if(pathname==='/index.html'){res.writeHead(308,{Location:'/'+qs});return res.end()}
+ const redirMatch=/^\/(factory|about|category|product|checkout|customise|admin)(?:\.html|\/)$/.exec(pathname);
+ if(redirMatch){res.writeHead(308,{Location:'/'+redirMatch[1]+qs});return res.end()}
+ const cleanMatch=/^\/(factory|about|category|product|checkout|customise|admin)$/.exec(pathname);
+ const mappedReqPath=cleanMatch?'/'+cleanMatch[1]+'.html':(pathname==='/'?'/index.html':pathname);
+ if(!cleanMatch&&!/^\/(?:$|\?|catalogue\.json$|[a-z-]+\.(?:css|js)$|(?:store|manglam-logo|newspaper-art|craft-sofa|craft-table|craft-room)\.png$|videos\/|assets\/catalogue\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+\.(?:jpg|jpeg|png|webp)$|assets\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp|ttf)$|SOURCE-CATALOGUE\.pdf$)/.test(req.url)){res.writeHead(404);return res.end('Not found')}
 
- let file;try{let url=decodeURIComponent(new URL(req.url,'http://localhost').pathname);file=path.resolve(root,'.'+(url==='/'?'/index.html':url));}catch{res.writeHead(400);return res.end()}
+ let file;try{file=path.resolve(root,'.'+decodeURIComponent(mappedReqPath));}catch{res.writeHead(400);return res.end()}
  if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end()}
  fs.stat(file,(err,stat)=>{if(err||!stat.isFile()){res.writeHead(404);return res.end('Not found')}
  const headers={'Content-Type':types[path.extname(file)]||'application/octet-stream','Accept-Ranges':'bytes','Cache-Control':'no-cache'};

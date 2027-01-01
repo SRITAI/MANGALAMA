@@ -6,7 +6,7 @@ document.querySelectorAll('[data-scene]').forEach(button=>button.addEventListene
  $('sceneImage').src=`https://images.unsplash.com/${scene.image}?auto=format&fit=crop&w=1200&q=85`;$('sceneImage').alt=scene.alt;
  $('sceneTitle').textContent=scene.title;$('sceneDescription').textContent=scene.description;$('sceneProduct').textContent=scene.product;$('scenePrice').textContent=scene.price+' · Indicative price';
  $('sceneRecipe').replaceChildren(...scene.recipe.map(text=>{const li=document.createElement('li');li.textContent=text;return li}));
- ['sceneLink','sceneHotspot'].forEach(id=>$(id).href='product.html?id='+scene.id);$('sceneHotspot').setAttribute('aria-label','Explore '+scene.product);
+ ['sceneLink','sceneHotspot'].forEach(id=>$(id).href='/product?id='+scene.id);$('sceneHotspot').setAttribute('aria-label','Explore '+scene.product);
 }));
 const materials={walnut:['WARM WALNUT','Rich brown tones with a warm, grounded feel. Pair with cream fabrics and deep greens.'],oak:['NATURAL OAK','A lighter wood-inspired palette for bright, easy-going rooms. Pair with sandy neutrals and soft blue.'],linen:['SOFT LINEN','A warm neutral fabric mood with a relaxed, tactile character. Pair with timber and earthy accents.'],olive:['DEEP OLIVE','A rich green upholstery mood that brings a little nature indoors. Pair with warm wood and brass accents.']};
 document.querySelectorAll('[data-material]').forEach(button=>button.addEventListener('click',()=>{const key=button.dataset.material;document.querySelectorAll('[data-material]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));$('materialSample').className='large-sample sample-'+key;$('materialName').textContent=materials[key][0];$('materialText').textContent=materials[key][1]}));

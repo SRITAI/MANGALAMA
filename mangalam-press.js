@@ -1496,7 +1496,7 @@
     const footEl = $('#cartDrawerFoot');
     if (bodyEl && footEl) {
       if (!items.length) {
-        bodyEl.innerHTML = `<div class="cart-empty"><p>Your cart is empty.</p><a class="btn-yellow" href="category.html?cat=living">Browse products →</a></div>`;
+        bodyEl.innerHTML = `<div class="cart-empty"><p>Your cart is empty.</p><a class="btn-yellow" href="/category?cat=living">Browse products →</a></div>`;
         footEl.innerHTML = '';
       } else {
         bodyEl.innerHTML = items.map((entry) => {
@@ -1521,7 +1521,7 @@
             <strong>${fmtINR(total)}</strong>
           </div>
           <p class="cart-est-note">Sample pricing only — final quote &amp; delivery confirmed before payment.</p>
-          <a class="btn-riveted cart-checkout-btn" href="checkout.html"><span class="dot" aria-hidden="true"></span><span>Proceed to Checkout ↗</span></a>
+          <a class="btn-riveted cart-checkout-btn" href="/checkout"><span class="dot" aria-hidden="true"></span><span>Proceed to Checkout ↗</span></a>
         `;
       }
     }
@@ -1559,7 +1559,7 @@
     const buyBtn = e.target.closest('[data-buy-now]');
     if (buyBtn) {
       e.preventDefault();
-      if (addToCart(buyBtn.dataset.buyNow, 1)) location.href = 'checkout.html';
+      if (addToCart(buyBtn.dataset.buyNow, 1)) location.href = '/checkout';
     }
   });
 
@@ -1677,7 +1677,7 @@
         const imgs = getCatImages(c.id);
         const heroSrc = archHeroImages[c.id] || imgs[0] || '';
         const count = countByCat(c.id);
-        return `<a class="arch-card" href="category.html?cat=${encodeURIComponent(c.id)}" data-cat-card="${esc(c.id)}" aria-label="Open ${esc(c.name)} (${count} designs)">
+        return `<a class="arch-card" href="/category?cat=${encodeURIComponent(c.id)}" data-cat-card="${esc(c.id)}" aria-label="Open ${esc(c.name)} (${count} designs)">
           <span class="arch-frame">
             ${heroSrc
               ? `<img src="${esc(heroSrc)}" alt="${esc(c.name)} style preview" loading="lazy" width="480" height="600" draggable="false">`
@@ -1922,7 +1922,7 @@
         `<span class="cat-tab-slider is-instant" aria-hidden="true"></span>` +
         ALL_TAB_ORDER.map((cid) => {
           const active = cid === currentCatId;
-          return `<a class="cat-tab${active ? ' is-active' : ''}" role="tab" data-cat-tab="${esc(cid)}" aria-selected="${active}" href="category.html?cat=${encodeURIComponent(cid)}">${esc(tabNames[cid] || cid)}</a>`;
+          return `<a class="cat-tab${active ? ' is-active' : ''}" role="tab" data-cat-tab="${esc(cid)}" aria-selected="${active}" href="/category?cat=${encodeURIComponent(cid)}">${esc(tabNames[cid] || cid)}</a>`;
         }).join('');
 
       const sliderEl = catPageTabs.querySelector('.cat-tab-slider');
@@ -1983,11 +1983,11 @@
         const quoteItem = isQuoteOnly(item);
         return `
         <article class="cat-prod-card" style="--i:${Math.min(idx, 8)}">
-          <a class="cat-prod-media${item.isCutout ? ' is-cutout' : ''}" href="product.html?id=${encodeURIComponent(item.id)}" aria-label="View details for ${esc(item.title)}">
+          <a class="cat-prod-media${item.isCutout ? ' is-cutout' : ''}" href="/product?id=${encodeURIComponent(item.id)}" aria-label="View details for ${esc(item.title)}">
             <img src="${esc(item.photo)}" alt="${esc(item.title)} — ${esc(catTitle)}" loading="${idx < 6 ? 'eager' : 'lazy'}" width="640" height="480">
           </a>
           <div class="cat-prod-body">
-            <h2><a href="product.html?id=${encodeURIComponent(item.id)}">${esc(item.title)}</a></h2>
+            <h2><a href="/product?id=${encodeURIComponent(item.id)}">${esc(item.title)}</a></h2>
             <p class="cat-prod-note">${esc(item.note)}</p>
             <div class="price-row">
               <strong>${quoteItem ? 'Quote on request' : fmtINR(item.price) + ' · estimate'}</strong>
@@ -2000,7 +2000,7 @@
                   <button type="button" class="btn-yellow btn-cart-add" data-add-cart="${esc(item.id)}" aria-label="Add ${esc(item.title)} to cart">Add to Cart</button>
                   <button type="button" class="btn-riveted btn-buy-now" data-buy-now="${esc(item.id)}" aria-label="Buy ${esc(item.title)} now"><span>Buy Now ↗</span></button>
                 </div>`}
-            <a class="cat-prod-viewlink" href="product.html?id=${encodeURIComponent(item.id)}">View details →</a>
+            <a class="cat-prod-viewlink" href="/product?id=${encodeURIComponent(item.id)}">View details →</a>
           </div>
         </article>`;
       }).join('');
@@ -2095,7 +2095,7 @@
         description: curated.description || curated.note,
       } : null);
       if (!p) {
-        detailHost.innerHTML = `<section class="manifest-board" style="margin-bottom:50px"><h1>Product not found</h1><p>This product link may belong to the previous catalogue.</p><a class="btn-yellow" href="category.html?cat=all">Browse all products →</a></section>`;
+        detailHost.innerHTML = `<section class="manifest-board" style="margin-bottom:50px"><h1>Product not found</h1><p>This product link may belong to the previous catalogue.</p><a class="btn-yellow" href="/category?cat=all">Browse all products →</a></section>`;
         return;
       }
       const displayName = curated?.title || p.name;
@@ -2123,8 +2123,8 @@
         : '<p>Ask the showroom for photos of this design.</p>';
 
       const backHref = FEATURED_CAT_IDS.includes(p.categoryId)
-        ? `category.html?cat=${encodeURIComponent(p.categoryId)}`
-        : `category.html?cat=all`;
+        ? `/category?cat=${encodeURIComponent(p.categoryId)}`
+        : `/category?cat=all`;
 
       detailHost.innerHTML = `<div class="detail-layout">
         <div class="detail-visual">${visual}</div>
@@ -2143,7 +2143,7 @@
           </div>
           <div class="mf-links">
             ${!quoteItem ? `<button type="button" data-quote="${esc(displayName)}">Request a quote</button>` : ''}
-            <a href="customise.html">Customise ↗</a>
+            <a href="/customise">Customise ↗</a>
           </div>
           <div class="mf-facts">
             ${record.note && record.description ? `<p>${esc(record.description)}</p>` : ''}
@@ -2541,7 +2541,7 @@
       root.innerHTML = `<div class="checkout-empty">
         <h2>Your cart is empty.</h2>
         <p>Pick any design from our 8 categories to add it to your cart or place a quick order request.</p>
-        <a class="btn-yellow" href="category.html?cat=living">Browse Living Room →</a>
+        <a class="btn-yellow" href="/category?cat=living">Browse Living Room →</a>
       </div>`;
       return;
     }
@@ -2556,7 +2556,7 @@
             return `<article class="checkout-item">
               <img src="${esc(it.photo)}" alt="${esc(it.title)}" width="120" height="90">
               <div class="checkout-item-info">
-                <h3><a href="product.html?id=${encodeURIComponent(entry.id)}">${esc(it.title)}</a></h3>
+                <h3><a href="/product?id=${encodeURIComponent(entry.id)}">${esc(it.title)}</a></h3>
                 <p>${esc(it.note)}</p>
                 <div class="checkout-item-bottom">
                   <div class="cart-qty-bar">
@@ -2796,7 +2796,7 @@
         </div>
         <div class="account-signedin-actions">
           <button type="button" class="btn-yellow" id="accOpenCartBtn">Open shopping cart</button>
-          <a class="btn-paper" href="customise.html">Open Custom Studio ↗</a>
+          <a class="btn-paper" href="/customise">Open Custom Studio ↗</a>
           <button type="button" class="btn-riveted" id="accSignOutBtn">Sign out</button>
         </div>
       </div>
