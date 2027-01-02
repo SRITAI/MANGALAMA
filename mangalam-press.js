@@ -329,7 +329,7 @@
   /* ---------- Curated 8-Category × 5-Product Showcase (40 products, 4 studio angles each) ---------- */
   const FEATURED_CAT_IDS = ['living', 'bedroom', 'kitchen', 'wardrobes', 'dining', 'office', 'seating', 'interiors'];
   const CURATED_BY_CAT = {
-    living: [
+    "living": [
       {
         "id": "living-1",
         "title": "Aarav 3-Seater Contemporary Fabric Sofa",
@@ -353,6 +353,7 @@
           "Terracotta Clay"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -378,6 +379,7 @@
           "Sand Taupe"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -403,6 +405,7 @@
           "Oat Beige"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -427,6 +430,7 @@
           "Matte Black / Honey Teak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -452,10 +456,428 @@
           "Natural Oak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-6",
+        "title": "Moscow Sheesham Wood 2 Seater Sofa",
+        "price": 21999,
+        "photo": "assets/catalogue/living/moscow-sheesham-wood-2-seater-sofa/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/moscow-sheesham-wood-2-seater-sofa/01-hero.webp",
+          "assets/catalogue/living/moscow-sheesham-wood-2-seater-sofa/02-front.webp",
+          "assets/catalogue/living/moscow-sheesham-wood-2-seater-sofa/03-side.webp",
+          "assets/catalogue/living/moscow-sheesham-wood-2-seater-sofa/04-detail.webp"
+        ],
+        "note": "Two Seater Sofa · Natural Wood Finish",
+        "description": "This Moscow Sheesham Wood 2 Seater Sofa features a durable and elegant design crafted from high-quality Sheesham wood. Its 2-seater capacity makes it perfect for small living spaces, while the sturdy construction ensures long-lasting comfort and style..",
+        "material": "Sheesham Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "84 L × 34 W × 33 H in (213 × 86 × 84 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-7",
+        "title": "Hackney Three Seater Sofa",
+        "price": 84999,
+        "photo": "assets/catalogue/living/hackney-three-seater-sofa/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/hackney-three-seater-sofa/01-hero.webp",
+          "assets/catalogue/living/hackney-three-seater-sofa/02-front.webp",
+          "assets/catalogue/living/hackney-three-seater-sofa/03-side.webp",
+          "assets/catalogue/living/hackney-three-seater-sofa/04-detail.webp"
+        ],
+        "note": "sofa · Matte Charcoal Woven Wicker & Beige Fabric",
+        "description": "Experience the perfect blend of comfort and style with the Hackney Three Seater Sofa. Upholstered in premium cotton fabric, this sofa offers breathable, durable seating ideal for daily use. Its spacious three-seater design accommodates family and guests.",
+        "material": "Synthetic Wicker",
+        "finish": "Matte Charcoal Woven Wicker & Beige Fabric",
+        "dimensions": "84 L × 34 W × 33 H in (213 × 86 × 84 cm)",
+        "colours": [
+          "Charcoal Wicker",
+          "Warm Oatmeal"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-8",
+        "title": "Cuttack Sheesham Wood 3 Seater Sofa",
+        "price": 29999,
+        "photo": "assets/catalogue/living/cuttack-sheesham-wood-3-seater-sofa/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/cuttack-sheesham-wood-3-seater-sofa/01-hero.webp",
+          "assets/catalogue/living/cuttack-sheesham-wood-3-seater-sofa/02-front.webp",
+          "assets/catalogue/living/cuttack-sheesham-wood-3-seater-sofa/03-side.webp",
+          "assets/catalogue/living/cuttack-sheesham-wood-3-seater-sofa/04-detail.webp"
+        ],
+        "note": "Three Seater Sofa · Natural Warm Wood Finish",
+        "description": "Crafted from durable Sheesham wood, this 3 seater sofa is designed for both style and comfort. Its sturdy frame and elegant design make it a perfect addition to any living room. Relax and unwind on this timeless piece of furniture.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-184 X D-74 X H-84",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-9",
+        "title": "Bikaner Sheesham Wood 3 Seater Sofa",
+        "price": 21999,
+        "photo": "assets/catalogue/living/bikaner-sheesham-wood-3-seater-sofa/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/bikaner-sheesham-wood-3-seater-sofa/01-hero.webp",
+          "assets/catalogue/living/bikaner-sheesham-wood-3-seater-sofa/02-front.webp",
+          "assets/catalogue/living/bikaner-sheesham-wood-3-seater-sofa/03-side.webp",
+          "assets/catalogue/living/bikaner-sheesham-wood-3-seater-sofa/04-detail.webp"
+        ],
+        "note": "Three Seater Sofa · Natural Warm Wood Finish",
+        "description": "Crafted from durable Bikaner Sheesham Wood, this 3-seater sofa offers timeless style and long-lasting quality. Its sturdy frame provides ample support while its sophisticated design adds a touch of elegance to any living space. Experience the best of.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-183 X D-69 X H-87",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-10",
+        "title": "Delhi Sheesham Wood 3 Seater Sofa",
+        "price": 29999,
+        "photo": "assets/catalogue/living/delhi-sheesham-wood-3-seater-sofa/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/delhi-sheesham-wood-3-seater-sofa/01-hero.webp",
+          "assets/catalogue/living/delhi-sheesham-wood-3-seater-sofa/02-front.webp",
+          "assets/catalogue/living/delhi-sheesham-wood-3-seater-sofa/03-side.webp",
+          "assets/catalogue/living/delhi-sheesham-wood-3-seater-sofa/04-detail.webp"
+        ],
+        "note": "Three Seater Sofa · Natural Warm Wood Finish",
+        "description": "Crafted with durable Delhi Sheesham Wood, our 3 seater sofa is built to last. With its sleek design and comfortable seating, it's the perfect addition to any living space. Enjoy the warmth and character of natural wood while lounging in style.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-176 X D-74 X H-84",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-11",
+        "title": "Boston Sheesham Wood Rattan Cane Three Seater sofa",
+        "price": 42599,
+        "photo": "assets/catalogue/living/boston-sheesham-wood-rattan-cane-three-seater-so/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/boston-sheesham-wood-rattan-cane-three-seater-so/01-hero.webp",
+          "assets/catalogue/living/boston-sheesham-wood-rattan-cane-three-seater-so/02-front.webp",
+          "assets/catalogue/living/boston-sheesham-wood-rattan-cane-three-seater-so/03-side.webp",
+          "assets/catalogue/living/boston-sheesham-wood-rattan-cane-three-seater-so/04-detail.webp"
+        ],
+        "note": "Three Seater Sofa · Natural Warm Wood Finish",
+        "description": "Experience ultimate comfort and style with the Boston Solid Wood Rattan Three Seater Sofa. Crafted from high-quality solid wood and rattan, this sofa not only offers durability but also adds a touch of elegance to any living space. With three spacious.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-180 D-71 H-71",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-12",
+        "title": "Amberline Three + Two Seater Sofa Upholstery Mustard Fabric",
+        "price": 54999,
+        "photo": "assets/catalogue/living/amberline-three-two-seater-sofa-upholstery-musta/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/amberline-three-two-seater-sofa-upholstery-musta/01-hero.webp",
+          "assets/catalogue/living/amberline-three-two-seater-sofa-upholstery-musta/02-front.webp",
+          "assets/catalogue/living/amberline-three-two-seater-sofa-upholstery-musta/03-side.webp",
+          "assets/catalogue/living/amberline-three-two-seater-sofa-upholstery-musta/04-detail.webp"
+        ],
+        "note": "sofa · Mustard Textured Upholstery & Warm Wood Base",
+        "description": "Introducing the Haralur 5 Seater Sofa Set - the perfect addition to your living space. This set features a comfortable and spacious design, providing ample seating for family and guests. Crafted with high-quality materials, it offers both durability and.",
+        "material": "Fabrics",
+        "finish": "Mustard Textured Upholstery & Warm Wood Base",
+        "dimensions": "3-Seater- W-213X D-86X H-86 1-Seater-W-104X D-86 X H-86",
+        "colours": [
+          "Mustard Yellow",
+          "Warm Walnut"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-13",
+        "title": "Halo Coffee Table",
+        "price": 29999,
+        "photo": "assets/catalogue/living/halo-coffee-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/halo-coffee-table/01-hero.webp",
+          "assets/catalogue/living/halo-coffee-table/02-front.webp",
+          "assets/catalogue/living/halo-coffee-table/03-side.webp",
+          "assets/catalogue/living/halo-coffee-table/04-detail.webp"
+        ],
+        "note": "Coffee Table · Natural Wood Finish",
+        "description": "The Halo Coffee Table brings contemporary elegance to your living space with its striking iron frame and warm teak wood top. Designed for modern interiors, this compact square table measures 60 x 60 x 50 cm (23.75 x 23.75 x 20 inches) and fits seamlessly.",
+        "material": "Teak Wood / Iron with powder coated",
+        "finish": "Natural Wood Finish",
+        "dimensions": "44 L × 24 W × 17 H in (112 × 61 × 43 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-14",
+        "title": "MODCUP COFFEE TABLE",
+        "price": 33599,
+        "photo": "assets/catalogue/living/modcup-coffee-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/modcup-coffee-table/01-hero.webp",
+          "assets/catalogue/living/modcup-coffee-table/02-front.webp",
+          "assets/catalogue/living/modcup-coffee-table/03-side.webp",
+          "assets/catalogue/living/modcup-coffee-table/04-detail.webp"
+        ],
+        "note": "Coffee Table · Natural Wood Finish",
+        "description": "MODCUP COFFEE TABLE Mangalam Furnitures MODCUP Coffee Table brings contemporary elegance to your living space. Crafted from premium teak wood with a powder-coated iron frame, this piece combines natural warmth with modern industrial design. Perfectly.",
+        "material": "Teak Wood / Iron with powder coated",
+        "finish": "Natural Wood Finish",
+        "dimensions": "44 L × 24 W × 17 H in (112 × 61 × 43 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-15",
+        "title": "BLISSORA COFFEE TABLE",
+        "price": 16999,
+        "photo": "assets/catalogue/living/blissora-coffee-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/blissora-coffee-table/01-hero.webp",
+          "assets/catalogue/living/blissora-coffee-table/02-front.webp",
+          "assets/catalogue/living/blissora-coffee-table/03-side.webp",
+          "assets/catalogue/living/blissora-coffee-table/04-detail.webp"
+        ],
+        "note": "Coffee Table · Matte Black Metal & Woven Seagrass Shelf",
+        "description": "The BLISSORA COFFEE TABLE brings effortless elegance to your living spaces. Crafted with a sturdy metal frame and natural seagrass top, this piece combines durability with organic warmth. Its compact circular design (75 cm diameter, 40 cm height) fits.",
+        "material": "Metal Frame/Seagrass",
+        "finish": "Matte Black Metal & Woven Seagrass Shelf",
+        "dimensions": "44 L × 24 W × 17 H in (112 × 61 × 43 cm)",
+        "colours": [
+          "Natural Teak",
+          "Matte Black"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-16",
+        "title": "Calgary Solid Wood Coffee Table",
+        "price": 8249,
+        "photo": "assets/catalogue/living/calgary-solid-wood-coffee-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/calgary-solid-wood-coffee-table/01-hero.webp",
+          "assets/catalogue/living/calgary-solid-wood-coffee-table/02-front.webp",
+          "assets/catalogue/living/calgary-solid-wood-coffee-table/03-side.webp",
+          "assets/catalogue/living/calgary-solid-wood-coffee-table/04-detail.webp"
+        ],
+        "note": "Coffee Table · Natural Warm Wood Finish",
+        "description": "Crafted with sturdy solid wood, the Calgary Coffee Table is a durable and stylish addition to any living space. Its classic design and high-quality construction offer both functionality and elegance, making it a timeless piece for your home. Elevate your.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "44 L × 24 W × 17 H in (112 × 61 × 43 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-17",
+        "title": "Bareilly Solid Wood Study Table with One Drawer",
+        "price": 9599,
+        "photo": "assets/catalogue/living/bareilly-solid-wood-study-table-with-one-drawer/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/bareilly-solid-wood-study-table-with-one-drawer/01-hero.webp",
+          "assets/catalogue/living/bareilly-solid-wood-study-table-with-one-drawer/02-front.webp",
+          "assets/catalogue/living/bareilly-solid-wood-study-table-with-one-drawer/03-side.webp",
+          "assets/catalogue/living/bareilly-solid-wood-study-table-with-one-drawer/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Warm Wood Finish",
+        "description": "Bareilly Solid Wood Study Table with One Drawer crafted from Sheesham Wood & Acacia wood in a Natural Warm Wood Finish, designed for everyday durability and refined Indian interiors.",
+        "material": "Sheesham Wood & Acacia wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "44 L × 24 W × 17 H in (112 × 61 × 43 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-18",
+        "title": "Bangkok Solid Wood Console Table , Study Laptop Table",
+        "price": 7599,
+        "photo": "assets/catalogue/living/bangkok-solid-wood-console-table-study-laptop-ta/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/bangkok-solid-wood-console-table-study-laptop-ta/01-hero.webp",
+          "assets/catalogue/living/bangkok-solid-wood-console-table-study-laptop-ta/02-front.webp",
+          "assets/catalogue/living/bangkok-solid-wood-console-table-study-laptop-ta/03-side.webp",
+          "assets/catalogue/living/bangkok-solid-wood-console-table-study-laptop-ta/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Warm Wood Finish",
+        "description": "Introducing the Bangkok Solid Wood Console Table, a versatile and stylish addition to any space. Made of solid wood for durability and featuring a sleek design, this console table can be used as a study or laptop table for added functionality. Maximize.",
+        "material": "Sheesham Wood & Acacia wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "44 L × 24 W × 17 H in (112 × 61 × 43 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-19",
+        "title": "Bangalore Solid Wood Four Drawer TV Cabinet",
+        "price": 20399,
+        "photo": "assets/catalogue/living/bangalore-solid-wood-four-drawer-tv-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/bangalore-solid-wood-four-drawer-tv-cabinet/01-hero.webp",
+          "assets/catalogue/living/bangalore-solid-wood-four-drawer-tv-cabinet/02-front.webp",
+          "assets/catalogue/living/bangalore-solid-wood-four-drawer-tv-cabinet/03-side.webp",
+          "assets/catalogue/living/bangalore-solid-wood-four-drawer-tv-cabinet/04-detail.webp"
+        ],
+        "note": "Tv Cabinet · Natural Warm Wood Finish",
+        "description": "Expertly crafted from solid wood, the Bangalore TV Cabinet offers both style and function. With its four spacious drawers and two doors, it provides ample storage for your media devices and accessories. The natural teak finish adds a touch of elegance,.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "60 L × 16 W × 20 H in (152 × 41 × 51 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-20",
+        "title": "Pune Sheesham Wood Two Door TV Cabinet",
+        "price": 20399,
+        "photo": "assets/catalogue/living/pune-sheesham-wood-two-door-tv-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/pune-sheesham-wood-two-door-tv-cabinet/01-hero.webp",
+          "assets/catalogue/living/pune-sheesham-wood-two-door-tv-cabinet/02-front.webp",
+          "assets/catalogue/living/pune-sheesham-wood-two-door-tv-cabinet/03-side.webp",
+          "assets/catalogue/living/pune-sheesham-wood-two-door-tv-cabinet/04-detail.webp"
+        ],
+        "note": "Tv Cabinet · Natural Warm Wood Finish",
+        "description": "Pune Sheesham Wood Two Door TV Cabinet is a perfect solid wood Tv Cabinet. Use of Sheesham Wood as primary material gives this Tv Cabinet a solid & sturdy look. Secondary material is used as MDF is used in the Backside. We offer free country-wide shipping.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-140 X D-41 X H-46",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-21",
+        "title": "Gila Solid Wood Wall Hang TV Cabinet",
+        "price": 8399,
+        "photo": "assets/catalogue/living/gila-solid-wood-wall-hang-tv-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/gila-solid-wood-wall-hang-tv-cabinet/01-hero.webp",
+          "assets/catalogue/living/gila-solid-wood-wall-hang-tv-cabinet/02-front.webp",
+          "assets/catalogue/living/gila-solid-wood-wall-hang-tv-cabinet/03-side.webp",
+          "assets/catalogue/living/gila-solid-wood-wall-hang-tv-cabinet/04-detail.webp"
+        ],
+        "note": "Tv Cabinet · Natural Warm Wood Finish",
+        "description": "Gila Solid Wood Wall Hang TV Cabinet is a perfect solid wood Tv Cabinet. Use of Sheesham Wood as primary material gives this Tv Cabinet a solid & sturdy look. Secondary material is used as MDF is used in the Drawer Bottom & Backside. We offer free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "60 L × 16 W × 20 H in (152 × 41 × 51 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-22",
+        "title": "Denmark Entertainment Unit Tv Cabinet Two Door",
+        "price": 16999,
+        "photo": "assets/catalogue/living/denmark-entertainment-unit-tv-cabinet-two-door/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/denmark-entertainment-unit-tv-cabinet-two-door/01-hero.webp",
+          "assets/catalogue/living/denmark-entertainment-unit-tv-cabinet-two-door/02-front.webp",
+          "assets/catalogue/living/denmark-entertainment-unit-tv-cabinet-two-door/03-side.webp",
+          "assets/catalogue/living/denmark-entertainment-unit-tv-cabinet-two-door/04-detail.webp"
+        ],
+        "note": "tv-unit · Natural Warm Wood Finish",
+        "description": "Denmark Entertainment Unit Tv Cabinet Two Door is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF is used in the Drawer Bottom & Backside. We offer free country-wide.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-117 X D-41 X H-51",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "living-23",
+        "title": "Belgium Entertainment Unit Tv Cabinet Two Door",
+        "price": 18599,
+        "photo": "assets/catalogue/living/belgium-entertainment-unit-tv-cabinet-two-door/01-hero.webp",
+        "images": [
+          "assets/catalogue/living/belgium-entertainment-unit-tv-cabinet-two-door/01-hero.webp",
+          "assets/catalogue/living/belgium-entertainment-unit-tv-cabinet-two-door/02-front.webp",
+          "assets/catalogue/living/belgium-entertainment-unit-tv-cabinet-two-door/03-side.webp",
+          "assets/catalogue/living/belgium-entertainment-unit-tv-cabinet-two-door/04-detail.webp"
+        ],
+        "note": "tv-unit · Natural Warm Wood Finish",
+        "description": "Belgium Entertainment Unit Tv Cabinet Two Door is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF is used in the Drawer Bottom & Backside. We offer free country-wide.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-132 X D-41 X H-46",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       }
     ],
-    bedroom: [
+    "bedroom": [
       {
         "id": "bedroom-1",
         "title": "Reyaansh King Size Hydraulic Storage Bed",
@@ -478,6 +900,7 @@
           "Classic Teak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -503,6 +926,7 @@
           "Dove Grey"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -527,6 +951,7 @@
           "Dark Espresso"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -551,6 +976,7 @@
           "Matte Black / Natural Cane"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -575,10 +1001,425 @@
           "Matte Ivory / Brass"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-6",
+        "title": "Helsinki Solid Wood King Size Bed",
+        "price": 59999,
+        "photo": "assets/catalogue/bedroom/helsinki-solid-wood-king-size-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/helsinki-solid-wood-king-size-bed/01-hero.webp",
+          "assets/catalogue/bedroom/helsinki-solid-wood-king-size-bed/02-front.webp",
+          "assets/catalogue/bedroom/helsinki-solid-wood-king-size-bed/03-side.webp",
+          "assets/catalogue/bedroom/helsinki-solid-wood-king-size-bed/04-detail.webp"
+        ],
+        "note": "King Size Bed · Natural Wood Finish",
+        "description": "Helsinki Solid Wood King Size Bed Crafted from premium solid wood, the Helsinki king bed combines Scandinavian minimalism with enduring durability. Its clean lines and substantial frame provide a stable foundation for restful sleep, while the natural wood.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "82 L × 74 W × 42 H in (208 × 188 × 107 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-7",
+        "title": "Aspen Wooden King Size Bed upholstered headboard",
+        "price": 75999,
+        "photo": "assets/catalogue/bedroom/aspen-wooden-king-size-bed-upholstered-headboard/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/aspen-wooden-king-size-bed-upholstered-headboard/01-hero.webp",
+          "assets/catalogue/bedroom/aspen-wooden-king-size-bed-upholstered-headboard/02-front.webp",
+          "assets/catalogue/bedroom/aspen-wooden-king-size-bed-upholstered-headboard/03-side.webp",
+          "assets/catalogue/bedroom/aspen-wooden-king-size-bed-upholstered-headboard/04-detail.webp"
+        ],
+        "note": "Queen Size Bed · Natural Wood Finish",
+        "description": "The Aspen King Size Bed combines solid wood craftsmanship with a luxurious upholstered headboard, creating a sophisticated focal point for your bedroom. Engineered for durability and comfort, this bed features a sturdy wooden frame paired with a plush,.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "82 L × 74 W × 42 H in (208 × 188 × 107 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-8",
+        "title": "Amritsar Sheesham Wood Queen Size Bed",
+        "price": 37499,
+        "photo": "assets/catalogue/bedroom/amritsar-sheesham-wood-queen-size-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/amritsar-sheesham-wood-queen-size-bed/01-hero.webp",
+          "assets/catalogue/bedroom/amritsar-sheesham-wood-queen-size-bed/02-front.webp",
+          "assets/catalogue/bedroom/amritsar-sheesham-wood-queen-size-bed/03-side.webp",
+          "assets/catalogue/bedroom/amritsar-sheesham-wood-queen-size-bed/04-detail.webp"
+        ],
+        "note": "Queen Size Bed · Natural Warm Wood Finish",
+        "description": "Crafted from sturdy Sheesham wood, this queen size bed is a timeless addition to any bedroom. With its durable construction and elegant design, it offers a comfortable and stylish sleeping experience. Enhance your room's aesthetic and elevate your sleep.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "82 L × 74 W × 42 H in (208 × 188 × 107 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-9",
+        "title": "Ankara Sheesham Wood King Size Bed",
+        "price": 44999,
+        "photo": "assets/catalogue/bedroom/ankara-sheesham-wood-king-size-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/ankara-sheesham-wood-king-size-bed/01-hero.webp",
+          "assets/catalogue/bedroom/ankara-sheesham-wood-king-size-bed/02-front.webp",
+          "assets/catalogue/bedroom/ankara-sheesham-wood-king-size-bed/03-side.webp",
+          "assets/catalogue/bedroom/ankara-sheesham-wood-king-size-bed/04-detail.webp"
+        ],
+        "note": "King Size Bed · Natural Warm Wood Finish",
+        "description": "Made from solid Sheesham wood, our Ankara King Size Bed exudes elegance and durability. With its intricate designs and sturdy construction, this bed provides a comfortable and stylish sleeping experience. Experience the benefits of a high-quality bed that.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "82 L × 74 W × 42 H in (208 × 188 × 107 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-10",
+        "title": "Denmark Solid Wood King Size Bed",
+        "price": 35999,
+        "photo": "assets/catalogue/bedroom/denmark-solid-wood-king-size-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/denmark-solid-wood-king-size-bed/01-hero.webp",
+          "assets/catalogue/bedroom/denmark-solid-wood-king-size-bed/02-front.webp",
+          "assets/catalogue/bedroom/denmark-solid-wood-king-size-bed/03-side.webp",
+          "assets/catalogue/bedroom/denmark-solid-wood-king-size-bed/04-detail.webp"
+        ],
+        "note": "bed · Natural Warm Wood Finish",
+        "description": "Denmark Solid Wood King Size Bed is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF used at bottom of the mattress. We offer free country-wide shipping and free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-211 X D-196 X H-89",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-11",
+        "title": "Belgium Solid Wood King Size Bed",
+        "price": 36999,
+        "photo": "assets/catalogue/bedroom/belgium-solid-wood-king-size-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/belgium-solid-wood-king-size-bed/01-hero.webp",
+          "assets/catalogue/bedroom/belgium-solid-wood-king-size-bed/02-front.webp",
+          "assets/catalogue/bedroom/belgium-solid-wood-king-size-bed/03-side.webp",
+          "assets/catalogue/bedroom/belgium-solid-wood-king-size-bed/04-detail.webp"
+        ],
+        "note": "bed · Natural Warm Wood Finish",
+        "description": "Belgium Solid Wood King Size Bed is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF used at bottom of the mattress. We offer free country-wide shipping and free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "82 L × 74 W × 42 H in (208 × 188 × 107 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-12",
+        "title": "Sweden Solid Wood King Size Bed with Box Storage",
+        "price": 54999,
+        "photo": "assets/catalogue/bedroom/sweden-solid-wood-king-size-bed-with-box-storage/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/sweden-solid-wood-king-size-bed-with-box-storage/01-hero.webp",
+          "assets/catalogue/bedroom/sweden-solid-wood-king-size-bed-with-box-storage/02-front.webp",
+          "assets/catalogue/bedroom/sweden-solid-wood-king-size-bed-with-box-storage/03-side.webp",
+          "assets/catalogue/bedroom/sweden-solid-wood-king-size-bed-with-box-storage/04-detail.webp"
+        ],
+        "note": "bed · Natural Warm Wood Finish",
+        "description": "Sweden Solid Wood King Size Bed with Box Storage is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as Powder Coated Metal Jali , MDF used at bottom of the mattress. We offer free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-198 X D-211 X H-89",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-13",
+        "title": "Adelaide Solid Wood King Size Bed",
+        "price": 29999,
+        "photo": "assets/catalogue/bedroom/adelaide-solid-wood-king-size-bed/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/adelaide-solid-wood-king-size-bed/01-hero.webp",
+          "assets/catalogue/bedroom/adelaide-solid-wood-king-size-bed/02-front.webp",
+          "assets/catalogue/bedroom/adelaide-solid-wood-king-size-bed/03-side.webp",
+          "assets/catalogue/bedroom/adelaide-solid-wood-king-size-bed/04-detail.webp"
+        ],
+        "note": "bed · Natural Warm Wood Finish",
+        "description": "Adelaide Solid Wood King Size Bed is a perfect solid wood . Use of Mango Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF used at bottom of the mattress. We offer free country-wide shipping and free installation.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-208 X D-157 X H-86",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-14",
+        "title": "Jalandhar Wooden Two Drawers Bedside Table",
+        "price": 10374,
+        "photo": "assets/catalogue/bedroom/jalandhar-wooden-two-drawers-bedside-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/jalandhar-wooden-two-drawers-bedside-table/01-hero.webp",
+          "assets/catalogue/bedroom/jalandhar-wooden-two-drawers-bedside-table/02-front.webp",
+          "assets/catalogue/bedroom/jalandhar-wooden-two-drawers-bedside-table/03-side.webp",
+          "assets/catalogue/bedroom/jalandhar-wooden-two-drawers-bedside-table/04-detail.webp"
+        ],
+        "note": "Bedside Table · Natural Warm Wood Finish",
+        "description": "Upgrade your bedroom with the Jalandhar Wooden Two Drawers Bedside Table. Made from high-quality wood, this table offers both style and functionality. With two spacious drawers, keep your essentials organized and within reach. Its timeless design will.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "18 L × 16 W × 20 H in (46 × 41 × 51 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-15",
+        "title": "Rome Solid Two Drawer Bedside Table with open Shelve",
+        "price": 8399,
+        "photo": "assets/catalogue/bedroom/rome-solid-two-drawer-bedside-table-with-open-sh/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/rome-solid-two-drawer-bedside-table-with-open-sh/01-hero.webp",
+          "assets/catalogue/bedroom/rome-solid-two-drawer-bedside-table-with-open-sh/02-front.webp",
+          "assets/catalogue/bedroom/rome-solid-two-drawer-bedside-table-with-open-sh/03-side.webp",
+          "assets/catalogue/bedroom/rome-solid-two-drawer-bedside-table-with-open-sh/04-detail.webp"
+        ],
+        "note": "Bedside Table · Natural Warm Wood Finish",
+        "description": "Rome Solid Two Drawer Bedside Table with open Shelve is a perfect solid wood Bedside Table. Use of Sheesham Wood as primary material gives this Bedside Table a solid & sturdy look. Secondary material is used as MDF is used in the Drawer Bottom & Backside..",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-46 X D-36 X H-56",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-16",
+        "title": "Pune One Drawer one Door Bedside Table",
+        "price": 8759,
+        "photo": "assets/catalogue/bedroom/pune-one-drawer-one-door-bedside-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/pune-one-drawer-one-door-bedside-table/01-hero.webp",
+          "assets/catalogue/bedroom/pune-one-drawer-one-door-bedside-table/02-front.webp",
+          "assets/catalogue/bedroom/pune-one-drawer-one-door-bedside-table/03-side.webp",
+          "assets/catalogue/bedroom/pune-one-drawer-one-door-bedside-table/04-detail.webp"
+        ],
+        "note": "Bedside Table · Natural Warm Wood Finish",
+        "description": "Pune One Drawer one Door Bedside Table is a perfect solid wood Bedside Table. Use of Sheesham Wood as primary material gives this Bedside Table a solid & sturdy look. Secondary material is used as MDF is used in the Drawer Bottom & Backside. We offer free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-46 X D-36 X H-56",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-17",
+        "title": "Denmark Solid Wood Bedside Table",
+        "price": 6999,
+        "photo": "assets/catalogue/bedroom/denmark-solid-wood-bedside-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/denmark-solid-wood-bedside-table/01-hero.webp",
+          "assets/catalogue/bedroom/denmark-solid-wood-bedside-table/02-front.webp",
+          "assets/catalogue/bedroom/denmark-solid-wood-bedside-table/03-side.webp",
+          "assets/catalogue/bedroom/denmark-solid-wood-bedside-table/04-detail.webp"
+        ],
+        "note": "Bedside Table · Natural Warm Wood Finish",
+        "description": "Denmark Solid Wood Bedside Table is a perfect solid wood Bedside Table. Use of Sheesham Wood as primary material gives this Bedside Table a solid & sturdy look. Secondary material is used as MDF is used in the Drawer Bottom. We offer free country-wide.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-41 X D-36 X H-56",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-18",
+        "title": "Alexandria Wooden Bedside Table",
+        "price": 7599,
+        "photo": "assets/catalogue/bedroom/alexandria-wooden-bedside-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/alexandria-wooden-bedside-table/01-hero.webp",
+          "assets/catalogue/bedroom/alexandria-wooden-bedside-table/02-front.webp",
+          "assets/catalogue/bedroom/alexandria-wooden-bedside-table/03-side.webp",
+          "assets/catalogue/bedroom/alexandria-wooden-bedside-table/04-detail.webp"
+        ],
+        "note": "bedside · Natural Warm Wood Finish",
+        "description": "Alexandria Wooden Bedside Table is a perfect solid wood . Use of Mango Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF is used in the Drawer Bottom & Backside. We offer free country-wide shipping and free.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-43 X D-36 X H-51",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-19",
+        "title": "Spain Solid Mango Wood Wide Chest of Drawer- Five Drawers",
+        "price": 17999,
+        "photo": "assets/catalogue/bedroom/spain-solid-mango-wood-wide-chest-of-drawer-five/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/spain-solid-mango-wood-wide-chest-of-drawer-five/01-hero.webp",
+          "assets/catalogue/bedroom/spain-solid-mango-wood-wide-chest-of-drawer-five/02-front.webp",
+          "assets/catalogue/bedroom/spain-solid-mango-wood-wide-chest-of-drawer-five/03-side.webp",
+          "assets/catalogue/bedroom/spain-solid-mango-wood-wide-chest-of-drawer-five/04-detail.webp"
+        ],
+        "note": "Chest of Drawer · Natural Wood Finish",
+        "description": "This Solid Mango Wood Chest of Drawers from Spain features a wide design and five spacious drawers for ample storage. Made of high-quality solid mango wood, this chest provides both durability and timeless style to any room. Enhance your home with this.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "36 L × 18 W × 36 H in (91 × 46 × 91 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-20",
+        "title": "Belgium Sheesham Wood Chest Of Drawer",
+        "price": 22599,
+        "photo": "assets/catalogue/bedroom/belgium-sheesham-wood-chest-of-drawer/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/belgium-sheesham-wood-chest-of-drawer/01-hero.webp",
+          "assets/catalogue/bedroom/belgium-sheesham-wood-chest-of-drawer/02-front.webp",
+          "assets/catalogue/bedroom/belgium-sheesham-wood-chest-of-drawer/03-side.webp",
+          "assets/catalogue/bedroom/belgium-sheesham-wood-chest-of-drawer/04-detail.webp"
+        ],
+        "note": "chest-dresser · Natural Warm Wood Finish",
+        "description": "Belgium Sheesham Wood Chest Of Drawer is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as Powder Coated Metal Jali , MDF is used in the Drawer Bottom & Backside. We offer free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-81 X D-41 X H-89",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-21",
+        "title": "Sweden Sheesham Wood Chest Of Drawer",
+        "price": 18999,
+        "photo": "assets/catalogue/bedroom/sweden-sheesham-wood-chest-of-drawer/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/sweden-sheesham-wood-chest-of-drawer/01-hero.webp",
+          "assets/catalogue/bedroom/sweden-sheesham-wood-chest-of-drawer/02-front.webp",
+          "assets/catalogue/bedroom/sweden-sheesham-wood-chest-of-drawer/03-side.webp",
+          "assets/catalogue/bedroom/sweden-sheesham-wood-chest-of-drawer/04-detail.webp"
+        ],
+        "note": "chest-dresser · Natural Warm Wood Finish",
+        "description": "Sweden Sheesham Wood Chest Of Drawer is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF is used in the Drawer Bottom & Backside. We offer free country-wide shipping and.",
+        "material": "Solid Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "36 L × 18 W × 36 H in (91 × 46 × 91 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-22",
+        "title": "Sweden Wooden Dressing Table",
+        "price": 18999,
+        "photo": "assets/catalogue/bedroom/sweden-wooden-dressing-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/sweden-wooden-dressing-table/01-hero.webp",
+          "assets/catalogue/bedroom/sweden-wooden-dressing-table/02-front.webp",
+          "assets/catalogue/bedroom/sweden-wooden-dressing-table/03-side.webp",
+          "assets/catalogue/bedroom/sweden-wooden-dressing-table/04-detail.webp"
+        ],
+        "note": "chest-dresser · Natural Warm Wood Finish",
+        "description": "Sweden Wooden Dressing Table is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as Powder Coated Metal Jali , MDF is used in the Drawer Bottom & Backside. We offer free.",
+        "material": "Solid Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-51 X D-41 X H-178",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "bedroom-23",
+        "title": "Accra Sheesham Wood Dressing Table",
+        "price": 16999,
+        "photo": "assets/catalogue/bedroom/accra-sheesham-wood-dressing-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/bedroom/accra-sheesham-wood-dressing-table/01-hero.webp",
+          "assets/catalogue/bedroom/accra-sheesham-wood-dressing-table/02-front.webp",
+          "assets/catalogue/bedroom/accra-sheesham-wood-dressing-table/03-side.webp",
+          "assets/catalogue/bedroom/accra-sheesham-wood-dressing-table/04-detail.webp"
+        ],
+        "note": "chest-dresser · Natural Warm Wood Finish",
+        "description": "Crafted from solid Sheesham wood, our Accra Dressing Table adds a touch of elegance to your bedroom. The smooth surface and ample storage space make it perfect for getting ready in style. Plus, Sheesham wood is known for its durability and.",
+        "material": "Sheesham",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-53 X D-36 X H-178",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       }
     ],
-    kitchen: [
+    "kitchen": [
       {
         "id": "kitchen-1",
         "title": "Verma Heritage L-Shape Modular Kitchen",
@@ -601,6 +1442,7 @@
           "Dusty Blue / Walnut"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -625,6 +1467,7 @@
           "Cashmere / Teak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -649,6 +1492,7 @@
           "Soft Grey / Honey Teak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -673,6 +1517,7 @@
           "Charcoal / Greige"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -697,10 +1542,11 @@
           "Cashmere / Travertine"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       }
     ],
-    wardrobes: [
+    "wardrobes": [
       {
         "id": "wardrobes-1",
         "title": "Aaradhya 2-Door Sliding Mirror & Walnut Wardrobe",
@@ -723,6 +1569,7 @@
           "Smoked Oak / Tinted Mirror"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -747,6 +1594,7 @@
           "Sage Mist / Oak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -771,6 +1619,7 @@
           "Fluted Clear / Black"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -795,6 +1644,7 @@
           "Espresso / Matte Black"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -819,10 +1669,287 @@
           "Charcoal Linen Laminate"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-6",
+        "title": "Ajmer Royal Arc Sheesham Wood Wardrobe",
+        "price": 37999,
+        "photo": "assets/catalogue/wardrobes/ajmer-royal-arc-sheesham-wood-wardrobe/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/ajmer-royal-arc-sheesham-wood-wardrobe/01-hero.webp",
+          "assets/catalogue/wardrobes/ajmer-royal-arc-sheesham-wood-wardrobe/02-front.webp",
+          "assets/catalogue/wardrobes/ajmer-royal-arc-sheesham-wood-wardrobe/03-side.webp",
+          "assets/catalogue/wardrobes/ajmer-royal-arc-sheesham-wood-wardrobe/04-detail.webp"
+        ],
+        "note": "Wardrobes & Cabinets · Natural Wood Finish",
+        "description": "Crafted from premium Sheesham wood, the Ajmer Royal Arc Wardrobe combines durability with elegant design. Its spacious interior and sturdy construction provide ample storage for clothes and accessories, ensuring long-lasting use. The refined arc detailing.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "48 L × 22 W × 76 H in (122 × 56 × 193 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-7",
+        "title": "Alexandria Solid Wood Wardrobe Two Drawer Two Door",
+        "price": 32599,
+        "photo": "assets/catalogue/wardrobes/alexandria-solid-wood-wardrobe-two-drawer-two-do/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/alexandria-solid-wood-wardrobe-two-drawer-two-do/01-hero.webp",
+          "assets/catalogue/wardrobes/alexandria-solid-wood-wardrobe-two-drawer-two-do/02-front.webp",
+          "assets/catalogue/wardrobes/alexandria-solid-wood-wardrobe-two-drawer-two-do/03-side.webp",
+          "assets/catalogue/wardrobes/alexandria-solid-wood-wardrobe-two-drawer-two-do/04-detail.webp"
+        ],
+        "note": "Wardrobes & Cabinets · Natural Warm Wood Finish",
+        "description": "Crafted from solid wood, the Alexandria Wardrobe features a two drawer and two door design, providing ample storage space for your clothing and accessories. With its elegant and sturdy construction, this wardrobe adds functionality and style to any bedroom.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W86XD56XH178",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-8",
+        "title": "Bengaluru Solid Wood Two Door Wardrobe",
+        "price": 35999,
+        "photo": "assets/catalogue/wardrobes/bengaluru-solid-wood-two-door-wardrobe/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/bengaluru-solid-wood-two-door-wardrobe/01-hero.webp",
+          "assets/catalogue/wardrobes/bengaluru-solid-wood-two-door-wardrobe/02-front.webp",
+          "assets/catalogue/wardrobes/bengaluru-solid-wood-two-door-wardrobe/03-side.webp",
+          "assets/catalogue/wardrobes/bengaluru-solid-wood-two-door-wardrobe/04-detail.webp"
+        ],
+        "note": "Wardrobes & Cabinets · Natural Warm Wood Finish",
+        "description": "Crafted from premium solid wood, the Bengaluru Two Door Wardrobe combines traditional craftsmanship with practical storage solutions. Its durable construction ensures longevity while the elegant design complements various interior styles. Features spacious.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-83 X D-56 X H-200",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-9",
+        "title": "Mumbai Solid Wood Two Door Wardrobe",
+        "price": 64999,
+        "photo": "assets/catalogue/wardrobes/mumbai-solid-wood-two-door-wardrobe/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/mumbai-solid-wood-two-door-wardrobe/01-hero.webp",
+          "assets/catalogue/wardrobes/mumbai-solid-wood-two-door-wardrobe/02-front.webp",
+          "assets/catalogue/wardrobes/mumbai-solid-wood-two-door-wardrobe/03-side.webp",
+          "assets/catalogue/wardrobes/mumbai-solid-wood-two-door-wardrobe/04-detail.webp"
+        ],
+        "note": "Wardrobes & Cabinets · Natural Warm Wood Finish",
+        "description": "The Mumbai Solid Wood Two Door Wardrobe combines timeless craftsmanship with practical storage solutions. Constructed from premium solid wood, this wardrobe features two spacious doors that open to reveal ample hanging space and shelving for organized.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-89 X D-56 X H-178",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-10",
+        "title": "Indore Solid Wood Sideboard Cabinet",
+        "price": 26999,
+        "photo": "assets/catalogue/wardrobes/indore-solid-wood-sideboard-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/indore-solid-wood-sideboard-cabinet/01-hero.webp",
+          "assets/catalogue/wardrobes/indore-solid-wood-sideboard-cabinet/02-front.webp",
+          "assets/catalogue/wardrobes/indore-solid-wood-sideboard-cabinet/03-side.webp",
+          "assets/catalogue/wardrobes/indore-solid-wood-sideboard-cabinet/04-detail.webp"
+        ],
+        "note": "Sideboard · Natural Wood Finish",
+        "description": "The Indore Solid Wood Sideboard Cabinet is expertly crafted using high-quality, solid wood for durability and timeless style. With ample storage and a sturdy construction, this sideboard cabinet adds both functionality and elegance to any space. Upgrade.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "60 L × 17 W × 32 H in (152 × 43 × 81 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-11",
+        "title": "Greece Solid Wood Two door Sideboard",
+        "price": 42999,
+        "photo": "assets/catalogue/wardrobes/greece-solid-wood-two-door-sideboard/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/greece-solid-wood-two-door-sideboard/01-hero.webp",
+          "assets/catalogue/wardrobes/greece-solid-wood-two-door-sideboard/02-front.webp",
+          "assets/catalogue/wardrobes/greece-solid-wood-two-door-sideboard/03-side.webp",
+          "assets/catalogue/wardrobes/greece-solid-wood-two-door-sideboard/04-detail.webp"
+        ],
+        "note": "Sideboard · Natural Wood Finish",
+        "description": "The Greece Solid Wood Two Door Sideboard exudes sophistication and functionality in one exquisite piece. Crafted from solid wood, it offers durability and timeless elegance. With its two doors, it provides ample storage space for your essentials, while its.",
+        "material": "Solid Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "60 L × 17 W × 32 H in (152 × 43 × 81 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-12",
+        "title": "Denmark Sheesham Wood Three Doors Sideboard",
+        "price": 21599,
+        "photo": "assets/catalogue/wardrobes/denmark-sheesham-wood-three-doors-sideboard/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/denmark-sheesham-wood-three-doors-sideboard/01-hero.webp",
+          "assets/catalogue/wardrobes/denmark-sheesham-wood-three-doors-sideboard/02-front.webp",
+          "assets/catalogue/wardrobes/denmark-sheesham-wood-three-doors-sideboard/03-side.webp",
+          "assets/catalogue/wardrobes/denmark-sheesham-wood-three-doors-sideboard/04-detail.webp"
+        ],
+        "note": "sideboard · Natural Warm Wood Finish",
+        "description": "Denmark Sheesham Wood Three Doors Sideboard is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF is used in the Backside. We offer free country-wide shipping and free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-147 X D-43 X H-81",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-13",
+        "title": "Wellington Solid Wood Sideboard Cabinet",
+        "price": 29999,
+        "photo": "assets/catalogue/wardrobes/wellington-solid-wood-sideboard-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/wellington-solid-wood-sideboard-cabinet/01-hero.webp",
+          "assets/catalogue/wardrobes/wellington-solid-wood-sideboard-cabinet/02-front.webp",
+          "assets/catalogue/wardrobes/wellington-solid-wood-sideboard-cabinet/03-side.webp",
+          "assets/catalogue/wardrobes/wellington-solid-wood-sideboard-cabinet/04-detail.webp"
+        ],
+        "note": "Sideboard · Natural Warm Wood Finish",
+        "description": "Expertly crafted and designed, the Wellington Solid Wood Sideboard Cabinet is a perfect addition to your home. Made from high-quality solid wood, this sideboard cabinet offers both durability and style. Its spacious storage and elegant design make it a.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-159 X D-42 X H-85",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-14",
+        "title": "Chandigarh Solid Wood Sideboard Cabinet",
+        "price": 25999,
+        "photo": "assets/catalogue/wardrobes/chandigarh-solid-wood-sideboard-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/chandigarh-solid-wood-sideboard-cabinet/01-hero.webp",
+          "assets/catalogue/wardrobes/chandigarh-solid-wood-sideboard-cabinet/02-front.webp",
+          "assets/catalogue/wardrobes/chandigarh-solid-wood-sideboard-cabinet/03-side.webp",
+          "assets/catalogue/wardrobes/chandigarh-solid-wood-sideboard-cabinet/04-detail.webp"
+        ],
+        "note": "Sideboard · Natural Warm Wood Finish",
+        "description": "Made from high quality solid wood, the Chandigarh Sideboard Cabinet offers both style and function. With ample storage space and a sleek design, this cabinet is the perfect addition to any dining room or living space. Elevate your home decor with this.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-156X D-45.75 X H-71",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-15",
+        "title": "France Wooden Bar Cabinet",
+        "price": 16999,
+        "photo": "assets/catalogue/wardrobes/france-wooden-bar-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/france-wooden-bar-cabinet/01-hero.webp",
+          "assets/catalogue/wardrobes/france-wooden-bar-cabinet/02-front.webp",
+          "assets/catalogue/wardrobes/france-wooden-bar-cabinet/03-side.webp",
+          "assets/catalogue/wardrobes/france-wooden-bar-cabinet/04-detail.webp"
+        ],
+        "note": "Sideboard · Natural Wood Finish",
+        "description": "This France Wooden Bar Cabinet is expertly crafted from high-quality wood and features a unique design that will make a statement in any room. With its sleek and functional construction, this cabinet provides ample storage space for all of your bar.",
+        "material": "Solid Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "34 L × 18 W × 48 H in (86 × 46 × 122 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-16",
+        "title": "Russia Wooden Bar Cabinet",
+        "price": 40000,
+        "photo": "assets/catalogue/wardrobes/russia-wooden-bar-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/russia-wooden-bar-cabinet/01-hero.webp",
+          "assets/catalogue/wardrobes/russia-wooden-bar-cabinet/02-front.webp",
+          "assets/catalogue/wardrobes/russia-wooden-bar-cabinet/03-side.webp",
+          "assets/catalogue/wardrobes/russia-wooden-bar-cabinet/04-detail.webp"
+        ],
+        "note": "Sideboard · Natural Wood Finish",
+        "description": "This Russia solid wooden bar cabinet offers a stylish and durable storage solution for your bar area. Made from high-quality wood, it provides a classic and sophisticated look. With its spacious design, it allows for easy organization and access to your.",
+        "material": "Solid Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "34 L × 18 W × 48 H in (86 × 46 × 122 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "wardrobes-17",
+        "title": "Brazil Wooden Two Glass Door Bar Cabinet",
+        "price": 19999,
+        "photo": "assets/catalogue/wardrobes/brazil-wooden-two-glass-door-bar-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/wardrobes/brazil-wooden-two-glass-door-bar-cabinet/01-hero.webp",
+          "assets/catalogue/wardrobes/brazil-wooden-two-glass-door-bar-cabinet/02-front.webp",
+          "assets/catalogue/wardrobes/brazil-wooden-two-glass-door-bar-cabinet/03-side.webp",
+          "assets/catalogue/wardrobes/brazil-wooden-two-glass-door-bar-cabinet/04-detail.webp"
+        ],
+        "note": "Sideboard · Natural Warm Wood Finish",
+        "description": "Crafted from high-quality Brazilian wood, this bar cabinet features two elegant glass doors, providing a sophisticated touch to any home. With ample storage space and a convenient, compact design, this cabinet is perfect for entertaining guests or adding a.",
+        "material": "Solid Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "34 L × 18 W × 48 H in (86 × 46 × 122 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       }
     ],
-    dining: [
+    "dining": [
       {
         "id": "dining-1",
         "title": "Aaravya 6-Seater Sintered Stone Dining Set",
@@ -845,6 +1972,7 @@
           "Travertine / Ivory"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -869,6 +1997,7 @@
           "Natural Oak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -892,6 +2021,7 @@
           "Walnut Teak / Bronze Base"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -916,6 +2046,7 @@
           "Matte Black / Gold"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -940,10 +2071,379 @@
           "Teak / Clear Glass"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-6",
+        "title": "Avelon Parawood 6 Seater Dining Table",
+        "price": 83999,
+        "photo": "assets/catalogue/dining/avelon-parawood-6-seater-dining-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/avelon-parawood-6-seater-dining-table/01-hero.webp",
+          "assets/catalogue/dining/avelon-parawood-6-seater-dining-table/02-front.webp",
+          "assets/catalogue/dining/avelon-parawood-6-seater-dining-table/03-side.webp",
+          "assets/catalogue/dining/avelon-parawood-6-seater-dining-table/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Wood Finish",
+        "description": "Avelon Parawood 6 Seater Dining Table brings timeless elegance to your dining space. Crafted from solid parawood, this generously proportioned table seats six comfortably, making it ideal for family gatherings and entertaining. Measuring 200cm long by.",
+        "material": "Solid Parawood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "60 L × 36 W × 30 H in (152 × 91 × 76 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-7",
+        "title": "Savero Plywood 8 Seater Dining Table",
+        "price": 83999,
+        "photo": "assets/catalogue/dining/savero-plywood-8-seater-dining-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/savero-plywood-8-seater-dining-table/01-hero.webp",
+          "assets/catalogue/dining/savero-plywood-8-seater-dining-table/02-front.webp",
+          "assets/catalogue/dining/savero-plywood-8-seater-dining-table/03-side.webp",
+          "assets/catalogue/dining/savero-plywood-8-seater-dining-table/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Wood Finish",
+        "description": "Savero Plywood 8 Seater Dining Table brings refined functionality to your dining space. Crafted from premium plywood with veneer top, this square table seats eight comfortably with generous proportions—120 cm × 120 cm × 77 cm high. The clean, contemporary.",
+        "material": "Plywood with Veneer on top",
+        "finish": "Natural Wood Finish",
+        "dimensions": "60 L × 36 W × 30 H in (152 × 91 × 76 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-8",
+        "title": "Harlen MDF Walnut 6 Seater Dining Table",
+        "price": 85999,
+        "photo": "assets/catalogue/dining/harlen-mdf-walnut-6-seater-dining-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/harlen-mdf-walnut-6-seater-dining-table/01-hero.webp",
+          "assets/catalogue/dining/harlen-mdf-walnut-6-seater-dining-table/02-front.webp",
+          "assets/catalogue/dining/harlen-mdf-walnut-6-seater-dining-table/03-side.webp",
+          "assets/catalogue/dining/harlen-mdf-walnut-6-seater-dining-table/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Wood Finish",
+        "description": "Harlen MDF Walnut 6 Seater Dining Table brings contemporary elegance to your dining space. Crafted from premium MDF with walnut veneer, this table seats six comfortably and features clean lines that complement modern and transitional interiors. Measuring.",
+        "material": "MDF + Veneer",
+        "finish": "Natural Wood Finish",
+        "dimensions": "60 L × 36 W × 30 H in (152 × 91 × 76 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-9",
+        "title": "Brivon Mango Wood 6 Seater Dining Table",
+        "price": 43999,
+        "photo": "assets/catalogue/dining/brivon-mango-wood-6-seater-dining-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/brivon-mango-wood-6-seater-dining-table/01-hero.webp",
+          "assets/catalogue/dining/brivon-mango-wood-6-seater-dining-table/02-front.webp",
+          "assets/catalogue/dining/brivon-mango-wood-6-seater-dining-table/03-side.webp",
+          "assets/catalogue/dining/brivon-mango-wood-6-seater-dining-table/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Wood Finish",
+        "description": "Brivon Mango Wood 6 Seater Dining Table brings timeless elegance to your dining space. Crafted from premium mango wood, this table combines durability with refined aesthetics, perfect for family gatherings and entertaining. Designed to seat six.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "60 L × 36 W × 30 H in (152 × 91 × 76 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-10",
+        "title": "Milan 6 Seater Dining Table",
+        "price": 62999,
+        "photo": "assets/catalogue/dining/milan-6-seater-dining-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/milan-6-seater-dining-table/01-hero.webp",
+          "assets/catalogue/dining/milan-6-seater-dining-table/02-front.webp",
+          "assets/catalogue/dining/milan-6-seater-dining-table/03-side.webp",
+          "assets/catalogue/dining/milan-6-seater-dining-table/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Wood Finish",
+        "description": "The Milan 6 Seater Dining Table brings refined elegance to your dining space. Crafted from premium MDF with veneer finish, this table combines durability with a sophisticated aesthetic suited to modern and traditional interiors alike. Designed to.",
+        "material": "MDF + Veneer",
+        "finish": "Natural Wood Finish",
+        "dimensions": "60 L × 36 W × 30 H in (152 × 91 × 76 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-11",
+        "title": "Verona Mango Wood 6 Seater Dining Table",
+        "price": 36999,
+        "photo": "assets/catalogue/dining/verona-mango-wood-6-seater-dining-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/verona-mango-wood-6-seater-dining-table/01-hero.webp",
+          "assets/catalogue/dining/verona-mango-wood-6-seater-dining-table/02-front.webp",
+          "assets/catalogue/dining/verona-mango-wood-6-seater-dining-table/03-side.webp",
+          "assets/catalogue/dining/verona-mango-wood-6-seater-dining-table/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Wood Finish",
+        "description": "Verona Mango Wood 6 Seater Dining Table brings timeless elegance to your dining space. Crafted from premium mango wood, this table combines durability with refined aesthetics, perfect for family gatherings and entertaining. Dimensions: 170L × 90W × 76H cm.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "60 L × 36 W × 30 H in (152 × 91 × 76 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-12",
+        "title": "Jaipur Sheesham Wood 4 Seater Dining Table Set with 4 Chair for Dining Room",
+        "price": 30999,
+        "photo": "assets/catalogue/dining/jaipur-sheesham-wood-4-seater-dining-table-set-w/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/jaipur-sheesham-wood-4-seater-dining-table-set-w/01-hero.webp",
+          "assets/catalogue/dining/jaipur-sheesham-wood-4-seater-dining-table-set-w/02-front.webp",
+          "assets/catalogue/dining/jaipur-sheesham-wood-4-seater-dining-table-set-w/03-side.webp",
+          "assets/catalogue/dining/jaipur-sheesham-wood-4-seater-dining-table-set-w/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Warm Wood Finish",
+        "description": "Elevate your dining experience with our Jaipur Sheesham Wood 4 Seater Dining Table Set. Handcrafted from beautiful Sheesham wood, this set includes a spacious table and four comfortable chairs for your dining room. Enjoy the timeless beauty and durability.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "60 L × 36 W × 30 H in (152 × 91 × 76 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-13",
+        "title": "Denmark 6 Seater Dining Set With 6 Chairs",
+        "price": 60999,
+        "photo": "assets/catalogue/dining/denmark-6-seater-dining-set-with-6-chairs/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/denmark-6-seater-dining-set-with-6-chairs/01-hero.webp",
+          "assets/catalogue/dining/denmark-6-seater-dining-set-with-6-chairs/02-front.webp",
+          "assets/catalogue/dining/denmark-6-seater-dining-set-with-6-chairs/03-side.webp",
+          "assets/catalogue/dining/denmark-6-seater-dining-set-with-6-chairs/04-detail.webp"
+        ],
+        "note": "dining-set · Natural Warm Wood Finish",
+        "description": "Denmark 6 Seater Dining Set With 6 Chairs is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as Foam& Fabric-used at Seat. We offer free country-wide shipping and free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "Table- W-147 X D-89 X H-76 Chair-W-48 X D-48 X H-99",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-14",
+        "title": "Denmark 4 Seater Dining Set With 4 Chairs",
+        "price": 43999,
+        "photo": "assets/catalogue/dining/denmark-4-seater-dining-set-with-4-chairs/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/denmark-4-seater-dining-set-with-4-chairs/01-hero.webp",
+          "assets/catalogue/dining/denmark-4-seater-dining-set-with-4-chairs/02-front.webp",
+          "assets/catalogue/dining/denmark-4-seater-dining-set-with-4-chairs/03-side.webp",
+          "assets/catalogue/dining/denmark-4-seater-dining-set-with-4-chairs/04-detail.webp"
+        ],
+        "note": "dining-set · Natural Warm Wood Finish",
+        "description": "Denmark 4 Seater Dining Set With 4 Chairs is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as Foam& Fabric-used at Seat. We offer free country-wide shipping and free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "Table- W-99 X D-99 X H-76 Chair-W-48 X D-48 X H-99",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-15",
+        "title": "Belgium 6 Seater Dining Set With 4 Chairs & Bench",
+        "price": 52999,
+        "photo": "assets/catalogue/dining/belgium-6-seater-dining-set-with-4-chairs-bench/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/belgium-6-seater-dining-set-with-4-chairs-bench/01-hero.webp",
+          "assets/catalogue/dining/belgium-6-seater-dining-set-with-4-chairs-bench/02-front.webp",
+          "assets/catalogue/dining/belgium-6-seater-dining-set-with-4-chairs-bench/03-side.webp",
+          "assets/catalogue/dining/belgium-6-seater-dining-set-with-4-chairs-bench/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Warm Wood Finish",
+        "description": "Belgium 6 Seater Dining Set With 4 Chairs & Bench is a perfect solid wood Dining Set. Use of Sheesham Wood as primary material gives this Dining Set a solid & sturdy look. Secondary material is used as Foam& Fabric-used at Seat. We offer free country-wide.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "Table- W-147 X D-89 X H-76 Chair-W-46 X D-46 X H-102 Bench- W-117 X D-41 X H-46",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-16",
+        "title": "Belgium 4 Seater Dining Set With 4 Chairs",
+        "price": 41999,
+        "photo": "assets/catalogue/dining/belgium-4-seater-dining-set-with-4-chairs/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/belgium-4-seater-dining-set-with-4-chairs/01-hero.webp",
+          "assets/catalogue/dining/belgium-4-seater-dining-set-with-4-chairs/02-front.webp",
+          "assets/catalogue/dining/belgium-4-seater-dining-set-with-4-chairs/03-side.webp",
+          "assets/catalogue/dining/belgium-4-seater-dining-set-with-4-chairs/04-detail.webp"
+        ],
+        "note": "dining-set · Natural Warm Wood Finish",
+        "description": "Belgium 4 Seater Dining Set With 4 Chairs is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. Secondary material is used as Foam& Fabric-used at Seat. We offer free country-wide shipping and free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "table- W-89 X D-89 X H-76 Chair-W-46 X D-46 X H-102",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-17",
+        "title": "Belgium 3 Seater Sheesham Wood Bench",
+        "price": 7999,
+        "photo": "assets/catalogue/dining/belgium-3-seater-sheesham-wood-bench/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/belgium-3-seater-sheesham-wood-bench/01-hero.webp",
+          "assets/catalogue/dining/belgium-3-seater-sheesham-wood-bench/02-front.webp",
+          "assets/catalogue/dining/belgium-3-seater-sheesham-wood-bench/03-side.webp",
+          "assets/catalogue/dining/belgium-3-seater-sheesham-wood-bench/04-detail.webp"
+        ],
+        "note": "bench · Natural Warm Wood Finish",
+        "description": "Alexandria Solid Wood Queen Size Bed with Storage Drawer is a perfect solid wood . Use of Mango Wood as primary material gives this a solid & sturdy look. Secondary material is used as MDF used at bottom of the mattress & Drawer Bottom. We offer free.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-117 X D-41 X H-76",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-18",
+        "title": "Abu Dhabi Solid Wood Box Storage Bench",
+        "price": 17999,
+        "photo": "assets/catalogue/dining/abu-dhabi-solid-wood-box-storage-bench/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/abu-dhabi-solid-wood-box-storage-bench/01-hero.webp",
+          "assets/catalogue/dining/abu-dhabi-solid-wood-box-storage-bench/02-front.webp",
+          "assets/catalogue/dining/abu-dhabi-solid-wood-box-storage-bench/03-side.webp",
+          "assets/catalogue/dining/abu-dhabi-solid-wood-box-storage-bench/04-detail.webp"
+        ],
+        "note": "bench · Natural Warm Wood Finish",
+        "description": "Abu Dhabi Solid Wood Box Storage Bench is a perfect solid wood . Use of Sheesham Wood as primary material gives this a solid & sturdy look. We offer free country-wide shipping and free installation service. The wood used in the furniture is perfectly.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-119 X D-41 X H-61",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-19",
+        "title": "Antilia Solid Wood Four Seater Dining set with Two Chairs and Bench",
+        "price": 40999,
+        "photo": "assets/catalogue/dining/antilia-solid-wood-four-seater-dining-set-with-t/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/antilia-solid-wood-four-seater-dining-set-with-t/01-hero.webp",
+          "assets/catalogue/dining/antilia-solid-wood-four-seater-dining-set-with-t/02-front.webp",
+          "assets/catalogue/dining/antilia-solid-wood-four-seater-dining-set-with-t/03-side.webp",
+          "assets/catalogue/dining/antilia-solid-wood-four-seater-dining-set-with-t/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Warm Wood Finish",
+        "description": "Upgrade your dining experience with the Antilia Solid Wood Four Seater Dining set. Made from high-quality solid wood, this set includes two chairs and a bench, providing comfortable seating for up to four people. Enjoy the durability and elegance of this.",
+        "material": "Acacia Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-150X D-90 X H-76",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-20",
+        "title": "PebbleSoft Storage Bench Trunk Box",
+        "price": 18599,
+        "photo": "assets/catalogue/dining/pebblesoft-storage-bench-trunk-box/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/pebblesoft-storage-bench-trunk-box/01-hero.webp",
+          "assets/catalogue/dining/pebblesoft-storage-bench-trunk-box/02-front.webp",
+          "assets/catalogue/dining/pebblesoft-storage-bench-trunk-box/03-side.webp",
+          "assets/catalogue/dining/pebblesoft-storage-bench-trunk-box/04-detail.webp"
+        ],
+        "note": "Trunks & Cabinets · Natural Warm Wood Finish",
+        "description": "The PebbleSoft Storage Bench Trunk Box offers a versatile and stylish storage solution for any room. With its PebbleSoft material, this bench provides a comfortable seating option while also conveniently storing items. Perfect for decluttering and.",
+        "material": "Solid Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "52 L × 16 W × 18 H in (132 × 41 × 46 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "dining-21",
+        "title": "Antilia Wooden Three Seater Dining Bench",
+        "price": 6599,
+        "photo": "assets/catalogue/dining/antilia-wooden-three-seater-dining-bench/01-hero.webp",
+        "images": [
+          "assets/catalogue/dining/antilia-wooden-three-seater-dining-bench/01-hero.webp",
+          "assets/catalogue/dining/antilia-wooden-three-seater-dining-bench/02-front.webp",
+          "assets/catalogue/dining/antilia-wooden-three-seater-dining-bench/03-side.webp",
+          "assets/catalogue/dining/antilia-wooden-three-seater-dining-bench/04-detail.webp"
+        ],
+        "note": "Dining Set · Natural Warm Wood Finish",
+        "description": "Crafted from premium solid wood, the Antilia Three Seater Dining Bench combines understated elegance with functional seating for modern dining spaces. Its clean lines and natural grain showcase quality craftsmanship, while the sturdy construction ensures.",
+        "material": "Acacia Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-114X D-41 X H-46",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       }
     ],
-    office: [
+    "office": [
       {
         "id": "office-1",
         "title": "Apex Walnut & Matte-Black Executive Director Desk",
@@ -966,6 +2466,7 @@
           "Dark Espresso / Brass"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -990,6 +2491,7 @@
           "Space Black / Chrome"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1014,6 +2516,7 @@
           "Warm Walnut"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1038,6 +2541,7 @@
           "Espresso / Black"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1062,10 +2566,287 @@
           "Charcoal / Teak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-6",
+        "title": "Kyoto Study Table",
+        "price": 15599,
+        "photo": "assets/catalogue/office/kyoto-study-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/kyoto-study-table/01-hero.webp",
+          "assets/catalogue/office/kyoto-study-table/02-front.webp",
+          "assets/catalogue/office/kyoto-study-table/03-side.webp",
+          "assets/catalogue/office/kyoto-study-table/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Wood Finish",
+        "description": "This Kyoto Study Table is designed for maximum productivity and comfort. With its sleek and modern design, it brings style and functionality to any workspace. Made with high-quality materials, it is durable and long-lasting. Organize your work and boost.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "48 L × 22 W × 30 H in (122 × 56 × 76 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-7",
+        "title": "Hyderabad Study Table with one Drawer",
+        "price": 8499,
+        "photo": "assets/catalogue/office/hyderabad-study-table-with-one-drawer/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/hyderabad-study-table-with-one-drawer/01-hero.webp",
+          "assets/catalogue/office/hyderabad-study-table-with-one-drawer/02-front.webp",
+          "assets/catalogue/office/hyderabad-study-table-with-one-drawer/03-side.webp",
+          "assets/catalogue/office/hyderabad-study-table-with-one-drawer/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Warm Wood Finish",
+        "description": "Optimize your studying with the Hyderabad Study Table. Featuring a spacious surface and convenient drawer, this table offers an organized workspace. Made with high-quality materials, it ensures long-lasting durability. Improve your productivity with this.",
+        "material": "Acacia Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-112 X D-41 X H-76",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-8",
+        "title": "Raipur Study Table with one Drawer",
+        "price": 9999,
+        "photo": "assets/catalogue/office/raipur-study-table-with-one-drawer/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/raipur-study-table-with-one-drawer/01-hero.webp",
+          "assets/catalogue/office/raipur-study-table-with-one-drawer/02-front.webp",
+          "assets/catalogue/office/raipur-study-table-with-one-drawer/03-side.webp",
+          "assets/catalogue/office/raipur-study-table-with-one-drawer/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Warm Wood Finish",
+        "description": "This study table is designed to enhance your study experience with its innovative features. It offers a spacious tabletop and a convenient drawer for storage. Expertly crafted with superior materials, it provides a sturdy and durable workspace for all your.",
+        "material": "Acacia Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-97 X D-56 X H-76",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-9",
+        "title": "Alexandria Solid Wood Study Table-One Door and one Drawer With Chair",
+        "price": 25499,
+        "photo": "assets/catalogue/office/alexandria-solid-wood-study-table-one-door-and-o/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/alexandria-solid-wood-study-table-one-door-and-o/01-hero.webp",
+          "assets/catalogue/office/alexandria-solid-wood-study-table-one-door-and-o/02-front.webp",
+          "assets/catalogue/office/alexandria-solid-wood-study-table-one-door-and-o/03-side.webp",
+          "assets/catalogue/office/alexandria-solid-wood-study-table-one-door-and-o/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Warm Wood Finish",
+        "description": "The Alexandria Solid Wood Study Table comes with one door and one drawer, providing ample storage for all your study essentials. The sturdy construction of solid wood ensures durability and long-lasting use. Accompanied by a matching chair, this study.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "48 L × 22 W × 30 H in (122 × 56 × 76 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-10",
+        "title": "Hosur Solid Mango Wood Two Drawer Study Table",
+        "price": 17999,
+        "photo": "assets/catalogue/office/hosur-solid-mango-wood-two-drawer-study-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/hosur-solid-mango-wood-two-drawer-study-table/01-hero.webp",
+          "assets/catalogue/office/hosur-solid-mango-wood-two-drawer-study-table/02-front.webp",
+          "assets/catalogue/office/hosur-solid-mango-wood-two-drawer-study-table/03-side.webp",
+          "assets/catalogue/office/hosur-solid-mango-wood-two-drawer-study-table/04-detail.webp"
+        ],
+        "note": "Console Table · Natural Warm Wood Finish",
+        "description": "Crafted from premium solid mango wood, the Hosur Study Table combines durability with sophisticated design. Featuring two spacious drawers for optimal organization of essential supplies, this desk provides the perfect workspace for productivity. The.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-147 X D-56 X H-77.5",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-11",
+        "title": "Kiddi Wooden Study Laptop Table with Chair for kids",
+        "price": 9999,
+        "photo": "assets/catalogue/office/kiddi-wooden-study-laptop-table-with-chair-for-k/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/kiddi-wooden-study-laptop-table-with-chair-for-k/01-hero.webp",
+          "assets/catalogue/office/kiddi-wooden-study-laptop-table-with-chair-for-k/02-front.webp",
+          "assets/catalogue/office/kiddi-wooden-study-laptop-table-with-chair-for-k/03-side.webp",
+          "assets/catalogue/office/kiddi-wooden-study-laptop-table-with-chair-for-k/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Warm Wood Finish",
+        "description": "Kiddi Wooden Study Laptop Table with Chair combines ergonomic design with durability, creating an ideal learning environment for children. Crafted from quality wood, this integrated furniture set promotes proper posture during study sessions and laptop.",
+        "material": "Acacia Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "48 L × 22 W × 30 H in (122 × 56 × 76 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-12",
+        "title": "Calgary Solid Wood Study Table With Chair",
+        "price": 23999,
+        "photo": "assets/catalogue/office/calgary-solid-wood-study-table-with-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/calgary-solid-wood-study-table-with-chair/01-hero.webp",
+          "assets/catalogue/office/calgary-solid-wood-study-table-with-chair/02-front.webp",
+          "assets/catalogue/office/calgary-solid-wood-study-table-with-chair/03-side.webp",
+          "assets/catalogue/office/calgary-solid-wood-study-table-with-chair/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Warm Wood Finish",
+        "description": "The Calgary Solid Wood Study Table with Chair is a professional and durable solution for your home office or study space. Expertly crafted with solid wood, this study table is built to last. The accompanying chair provides comfortable support, making it.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "48 L × 22 W × 30 H in (122 × 56 × 76 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-13",
+        "title": "Calgary Solid Wood Study Table",
+        "price": 20999,
+        "photo": "assets/catalogue/office/calgary-solid-wood-study-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/calgary-solid-wood-study-table/01-hero.webp",
+          "assets/catalogue/office/calgary-solid-wood-study-table/02-front.webp",
+          "assets/catalogue/office/calgary-solid-wood-study-table/03-side.webp",
+          "assets/catalogue/office/calgary-solid-wood-study-table/04-detail.webp"
+        ],
+        "note": "Study Table · Natural Warm Wood Finish",
+        "description": "Crafted with expert precision, the Calgary Solid Wood Study Table is a versatile addition to any study space. Made from high-quality solid wood, it offers durability and functionality. The table's timeless design and ample surface area make studying and.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "48 L × 22 W × 30 H in (122 × 56 × 76 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-14",
+        "title": "Boston Luxury Solid Wood Bookshelf | 4 Door Wooden Bookcase & Display Cabinet",
+        "price": 36999,
+        "photo": "assets/catalogue/office/boston-luxury-solid-wood-bookshelf-4-door-wooden/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/boston-luxury-solid-wood-bookshelf-4-door-wooden/01-hero.webp",
+          "assets/catalogue/office/boston-luxury-solid-wood-bookshelf-4-door-wooden/02-front.webp",
+          "assets/catalogue/office/boston-luxury-solid-wood-bookshelf-4-door-wooden/03-side.webp",
+          "assets/catalogue/office/boston-luxury-solid-wood-bookshelf-4-door-wooden/04-detail.webp"
+        ],
+        "note": "Bookshelf · Natural Wood Finish",
+        "description": "Boston Luxury Solid Wood Bookshelf brings sophisticated storage to your home with premium mango wood construction and elegant rattan cane detailing. This 4-door wooden bookcase features generous display space across four shelves, perfect for showcasing.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "32 L × 14 W × 68 H in (81 × 36 × 173 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-15",
+        "title": "Calgary Solid Wood One Drawer Bookshelf",
+        "price": 26999,
+        "photo": "assets/catalogue/office/calgary-solid-wood-one-drawer-bookshelf/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/calgary-solid-wood-one-drawer-bookshelf/01-hero.webp",
+          "assets/catalogue/office/calgary-solid-wood-one-drawer-bookshelf/02-front.webp",
+          "assets/catalogue/office/calgary-solid-wood-one-drawer-bookshelf/03-side.webp",
+          "assets/catalogue/office/calgary-solid-wood-one-drawer-bookshelf/04-detail.webp"
+        ],
+        "note": "Bookshelf · Natural Warm Wood Finish",
+        "description": "The Calgary Solid Wood One Drawer Bookshelf offers a sturdy and elegant storage solution for books and decor. Made of high-quality solid wood, it features a spacious shelf and a convenient drawer for organizing essentials. Add a touch of sophistication to.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "32 L × 14 W × 68 H in (81 × 36 × 173 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-16",
+        "title": "Bengaluru Solid Wood Bookshelf Cabinet four Doors",
+        "price": 30999,
+        "photo": "assets/catalogue/office/bengaluru-solid-wood-bookshelf-cabinet-four-door/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/bengaluru-solid-wood-bookshelf-cabinet-four-door/01-hero.webp",
+          "assets/catalogue/office/bengaluru-solid-wood-bookshelf-cabinet-four-door/02-front.webp",
+          "assets/catalogue/office/bengaluru-solid-wood-bookshelf-cabinet-four-door/03-side.webp",
+          "assets/catalogue/office/bengaluru-solid-wood-bookshelf-cabinet-four-door/04-detail.webp"
+        ],
+        "note": "Bookshelf · Natural Warm Wood Finish",
+        "description": "Crafted from premium solid wood, the Bengaluru TV Cabinet combines durability with elegant design. Featuring two doors for concealed storage, this cabinet provides ample space for media components while maintaining a clean aesthetic. The natural wood grain.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W85XD40XH180",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "office-17",
+        "title": "Boston Solid Wood Tall Bookshelf Unit File Rack",
+        "price": 23999,
+        "photo": "assets/catalogue/office/boston-solid-wood-tall-bookshelf-unit-file-rack/01-hero.webp",
+        "images": [
+          "assets/catalogue/office/boston-solid-wood-tall-bookshelf-unit-file-rack/01-hero.webp",
+          "assets/catalogue/office/boston-solid-wood-tall-bookshelf-unit-file-rack/02-front.webp",
+          "assets/catalogue/office/boston-solid-wood-tall-bookshelf-unit-file-rack/03-side.webp",
+          "assets/catalogue/office/boston-solid-wood-tall-bookshelf-unit-file-rack/04-detail.webp"
+        ],
+        "note": "Bookshelf · Natural Warm Wood Finish",
+        "description": "Boston Solid Wood Tall Bookshelf Unit File Rack Engineered for both storage and display, this tall bookshelf combines solid wood construction with practical file organization. The vertical design maximizes floor space while offering ample shelving for.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W45XD40XH180",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       }
     ],
-    seating: [
+    "seating": [
       {
         "id": "seating-1",
         "title": "Sora Velvet Scalloped Accent Armchair",
@@ -1089,6 +2870,7 @@
           "Midnight Teal"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1113,6 +2895,7 @@
           "Charcoal / Oak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1137,6 +2920,7 @@
           "Dark Espresso / Grey"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1161,6 +2945,7 @@
           "Matte Black / Cane"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1185,10 +2970,339 @@
           "Olive Tan / Oak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-6",
+        "title": "Breeze Rattan Accent Chair",
+        "price": 9999,
+        "photo": "assets/catalogue/seating/breeze-rattan-accent-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/breeze-rattan-accent-chair/01-hero.webp",
+          "assets/catalogue/seating/breeze-rattan-accent-chair/02-front.webp",
+          "assets/catalogue/seating/breeze-rattan-accent-chair/03-side.webp",
+          "assets/catalogue/seating/breeze-rattan-accent-chair/04-detail.webp"
+        ],
+        "note": "Accent Chairs · Natural Handwoven Rattan Cane & Matte Oak",
+        "description": "Breeze Rattan Accent Chair brings contemporary elegance to your dining space or bedroom. Crafted with a sturdy metal frame and upholstered in soft fabric, this modern chair combines comfort with style. Its compact dimensions (53L x 50W x 79H cm) make it.",
+        "material": "Rattan Cane",
+        "finish": "Natural Handwoven Rattan Cane & Matte Oak",
+        "dimensions": "28 L × 30 W × 32 H in (71 × 76 × 81 cm)",
+        "colours": [
+          "Natural Rattan",
+          "Light Oak"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-7",
+        "title": "Levon Rubber Wood Arm Chair with Cotton Fabric",
+        "price": 32599,
+        "photo": "assets/catalogue/seating/levon-rubber-wood-arm-chair-with-cotton-fabric/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/levon-rubber-wood-arm-chair-with-cotton-fabric/01-hero.webp",
+          "assets/catalogue/seating/levon-rubber-wood-arm-chair-with-cotton-fabric/02-front.webp",
+          "assets/catalogue/seating/levon-rubber-wood-arm-chair-with-cotton-fabric/03-side.webp",
+          "assets/catalogue/seating/levon-rubber-wood-arm-chair-with-cotton-fabric/04-detail.webp"
+        ],
+        "note": "Arm Chair · Natural Wood Finish",
+        "description": "The Levon Arm Chair combines sturdy para hardwood construction with premium 100% cotton printed fabric for enduring comfort and style. Designed for bedrooms and dining spaces, this piece features solid wood framing with gently curved armrests and a.",
+        "material": "Para Hardwood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "28 L × 30 W × 32 H in (71 × 76 × 81 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-8",
+        "title": "Boston Cardiff Solid Wood Rattan Arm Chair",
+        "price": 15399,
+        "photo": "assets/catalogue/seating/boston-cardiff-solid-wood-rattan-arm-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/boston-cardiff-solid-wood-rattan-arm-chair/01-hero.webp",
+          "assets/catalogue/seating/boston-cardiff-solid-wood-rattan-arm-chair/02-front.webp",
+          "assets/catalogue/seating/boston-cardiff-solid-wood-rattan-arm-chair/03-side.webp",
+          "assets/catalogue/seating/boston-cardiff-solid-wood-rattan-arm-chair/04-detail.webp"
+        ],
+        "note": "Dining Chair · Natural Warm Wood Finish",
+        "description": "Crafted from solid wood and rattan, the Cardiff Arm Chair offers durability and natural charm to any home. With sturdy arms and a comfortable seat, this chair is perfect for relaxing in style. Elevate your living space with this expertly crafted piece.",
+        "material": "Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-60 X D-60 X H-85",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-9",
+        "title": "Bristol Sheesham wood Rattan Arm Chair",
+        "price": 10599,
+        "photo": "assets/catalogue/seating/bristol-sheesham-wood-rattan-arm-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/bristol-sheesham-wood-rattan-arm-chair/01-hero.webp",
+          "assets/catalogue/seating/bristol-sheesham-wood-rattan-arm-chair/02-front.webp",
+          "assets/catalogue/seating/bristol-sheesham-wood-rattan-arm-chair/03-side.webp",
+          "assets/catalogue/seating/bristol-sheesham-wood-rattan-arm-chair/04-detail.webp"
+        ],
+        "note": "Dining Chair · Natural Warm Wood Finish",
+        "description": "Upgrade your home's style with our Boston Bristol Solid wood Rattan Arm Chair. Made from high quality solid wood and rattan, this arm chair combines durability with a unique and modern design. With its strong and sturdy construction, it's the perfect.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-54 X D-57 X H-83.5",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-10",
+        "title": "Boston Chester Wooden Rattan Arm Chair",
+        "price": 22999,
+        "photo": "assets/catalogue/seating/boston-chester-wooden-rattan-arm-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/boston-chester-wooden-rattan-arm-chair/01-hero.webp",
+          "assets/catalogue/seating/boston-chester-wooden-rattan-arm-chair/02-front.webp",
+          "assets/catalogue/seating/boston-chester-wooden-rattan-arm-chair/03-side.webp",
+          "assets/catalogue/seating/boston-chester-wooden-rattan-arm-chair/04-detail.webp"
+        ],
+        "note": "Dining Chair · Natural Warm Wood Finish",
+        "description": "The Boston Chester Wooden Rattan Arm Chair is expertly crafted with high-quality materials to ensure durability and comfort. Its elegant design, made with a combination of wood and rattan, adds a touch of sophistication to any room. Experience superior.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-71 X D-78.5 X H-86",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-11",
+        "title": "Newport Solid Wood Rattan Arm Chair",
+        "price": 13299,
+        "photo": "assets/catalogue/seating/newport-solid-wood-rattan-arm-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/newport-solid-wood-rattan-arm-chair/01-hero.webp",
+          "assets/catalogue/seating/newport-solid-wood-rattan-arm-chair/02-front.webp",
+          "assets/catalogue/seating/newport-solid-wood-rattan-arm-chair/03-side.webp",
+          "assets/catalogue/seating/newport-solid-wood-rattan-arm-chair/04-detail.webp"
+        ],
+        "note": "Dining Chair · Natural Warm Wood Finish",
+        "description": "Upgrade your living space with the beautifully crafted Newport Solid wood Rattan Arm Chair. Made of solid wood and rattan, this chair exudes elegance and durability. Its unique blend of materials offers both style and comfort, making it a perfect addition.",
+        "material": "Acacia Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-58 X D-61 X H-75.5",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-12",
+        "title": "Eonify Rise Chair",
+        "price": 13599,
+        "photo": "assets/catalogue/seating/eonify-rise-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/eonify-rise-chair/01-hero.webp",
+          "assets/catalogue/seating/eonify-rise-chair/02-front.webp",
+          "assets/catalogue/seating/eonify-rise-chair/03-side.webp",
+          "assets/catalogue/seating/eonify-rise-chair/04-detail.webp"
+        ],
+        "note": "Dining Chair · Natural Wood Finish",
+        "description": "Eonify Rise Chair – Modern Upholstered Dining Chair for Home & Café The Eonify Rise Chair brings contemporary elegance to your dining space. Crafted with a plywood frame and wrapped in soft Boucle fabric, this chair combines comfort with modern design..",
+        "material": "Plywood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "19 L × 21 W × 34 H in (48 × 53 × 86 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-13",
+        "title": "Elder Echo PU Dining Chair",
+        "price": 12999,
+        "photo": "assets/catalogue/seating/elder-echo-pu-dining-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/elder-echo-pu-dining-chair/01-hero.webp",
+          "assets/catalogue/seating/elder-echo-pu-dining-chair/02-front.webp",
+          "assets/catalogue/seating/elder-echo-pu-dining-chair/03-side.webp",
+          "assets/catalogue/seating/elder-echo-pu-dining-chair/04-detail.webp"
+        ],
+        "note": "Dining Chair · Natural Wood Finish",
+        "description": "Elder Echo PU Dining Chair combines contemporary design with practical comfort. Crafted from plywood with 100% vegan leather upholstery and powder-coated metal legs, this chair delivers durability and style for dining rooms and café settings alike..",
+        "material": "Plywood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "19 L × 21 W × 34 H in (48 × 53 × 86 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-14",
+        "title": "Dosly Rattan Pulut Iron Chair",
+        "price": 13999,
+        "photo": "assets/catalogue/seating/dosly-rattan-pulut-iron-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/dosly-rattan-pulut-iron-chair/01-hero.webp",
+          "assets/catalogue/seating/dosly-rattan-pulut-iron-chair/02-front.webp",
+          "assets/catalogue/seating/dosly-rattan-pulut-iron-chair/03-side.webp",
+          "assets/catalogue/seating/dosly-rattan-pulut-iron-chair/04-detail.webp"
+        ],
+        "note": "Dining Chair · Woven Synthetic Rattan & Matte Black Iron",
+        "description": "The Dosly Rattan Pulut Iron Chair combines contemporary design with practical comfort. Crafted from premium synthetic rattan and powder-coated metal, this upholstered dining chair suits modern homes and café settings alike. Dimensions: 46L × 51W × 80H cm.",
+        "material": "Synthetic Rattan",
+        "finish": "Woven Synthetic Rattan & Matte Black Iron",
+        "dimensions": "19 L × 21 W × 34 H in (48 × 53 × 86 cm)",
+        "colours": [
+          "Natural Rattan",
+          "Matte Black"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-15",
+        "title": "Maverick Living Study Chair Dining Chair set of Two",
+        "price": 16999,
+        "photo": "assets/catalogue/seating/maverick-living-study-chair-dining-chair-set-of/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/maverick-living-study-chair-dining-chair-set-of/01-hero.webp",
+          "assets/catalogue/seating/maverick-living-study-chair-dining-chair-set-of/02-front.webp",
+          "assets/catalogue/seating/maverick-living-study-chair-dining-chair-set-of/03-side.webp",
+          "assets/catalogue/seating/maverick-living-study-chair-dining-chair-set-of/04-detail.webp"
+        ],
+        "note": "Dining Chair · Matte Metal Frame & Natural Cane Back",
+        "description": "Upgrade your dining experience with our Maverick Dining Chair. With its sleek design and sturdy construction, it provides both style and comfort. Crafted with precision, this chair is sure to elevate any dining space. Trust the expertise of our team to.",
+        "material": "Metal",
+        "finish": "Matte Metal Frame & Natural Cane Back",
+        "dimensions": "W-46 X D-52 X H-84",
+        "colours": [
+          "Chestnut Wood",
+          "Matte Black"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-16",
+        "title": "Nordic Living Study Chair Dining Chair",
+        "price": 8999,
+        "photo": "assets/catalogue/seating/nordic-living-study-chair-dining-chair/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/nordic-living-study-chair-dining-chair/01-hero.webp",
+          "assets/catalogue/seating/nordic-living-study-chair-dining-chair/02-front.webp",
+          "assets/catalogue/seating/nordic-living-study-chair-dining-chair/03-side.webp",
+          "assets/catalogue/seating/nordic-living-study-chair-dining-chair/04-detail.webp"
+        ],
+        "note": "Dining Chair · Matte Metal Frame & Light Natural Oak Seat",
+        "description": "Expertly crafted Nordic-inspired dining chairs featuring clean lines and ergonomic design. This set of two combines functionality with minimalist aesthetics, providing comfortable seating for your study or dining area. The durable construction ensures.",
+        "material": "Metal",
+        "finish": "Matte Metal Frame & Light Natural Oak Seat",
+        "dimensions": "W-42 X D-46 X H-88",
+        "colours": [
+          "Light Oak",
+          "Matte Black"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-17",
+        "title": "Marlow Leather Bar Stool",
+        "price": 11499,
+        "photo": "assets/catalogue/seating/marlow-leather-bar-stool/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/marlow-leather-bar-stool/01-hero.webp",
+          "assets/catalogue/seating/marlow-leather-bar-stool/02-front.webp",
+          "assets/catalogue/seating/marlow-leather-bar-stool/03-side.webp",
+          "assets/catalogue/seating/marlow-leather-bar-stool/04-detail.webp"
+        ],
+        "note": "Bar Chairs · Cognac Leather & Dark Walnut Legs",
+        "description": "Elevate your bar or kitchen counter with the Marlow Leather Bar Stool—a blend of contemporary design and enduring comfort. Crafted with genuine leather upholstery and a sturdy iron frame, this stool delivers both style and stability for everyday use..",
+        "material": "Genuine Leather",
+        "finish": "Cognac Leather & Dark Walnut Legs",
+        "dimensions": "17 L × 17 W × 38 H in (43 × 43 × 97 cm)",
+        "colours": [
+          "Cognac Caramel",
+          "Dark Walnut"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-18",
+        "title": "Montaro Wooden Leather Bar Stool",
+        "price": 10599,
+        "photo": "assets/catalogue/seating/montaro-wooden-leather-bar-stool/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/montaro-wooden-leather-bar-stool/01-hero.webp",
+          "assets/catalogue/seating/montaro-wooden-leather-bar-stool/02-front.webp",
+          "assets/catalogue/seating/montaro-wooden-leather-bar-stool/03-side.webp",
+          "assets/catalogue/seating/montaro-wooden-leather-bar-stool/04-detail.webp"
+        ],
+        "note": "Bar Chairs · Saddle Brown Leather & Brushed Brass Footrest",
+        "description": "Elevate your bar or kitchen with the Montaro Wooden Leather Bar Stool—a striking blend of premium craftsmanship and contemporary design. Featuring genuine leather upholstery paired with a sturdy iron frame, this stool delivers both comfort and durability.",
+        "material": "Genuine Leather",
+        "finish": "Saddle Brown Leather & Brushed Brass Footrest",
+        "dimensions": "17 L × 17 W × 38 H in (43 × 43 × 97 cm)",
+        "colours": [
+          "Saddle Brown",
+          "Teak Walnut"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "seating-19",
+        "title": "Dublin Solid Wood Kitchen Stool Bar Stool Kitchen Stool",
+        "price": 3699,
+        "photo": "assets/catalogue/seating/dublin-solid-wood-kitchen-stool-bar-stool-kitche/01-hero.webp",
+        "images": [
+          "assets/catalogue/seating/dublin-solid-wood-kitchen-stool-bar-stool-kitche/01-hero.webp",
+          "assets/catalogue/seating/dublin-solid-wood-kitchen-stool-bar-stool-kitche/02-front.webp",
+          "assets/catalogue/seating/dublin-solid-wood-kitchen-stool-bar-stool-kitche/03-side.webp",
+          "assets/catalogue/seating/dublin-solid-wood-kitchen-stool-bar-stool-kitche/04-detail.webp"
+        ],
+        "note": "Stools · Natural Warm Wood Finish",
+        "description": "Crafted with solid wood, the Dublin Kitchen Stool boasts a natural finish that adds warmth and character to any kitchen. Its sturdy construction ensures long-lasting durability, while the comfortable design allows for effortless seating. Elevate your.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "17 L × 17 W × 38 H in (43 × 43 × 97 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       }
     ],
-    interiors: [
+    "interiors": [
       {
         "id": "interiors-1",
         "title": "Aura Fluted Walnut WPC Wall Panelling System",
@@ -1212,6 +3326,7 @@
           "Natural Oak"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1236,6 +3351,7 @@
           "Ivory / Gold"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1260,6 +3376,7 @@
           "Minimal Monochrome White"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1284,6 +3401,7 @@
           "Pure White / Antique Gold"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       },
       {
@@ -1308,9 +3426,244 @@
           "Honey Teak / Grey"
         ],
         "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-6",
+        "title": "Elara Solid Wood Fluted Column Console Table for Living Room, Hallway & Entryway",
+        "price": 14999,
+        "photo": "assets/catalogue/interiors/elara-solid-wood-fluted-column-console-table-for/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/elara-solid-wood-fluted-column-console-table-for/01-hero.webp",
+          "assets/catalogue/interiors/elara-solid-wood-fluted-column-console-table-for/02-front.webp",
+          "assets/catalogue/interiors/elara-solid-wood-fluted-column-console-table-for/03-side.webp",
+          "assets/catalogue/interiors/elara-solid-wood-fluted-column-console-table-for/04-detail.webp"
+        ],
+        "note": "Console Table · Natural Wood Finish",
+        "description": "Elara Solid Wood Fluted Column Console Table brings timeless elegance to your entryway, living room, or hallway. Crafted from premium solid wood with distinctive fluted column detailing, this console table combines architectural sophistication with.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "46 L × 15 W × 31 H in (117 × 38 × 79 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-7",
+        "title": "Aurelia 2-Tier Marble Console Table with Metal",
+        "price": 28999,
+        "photo": "assets/catalogue/interiors/aurelia-2-tier-marble-console-table-with-metal/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/aurelia-2-tier-marble-console-table-with-metal/01-hero.webp",
+          "assets/catalogue/interiors/aurelia-2-tier-marble-console-table-with-metal/02-front.webp",
+          "assets/catalogue/interiors/aurelia-2-tier-marble-console-table-with-metal/03-side.webp",
+          "assets/catalogue/interiors/aurelia-2-tier-marble-console-table-with-metal/04-detail.webp"
+        ],
+        "note": "Console Table · Polished White Marble & Matte Black Iron with Brass",
+        "description": "Aurelia 2-Tier Marble Console Table with Metal combines refined elegance with practical design. Crafted from a sturdy metal iron frame paired with premium Dark Emperador marble surfaces on both the top tier and lower shelf, this console table brings.",
+        "material": "Metal (Iron) & MDF",
+        "finish": "Polished White Marble & Matte Black Iron with Brass",
+        "dimensions": "46 L × 15 W × 31 H in (117 × 38 × 79 cm)",
+        "colours": [
+          "White Marble",
+          "Matte Black",
+          "Brushed Brass"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-8",
+        "title": "Alexandria Wooden Console Table Two Drawer",
+        "price": 13999,
+        "photo": "assets/catalogue/interiors/alexandria-wooden-console-table-two-drawer/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/alexandria-wooden-console-table-two-drawer/01-hero.webp",
+          "assets/catalogue/interiors/alexandria-wooden-console-table-two-drawer/02-front.webp",
+          "assets/catalogue/interiors/alexandria-wooden-console-table-two-drawer/03-side.webp",
+          "assets/catalogue/interiors/alexandria-wooden-console-table-two-drawer/04-detail.webp"
+        ],
+        "note": "Console Table · Natural Warm Wood Finish",
+        "description": "Introducing the Alexandria Wooden Console Table Two Drawer, a sleek and functional addition to any home decor. Made of durable wood, this expertly crafted console table features two spacious drawers for convenient storage. Its elegant design will elevate.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-117 X D-43 X H-76",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-9",
+        "title": "Spain Wooden Console Table",
+        "price": 12599,
+        "photo": "assets/catalogue/interiors/spain-wooden-console-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/spain-wooden-console-table/01-hero.webp",
+          "assets/catalogue/interiors/spain-wooden-console-table/02-front.webp",
+          "assets/catalogue/interiors/spain-wooden-console-table/03-side.webp",
+          "assets/catalogue/interiors/spain-wooden-console-table/04-detail.webp"
+        ],
+        "note": "Console Table · Natural Warm Wood Finish",
+        "description": "Expertly crafted, the Spain Wooden Console Table is a stunning addition to any home. Made from high-quality wood, it is both elegant and durable. Its sleek design and ample storage space make it the perfect choice for adding style and functionality to any.",
+        "material": "Solid Sheesham Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "46 L × 15 W × 31 H in (117 × 38 × 79 cm)",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-10",
+        "title": "Alexandria Wooden Console Table Three Drawer",
+        "price": 19999,
+        "photo": "assets/catalogue/interiors/alexandria-wooden-console-table-three-drawer/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/alexandria-wooden-console-table-three-drawer/01-hero.webp",
+          "assets/catalogue/interiors/alexandria-wooden-console-table-three-drawer/02-front.webp",
+          "assets/catalogue/interiors/alexandria-wooden-console-table-three-drawer/03-side.webp",
+          "assets/catalogue/interiors/alexandria-wooden-console-table-three-drawer/04-detail.webp"
+        ],
+        "note": "Console Table · Natural Warm Wood Finish",
+        "description": "Crafted with expert precision, the Alexandria Wooden Console Table boasts three spacious drawers for stylish storage. Made with high-quality wood, this console table brings both functionality and elegance to any room. Perfect for organizing and displaying.",
+        "material": "Mango Wood",
+        "finish": "Natural Warm Wood Finish",
+        "dimensions": "W-173X D-43 X H-76",
+        "colours": [
+          "Natural Warm Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-11",
+        "title": "Nora Marble Euro Side Table with Metal",
+        "price": 6799,
+        "photo": "assets/catalogue/interiors/nora-marble-euro-side-table-with-metal/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/nora-marble-euro-side-table-with-metal/01-hero.webp",
+          "assets/catalogue/interiors/nora-marble-euro-side-table-with-metal/02-front.webp",
+          "assets/catalogue/interiors/nora-marble-euro-side-table-with-metal/03-side.webp",
+          "assets/catalogue/interiors/nora-marble-euro-side-table-with-metal/04-detail.webp"
+        ],
+        "note": "Bedside Table · Polished White Banswara Marble & Brushed Brass",
+        "description": "Elegant side table featuring a pristine White Banswara marble top paired with a sleek metal frame. The compact 31 x 31 cm base (12.25 x 12.25 inches) stands 62 cm tall (24.5 inches), making it perfect for bedrooms and living rooms. Pre-assembled and ready.",
+        "material": "Metal & Top: White Banswara Marble",
+        "finish": "Polished White Banswara Marble & Brushed Brass",
+        "dimensions": "18 L × 18 W × 22 H in (46 × 46 × 56 cm)",
+        "colours": [
+          "White Marble",
+          "Brushed Brass"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-12",
+        "title": "Kairo Mango Wood Side Table",
+        "price": 7999,
+        "photo": "assets/catalogue/interiors/kairo-mango-wood-side-table/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/kairo-mango-wood-side-table/01-hero.webp",
+          "assets/catalogue/interiors/kairo-mango-wood-side-table/02-front.webp",
+          "assets/catalogue/interiors/kairo-mango-wood-side-table/03-side.webp",
+          "assets/catalogue/interiors/kairo-mango-wood-side-table/04-detail.webp"
+        ],
+        "note": "Bedside Table · Natural Wood Finish",
+        "description": "The Kairo Mango Wood Side Table brings timeless elegance to any bedroom or living room. Crafted from premium mango wood, this compact accent piece features clean lines and natural grain patterns that complement modern and traditional interiors alike. Its.",
+        "material": "Mango Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "18 L × 18 W × 22 H in (46 × 46 × 56 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-13",
+        "title": "Riven Iron Side Table with Marble",
+        "price": 8299,
+        "photo": "assets/catalogue/interiors/riven-iron-side-table-with-marble/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/riven-iron-side-table-with-marble/01-hero.webp",
+          "assets/catalogue/interiors/riven-iron-side-table-with-marble/02-front.webp",
+          "assets/catalogue/interiors/riven-iron-side-table-with-marble/03-side.webp",
+          "assets/catalogue/interiors/riven-iron-side-table-with-marble/04-detail.webp"
+        ],
+        "note": "side table · Polished Brown Panther Marble & Matte Black Iron",
+        "description": "Elevate your bedroom or living room with the Riven Iron Side Table, a striking blend of industrial design and natural elegance. Featuring a sturdy iron frame paired with a rich Brown Panther marble top, this compact side table serves as both a functional.",
+        "material": "Metal (Iron) & Top: Brown Panther Marble",
+        "finish": "Polished Brown Panther Marble & Matte Black Iron",
+        "dimensions": "18 L × 18 W × 22 H in (46 × 46 × 56 cm)",
+        "colours": [
+          "Brown Marble",
+          "Matte Black"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-14",
+        "title": "Bressels Solid Wood Four Door Cabinet Storage",
+        "price": 37999,
+        "photo": "assets/catalogue/interiors/bressels-solid-wood-four-door-cabinet-storage/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/bressels-solid-wood-four-door-cabinet-storage/01-hero.webp",
+          "assets/catalogue/interiors/bressels-solid-wood-four-door-cabinet-storage/02-front.webp",
+          "assets/catalogue/interiors/bressels-solid-wood-four-door-cabinet-storage/03-side.webp",
+          "assets/catalogue/interiors/bressels-solid-wood-four-door-cabinet-storage/04-detail.webp"
+        ],
+        "note": "Tv Cabinet · Natural Wood Finish",
+        "description": "Efficiently organize and declutter your space with the Bressels Solid Wood Four Door Cabinet Storage. Made of sturdy wood, this cabinet offers ample storage with four doors to keep your belongings hidden and tidy. Perfect for any room in your home, it.",
+        "material": "Solid Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "36 L × 15 W × 40 H in (91 × 38 × 102 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
+        "isCutout": false
+      },
+      {
+        "id": "interiors-15",
+        "title": "Chicago Solid Wood Three Door Storage Cabinet",
+        "price": 49999,
+        "photo": "assets/catalogue/interiors/chicago-solid-wood-three-door-storage-cabinet/01-hero.webp",
+        "images": [
+          "assets/catalogue/interiors/chicago-solid-wood-three-door-storage-cabinet/01-hero.webp",
+          "assets/catalogue/interiors/chicago-solid-wood-three-door-storage-cabinet/02-front.webp",
+          "assets/catalogue/interiors/chicago-solid-wood-three-door-storage-cabinet/03-side.webp",
+          "assets/catalogue/interiors/chicago-solid-wood-three-door-storage-cabinet/04-detail.webp"
+        ],
+        "note": "Tv Cabinet · Natural Wood Finish",
+        "description": "Expertly crafted from solid wood, the Chicago Three Door Storage Cabinet offers both function and style. With ample storage space, this cabinet is ideal for keeping your home organized and clutter-free. Its elegant design and durable construction make it a.",
+        "material": "Solid Wood",
+        "finish": "Natural Wood Finish",
+        "dimensions": "36 L × 15 W × 40 H in (91 × 38 × 102 cm)",
+        "colours": [
+          "Natural Wood Finish"
+        ],
+        "stockStatus": "Made to order",
+        "quoteOnly": false,
         "isCutout": false
       }
-    ],
+    ]
   };
   let CURATED_LIST = FEATURED_CAT_IDS.flatMap((cid) => (CURATED_BY_CAT[cid] || []).map((item) => ({ ...item, categoryId: cid })));
   let CURATED_BY_ID = Object.fromEntries(CURATED_LIST.map((x) => [x.id, x]));

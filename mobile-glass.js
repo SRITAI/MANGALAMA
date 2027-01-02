@@ -116,7 +116,7 @@
       <div>
         <div class="mg-sheet-group-title">Shop By Room</div>
         <div class="mg-room-chips">
-          <button type="button" class="mg-chip" data-mg-category="All">All 40 Pieces</button>
+          <button type="button" class="mg-chip" data-mg-category="All">All 140 Pieces</button>
           <button type="button" class="mg-chip" data-mg-category="Living">Living</button>
           <button type="button" class="mg-chip" data-mg-category="Bedroom">Bedroom</button>
           <button type="button" class="mg-chip" data-mg-category="Dining">Dining</button>

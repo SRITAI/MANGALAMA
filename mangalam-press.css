@@ -5775,28 +5775,28 @@ dialog#accountDialog h2 {
 #catProductsGrid {grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px}
 #catProductsGrid .cat-prod-card,#productDetail .detail-visual {border:1px solid #d7cfbe;border-radius:18px;box-shadow:0 6px 24px #40280f0c;background:#fffdf8}
 #catProductsGrid .cat-prod-card {position:relative}
-#catProductsGrid .cat-prod-media {border:0;background:#ffffff;aspect-ratio:1/1;border-bottom:1px solid #ede6d9}
+#catProductsGrid .cat-prod-media {border:0;background:#ffffff;aspect-ratio:4/3;border-bottom:1px solid #ede6d9;padding:8px;box-sizing:border-box}
 #catProductsGrid .cat-prod-media img {object-fit:contain;background:#ffffff;width:100%;height:100%}
 #catProductsGrid .cat-prod-body {padding:20px;gap:12px}
 #catProductsGrid h2,#productDetail h1 {font:500 clamp(26px,2.2vw,34px)/1.1 Georgia,serif;text-transform:none;letter-spacing:-.03em;overflow-wrap:anywhere}
 #catProductsGrid h2 a:after {content:"";position:absolute;inset:0;z-index:1}
 #catProductsGrid :is(button,.cat-prod-viewlink) {position:relative;z-index:2}
 #catProductsGrid .price-row strong {font:700 18px Arial}
-#productDetail .detail-layout {align-items:start;gap:clamp(18px,4vw,62px);grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
-#productDetail .detail-visual {padding:0 0 14px;overflow:hidden;min-height:0;gap:12px}
-.mf-expand {position:relative;cursor:zoom-in;border:0;padding:0;width:100%;background:#ffffff;touch-action:pan-y pinch-zoom}
-#detailPhoto {width:100%;aspect-ratio:1/1;display:block;object-fit:contain;background:#ffffff}
-.mf-expand span,.mf-light button {position:absolute;bottom:12px;right:12px;background:#fffdf8;padding:10px 16px;border-radius:32px;font:600 14px Arial;border:1px solid #ddd}
-.mf-strip {display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+#productDetail .detail-layout {align-items:start;gap:clamp(20px,3.5vw,52px);grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+#productDetail .detail-visual {position:sticky;top:98px;padding:0 0 12px;overflow:hidden;min-height:0;gap:10px}
+.mf-expand {position:relative;cursor:zoom-in;border:0;padding:10px 10px 0;width:100%;background:#ffffff;touch-action:pan-y pinch-zoom;display:grid;place-items:center;box-sizing:border-box}
+#detailPhoto {width:100%;height:clamp(300px,54vh,500px);max-height:calc(100dvh - 250px);padding:0;display:block;object-fit:contain;background:#ffffff;box-sizing:border-box}
+.mf-expand span,.mf-light button {position:absolute;bottom:12px;right:12px;background:#fffdf8;padding:8px 14px;border-radius:32px;font:600 13px Arial;border:1px solid #ddd}
+.mf-strip {display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:0 12px}
 .mf-strip:empty {display:none}
 .mf-strip button {border:2px solid transparent;padding:2px;background:#fff;border-radius:10px}
 .mf-strip button[aria-pressed=true] {border-color:#873720}
-.mf-strip img {width:clamp(60px,7vw,86px);aspect-ratio:1/1;display:block;object-fit:contain;background:#fff;border:1px solid #ece5d8;border-radius:6px}
+.mf-strip img {width:clamp(54px,5.2vw,74px);aspect-ratio:1/1;display:block;object-fit:contain;background:#fff;border:1px solid #ece5d8;border-radius:6px}
 #productDetail small {font:13px/1.45 Arial;color:#605744;padding:0 10px}
 #productDetail .mf-light {position:fixed;inset:0;margin:auto;width:94vw;max-width:1300px;padding:0;border:0;background:#171510}
 .mf-light::backdrop {background:#15120fe0}
 .mf-light img {width:100%;height:85dvh;object-fit:contain}
-#productDetail h1 {font-size:clamp(33px,4vw,62px);margin:10px 0 16px}
+#productDetail h1 {font-size:clamp(28px,3.2vw,48px);margin:8px 0 12px}
 #productDetail .detail-price-box {background:none;padding:0;border:none;box-shadow:none;display:grid;gap:4px;margin:0}
 #productDetail .detail-price-box strong {font:700 28px Arial;color:#372b20}
 #productDetail .detail-buy-row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
@@ -5809,8 +5809,9 @@ dialog#accountDialog h2 {
 #productDetail :is(.mf-note,.mf-facts p) {font:16px/1.5 Arial;color:#544c42;margin:12px 0}
 @media(max-width:850px){
 #productDetail .detail-layout {grid-template-columns:minmax(0,1fr)}
+#productDetail .detail-visual {position:static}
 #productDetail .detail-info {padding:0;min-width:0}
 #productDetail .eyebrow {display:none}
 #productDetail h1 {margin:0 0 8px}
-#detailPhoto {max-height:36svh}
+#detailPhoto {height:auto;max-height:38svh;padding:8px}
 }
