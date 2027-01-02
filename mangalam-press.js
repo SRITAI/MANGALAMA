@@ -4708,6 +4708,49 @@
     renderProductDetail();
   }
 
+  /* ---------- Shared Video Visibility Helper (mute when scrolled out of view) ---------- */
+  const isMediaMostlyVisible = (el, minRatio = 0.3) => {
+    if (!el || !el.isConnected) return false;
+    const rect = el.getBoundingClientRect();
+    if (rect.width <= 0 || rect.height <= 0) return false;
+
+    let left = Math.max(rect.left, 0);
+    let top = Math.max(rect.top, 0);
+    let right = Math.min(rect.right, window.innerWidth || document.documentElement.clientWidth || 0);
+    let bottom = Math.min(rect.bottom, window.innerHeight || document.documentElement.clientHeight || 0);
+
+    // Clip against scroll/overflow containers (e.g., horizontal .factory-grid on mobile)
+    let parent = el.parentElement;
+    while (parent && parent !== document.body && parent !== document.documentElement) {
+      const cs = window.getComputedStyle(parent);
+      const clipsX = /(auto|scroll|hidden|clip)/.test(cs.overflowX);
+      const clipsY = /(auto|scroll|hidden|clip)/.test(cs.overflowY);
+      if (clipsX || clipsY) {
+        const pr = parent.getBoundingClientRect();
+        if (clipsX) {
+          left = Math.max(left, pr.left);
+          right = Math.min(right, pr.right);
+        }
+        if (clipsY) {
+          top = Math.max(top, pr.top);
+          bottom = Math.min(bottom, pr.bottom);
+        }
+      }
+      parent = parent.parentElement;
+    }
+
+    const visW = Math.max(0, right - left);
+    const visH = Math.max(0, bottom - top);
+    if (visW <= 0 || visH <= 0) return false;
+
+    const visArea = visW * visH;
+    const totalArea = rect.width * rect.height;
+    const vpW = window.innerWidth || document.documentElement.clientWidth || rect.width;
+    const vpH = window.innerHeight || document.documentElement.clientHeight || rect.height;
+    return (visArea / totalArea) >= minRatio ||
+      (visH >= Math.min(rect.height, vpH) * 0.5 && visW >= Math.min(rect.width, vpW) * 0.5);
+  };
+
   /* ---------- Hero Mode Switch (Showroom Film | Lamp Room) + Promo Video ---------- */
   const promoVideo = $('#promoVideo');
   const heroModeBtns = document.querySelectorAll('[data-hero-mode]');
@@ -4715,7 +4758,7 @@
   const heroRoomPanel = $('#heroRoomPanel');
   let heroMode = 'film';
   let userPaused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let inView = true;
+  let inView = promoVideo ? isMediaMostlyVisible(promoVideo) : false;
 
   if (heroModeBtns.length && heroFilmPanel && heroRoomPanel && heroSection) {
     const setHeroMode = (mode) => {
@@ -4732,9 +4775,13 @@
       });
       if (promoVideo) {
         if (isRoom) {
+          promoVideo.muted = true;
           promoVideo.pause();
-        } else if (inView && !userPaused && !document.hidden) {
-          promoVideo.play().catch(() => {});
+        } else {
+          inView = isMediaMostlyVisible(promoVideo);
+          if (inView && !userPaused && !document.hidden) {
+            promoVideo.play().catch(() => {});
+          }
         }
       }
     };
@@ -4752,6 +4799,8 @@
     let heroUserMuted = false;
     let awaitingUnlock = false;
     let justUnlocked = false;
+    const isAnyFactoryAudible = () =>
+      Array.from(document.querySelectorAll('.factory-video')).some((fv) => !fv.muted && !fv.paused);
 
     const heroSpkOn = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm11.5 3a3.5 3.5 0 0 0-2-3.16v6.32A3.5 3.5 0 0 0 15.5 12z" fill="currentColor"/></svg>';
     const heroSpkOff = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm10.6 3l2.7-2.7-1.4-1.4L13.2 10.6 10.5 7.9 9.1 9.3l2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z" fill="currentColor"/></svg>';
@@ -4769,6 +4818,12 @@
       }
     };
 
+    const silenceHeroForScrollOrHide = () => {
+      if (!promoVideo.muted) promoVideo.muted = true;
+      if (!promoVideo.paused) promoVideo.pause();
+      syncButtons();
+    };
+
     const detachUnlock = () => {
       document.removeEventListener('click', unlockHeroAudio, true);
       document.removeEventListener('pointerup', unlockHeroAudio, true);
@@ -4782,27 +4837,34 @@
         detachUnlock();
         return;
       }
+      // Never unmute offscreen hero when the user interacts with sections below it
+      inView = isMediaMostlyVisible(promoVideo);
+      if (!inView || heroMode !== 'film' || document.hidden || isAnyFactoryAudible()) return;
       if (e?.target === promoVideo) {
         justUnlocked = true;
         setTimeout(() => { justUnlocked = false; }, 260);
       }
       promoVideo.volume = 1;
       promoVideo.muted = false;
-      if (inView && heroMode === 'film' && !document.hidden) {
-        const p = promoVideo.play();
-        if (p && typeof p.then === 'function') {
-          p.then(() => {
-            awaitingUnlock = false;
-            detachUnlock();
-            syncButtons();
-          }).catch(() => {
-            // Gesture not yet accepted by browser — keep listeners armed and keep playing muted
-            promoVideo.muted = true;
+      const p = promoVideo.play();
+      if (p && typeof p.then === 'function') {
+        p.then(() => {
+          if (!isMediaMostlyVisible(promoVideo) || document.hidden || heroMode !== 'film') {
+            silenceHeroForScrollOrHide();
+            return;
+          }
+          awaitingUnlock = false;
+          detachUnlock();
+          syncButtons();
+        }).catch(() => {
+          // Gesture not yet accepted by browser — keep listeners armed and keep playing muted
+          promoVideo.muted = true;
+          if (isMediaMostlyVisible(promoVideo) && !document.hidden && heroMode === 'film') {
             promoVideo.play().catch(() => {});
-            syncButtons();
-          });
-          return;
-        }
+          }
+          syncButtons();
+        });
+        return;
       }
       awaitingUnlock = false;
       detachUnlock();
@@ -4819,12 +4881,20 @@
     };
 
     const tryPlayHero = () => {
-      if (reducedMotion || heroMode !== 'film' || document.hidden || !inView) return;
+      inView = isMediaMostlyVisible(promoVideo);
+      if (reducedMotion || heroMode !== 'film' || document.hidden || !inView) {
+        if (!inView || document.hidden) silenceHeroForScrollOrHide();
+        return;
+      }
       promoVideo.volume = 1;
-      promoVideo.muted = heroUserMuted;
+      promoVideo.muted = heroUserMuted || isAnyFactoryAudible();
       const p = promoVideo.play();
       if (p && typeof p.then === 'function') {
         p.then(() => {
+          if (!isMediaMostlyVisible(promoVideo) || document.hidden || heroMode !== 'film') {
+            silenceHeroForScrollOrHide();
+            return;
+          }
           if (!promoVideo.muted) {
             awaitingUnlock = false;
             detachUnlock();
@@ -4832,10 +4902,12 @@
           syncButtons();
         }).catch(() => {
           // Browser blocked unmuted autoplay before first gesture — keep video moving muted and auto-unmute on first interaction
-          if (!heroUserMuted) {
+          if (!heroUserMuted && !isAnyFactoryAudible()) {
             promoVideo.muted = true;
             attachUnlock();
-            promoVideo.play().catch(() => {});
+            if (isMediaMostlyVisible(promoVideo) && !document.hidden && heroMode === 'film') {
+              promoVideo.play().catch(() => {});
+            }
           }
           syncButtons();
         });
@@ -4881,17 +4953,26 @@
     const toggleSound = () => {
       if (promoVideo.muted || awaitingUnlock) {
         // Turning hero sound ON mutes any audible factory reel
-        document.querySelectorAll('.factory-video').forEach((fv) => { fv.muted = true; });
-        document.querySelectorAll('.factory-card').forEach((fc) => fc.classList.remove('is-audible'));
-        document.querySelectorAll('.factory-mute-btn').forEach((mb) => {
-          mb.setAttribute('aria-pressed', 'false');
-        });
+        if (typeof window.__muteMangalamFactory === 'function') {
+          window.__muteMangalamFactory();
+        } else {
+          document.querySelectorAll('.factory-video').forEach((fv) => { fv.muted = true; });
+          document.querySelectorAll('.factory-card').forEach((fc) => fc.classList.remove('is-audible'));
+          document.querySelectorAll('.factory-mute-btn').forEach((mb) => {
+            mb.setAttribute('aria-pressed', 'false');
+          });
+        }
         heroUserMuted = false;
         awaitingUnlock = false;
         detachUnlock();
         promoVideo.muted = false;
         userPaused = false;
-        promoVideo.play().catch(() => {});
+        inView = isMediaMostlyVisible(promoVideo);
+        if (inView && heroMode === 'film' && !document.hidden) {
+          promoVideo.play().catch(() => {});
+        } else {
+          silenceHeroForScrollOrHide();
+        }
       } else {
         heroUserMuted = true;
         awaitingUnlock = false;
@@ -4911,23 +4992,53 @@
     promoVideo.addEventListener('pause', syncButtons);
     promoVideo.addEventListener('volumechange', syncButtons);
     document.addEventListener('visibilitychange', () => {
-      if (document.hidden) promoVideo.pause();
-      else if (inView && !userPaused && heroMode === 'film') tryPlayHero();
+      if (document.hidden) {
+        silenceHeroForScrollOrHide();
+      } else {
+        inView = isMediaMostlyVisible(promoVideo);
+        if (inView && !userPaused && heroMode === 'film') tryPlayHero();
+      }
     });
+
+    const syncHeroVisibility = () => {
+      const visible = isMediaMostlyVisible(promoVideo);
+      if (visible !== inView) {
+        inView = visible;
+        if (inView && !userPaused && heroMode === 'film' && !document.hidden) {
+          tryPlayHero();
+        } else if (!inView) {
+          silenceHeroForScrollOrHide();
+        }
+      } else if (!visible && (!promoVideo.muted || !promoVideo.paused)) {
+        silenceHeroForScrollOrHide();
+      }
+    };
 
     if ('IntersectionObserver' in window) {
       const vio = new IntersectionObserver((entries) => {
         entries.forEach((e) => {
-          inView = e.isIntersecting;
+          const visible = e.isIntersecting && isMediaMostlyVisible(promoVideo);
+          inView = visible;
           if (inView && !userPaused && heroMode === 'film' && !document.hidden) {
             tryPlayHero();
-          } else if (!inView && !promoVideo.paused) {
-            promoVideo.pause();
+          } else if (!inView) {
+            silenceHeroForScrollOrHide();
           }
         });
-      }, { threshold: 0.25 });
+      }, { threshold: [0, 0.3, 0.5] });
       vio.observe(promoVideo);
     }
+
+    let heroScrollRaf = 0;
+    const onHeroScroll = () => {
+      if (heroScrollRaf) return;
+      heroScrollRaf = window.requestAnimationFrame(() => {
+        heroScrollRaf = 0;
+        syncHeroVisibility();
+      });
+    };
+    window.addEventListener('scroll', onHeroScroll, { passive: true });
+    window.addEventListener('resize', onHeroScroll, { passive: true });
 
     // Helper so factory reels can cleanly mute hero audio without stopping hero video
     window.__muteMangalamHero = () => {
@@ -4938,10 +5049,11 @@
       syncButtons();
     };
 
+    syncHeroVisibility();
     syncButtons();
   }
 
-  /* ---------- Factory Tour Vertical Reels (Always playing & looping muted; tap any reel for sound) ---------- */
+  /* ---------- Factory Tour Vertical Reels (Always playing & looping; auto-mute when scrolled out of view) ---------- */
   const factoryCards = Array.from(document.querySelectorAll('.factory-card'));
   if (factoryCards.length) {
     const speakerOnSvg = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm11.5 3a3.5 3.5 0 0 0-2-3.16v6.32A3.5 3.5 0 0 0 15.5 12z" fill="currentColor"/></svg>';
@@ -4957,10 +5069,10 @@
       }
     };
 
-    const muteOtherReels = (currentVideo) => {
+    const muteAllReels = (exceptVideo = null) => {
       factoryCards.forEach((other) => {
         const v = other.querySelector('.factory-video');
-        if (v && v !== currentVideo) {
+        if (v && v !== exceptVideo) {
           v.muted = true;
           syncMuteUI(other, false);
         }
@@ -4971,6 +5083,23 @@
       factoryCards.forEach((card) => {
         const v = card.querySelector('.factory-video');
         if (v && v.paused && !document.hidden) {
+          v.play().catch(() => {});
+        }
+      });
+    };
+
+    const syncFactoryVisibility = () => {
+      factoryCards.forEach((card) => {
+        const v = card.querySelector('.factory-video');
+        if (!v) return;
+        const visible = !document.hidden && isMediaMostlyVisible(v);
+        if (!visible) {
+          // Keep reel visually playing, only silence sound once scrolled out of view
+          if (!v.muted) {
+            v.muted = true;
+            syncMuteUI(card, false);
+          }
+        } else if (v.paused && !document.hidden) {
           v.play().catch(() => {});
         }
       });
@@ -4989,7 +5118,7 @@
         if (e) e.stopPropagation();
         if (video.paused) video.play().catch(() => {});
         if (video.muted) {
-          muteOtherReels(video);
+          muteAllReels(video);
           if (typeof window.__muteMangalamHero === 'function') window.__muteMangalamHero();
           video.muted = false;
           syncMuteUI(card, true);
@@ -5007,18 +5136,42 @@
       syncMuteUI(card, !video.muted);
     });
 
+    window.__muteMangalamFactory = () => muteAllReels(null);
+
     document.addEventListener('visibilitychange', () => {
-      if (!document.hidden) ensureAllPlaying();
+      if (document.hidden) muteAllReels(null);
+      else ensureAllPlaying();
     });
+
     if ('IntersectionObserver' in window) {
       const fio = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) ensureAllPlaying();
+          const card = entry.target;
+          const v = card.querySelector('.factory-video');
+          if (!v) return;
+          if (entry.isIntersecting && isMediaMostlyVisible(v)) {
+            if (v.paused && !document.hidden) v.play().catch(() => {});
+          } else if (!v.muted) {
+            // Keep visually playing, mute immediately when scrolled away
+            v.muted = true;
+            syncMuteUI(card, false);
+          }
         });
-      }, { threshold: 0.05 });
-      const fg = $('#factory');
-      if (fg) fio.observe(fg);
+      }, { threshold: [0, 0.3, 0.5] });
+      factoryCards.forEach((card) => fio.observe(card));
     }
+
+    let factoryScrollRaf = 0;
+    const onFactoryScroll = () => {
+      if (factoryScrollRaf) return;
+      factoryScrollRaf = window.requestAnimationFrame(() => {
+        factoryScrollRaf = 0;
+        syncFactoryVisibility();
+      });
+    };
+    // Capture scroll events so horizontal mobile carousel (.factory-grid) swipes mute offscreen reels too
+    window.addEventListener('scroll', onFactoryScroll, { passive: true, capture: true });
+    window.addEventListener('resize', onFactoryScroll, { passive: true });
   }
 
   /* ---------- Checkout Page (checkout.html) ---------- */
