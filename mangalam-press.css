@@ -4242,7 +4242,7 @@ button {
   pointer-events: none;
 }
 .cat-products-grid.is-entering .cat-prod-card {
-  animation: catCardIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: catCardIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) backwards;
   animation-delay: calc(var(--i, 0) * 52ms);
 }
 @keyframes catCardIn {
@@ -5903,4 +5903,159 @@ dialog#accountDialog h2 {
   .pd-more-grid h3 {font-size:16px}
   .pd-more-grid .buy-actions-grid {grid-template-columns:1fr}
   .pd-more-grid .buy-actions-grid button {min-height:38px;font-size:12px}
+}
+
+/* ==========================================================================
+   SMOOTH PRODUCT-CLICK & PAGE TRANSITIONS (PC + MOBILE)
+   ========================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  /* Tactile smooth hover (PC) & press-to-open (Mobile + PC) on product cards */
+  #catProductsGrid .cat-prod-card,
+  .pd-more-grid .cat-prod-card {
+    transition:
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.22s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  #catProductsGrid .cat-prod-media img,
+  .pd-more-grid .cat-prod-media img {
+    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @media (hover: hover) {
+    #catProductsGrid .cat-prod-card:hover,
+    .pd-more-grid .cat-prod-card:hover {
+      transform: translate3d(0, -5px, 0);
+      box-shadow: 0 14px 32px rgba(40, 28, 12, 0.14);
+      border-color: #b7a88e;
+    }
+    #catProductsGrid .cat-prod-card:hover .cat-prod-media img,
+    .pd-more-grid .cat-prod-card:hover .cat-prod-media img {
+      transform: scale(1.045);
+    }
+  }
+  #catProductsGrid .cat-prod-card:active,
+  .pd-more-grid .cat-prod-card:active,
+  #catProductsGrid .cat-prod-card.is-opening,
+  .pd-more-grid .cat-prod-card.is-opening {
+    transform: scale(0.968) !important;
+    box-shadow: 0 4px 14px rgba(40, 28, 12, 0.16) !important;
+    border-color: var(--ink) !important;
+    transition-duration: 0.11s;
+  }
+  #catProductsGrid .cat-prod-card.is-opening .cat-prod-media img,
+  .pd-more-grid .cat-prod-card.is-opening .cat-prod-media img {
+    transform: scale(1.03);
+  }
+
+  /* Universal smooth exit transition on product click (zero ViewTransition abort errors) */
+  main {
+    transition: opacity 0.16s cubic-bezier(0.4, 0, 1, 1), transform 0.18s cubic-bezier(0.4, 0, 1, 1);
+  }
+  body.mf-nav-leaving main {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.99);
+    pointer-events: none;
+  }
+
+  /* Smooth staggered entrance on product detail page */
+  @keyframes mfDetailRise {
+    from { opacity: 0; transform: translate3d(0, 18px, 0) scale(0.985); }
+    to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  }
+  @keyframes mfThumbPop {
+    from { opacity: 0; transform: translate3d(0, 8px, 0) scale(0.94); }
+    to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  }
+  #productDetail .detail-layout.is-entering .detail-visual {
+    animation: mfDetailRise 0.36s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  #productDetail .detail-layout.is-entering .detail-info {
+    animation: mfDetailRise 0.42s cubic-bezier(0.22, 1, 0.36, 1) 0.05s backwards;
+  }
+  #productDetail .detail-layout.is-entering .mf-strip button {
+    animation: mfThumbPop 0.3s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  #productDetail .detail-layout.is-entering .mf-strip button:nth-child(1) { animation-delay: 0.06s; }
+  #productDetail .detail-layout.is-entering .mf-strip button:nth-child(2) { animation-delay: 0.1s; }
+  #productDetail .detail-layout.is-entering .mf-strip button:nth-child(3) { animation-delay: 0.14s; }
+  #productDetail .detail-layout.is-entering .mf-strip button:nth-child(4) { animation-delay: 0.18s; }
+
+  /* Silky main-photo crossfade when switching thumbnails / swiping */
+  #detailPhoto {
+    transition:
+      opacity 0.18s ease,
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  #detailPhoto.is-swapping {
+    opacity: 0.15;
+    transform: scale(0.975);
+  }
+  .mf-strip button {
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .mf-strip button[aria-pressed=true] {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(135, 55, 32, 0.18);
+  }
+  .mf-strip button:active {
+    transform: scale(0.94);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .mf-strip button:hover:not([aria-pressed=true]) {
+      border-color: #c5b69f;
+      transform: translateY(-2px);
+    }
+  }
+
+  /* Smooth lightbox modal open/close animation */
+  #productDetail .mf-light {
+    opacity: 0;
+    transform: scale(0.94);
+    transition:
+      opacity 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      overlay 0.24s allow-discrete,
+      display 0.24s allow-discrete;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  #productDetail .mf-light[open] {
+    opacity: 1;
+    transform: scale(1);
+  }
+  @starting-style {
+    #productDetail .mf-light[open] {
+      opacity: 0;
+      transform: scale(0.94);
+    }
+  }
+  #productDetail .mf-light::backdrop {
+    background: rgba(21, 18, 15, 0);
+    transition:
+      background-color 0.24s ease,
+      overlay 0.24s allow-discrete,
+      display 0.24s allow-discrete;
+  }
+  #productDetail .mf-light[open]::backdrop {
+    background: rgba(21, 18, 15, 0.88);
+  }
+  @starting-style {
+    #productDetail .mf-light[open]::backdrop {
+      background: rgba(21, 18, 15, 0);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #catProductsGrid .cat-prod-card,
+  .pd-more-grid .cat-prod-card,
+  #catProductsGrid .cat-prod-media img,
+  .pd-more-grid .cat-prod-media img,
+  #detailPhoto,
+  .mf-strip button,
+  #productDetail .mf-light {
+    transition: none !important;
+    animation: none !important;
+  }
 }

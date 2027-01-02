@@ -4471,6 +4471,7 @@
   /* ---------- Product Detail Page (5 consistent views per product — supports Admin products too) ---------- */
   const detailHost = $('#productDetail');
   if (detailHost && products.length) {
+    let hasPlayedDetailEnter = false;
     const renderProductDetail = () => {
       const id = resolveProductFromLocation();
       const curated = CURATED_BY_ID[id] || null;
@@ -4591,7 +4592,9 @@
           </div>
         </section>` : ''}`;
 
-      detailHost.innerHTML = `<div class="detail-layout">
+      const enterCls = hasPlayedDetailEnter ? '' : ' is-entering';
+      hasPlayedDetailEnter = true;
+      detailHost.innerHTML = `<div class="detail-layout${enterCls}">
         <div class="detail-visual">${visual}</div>
         <div class="detail-info">
           <h1>${esc(displayName)}</h1>
@@ -4648,12 +4651,34 @@
         if (e.target === modal) modal.close();
       });
       let current = 0;
+      let swapTimer = null;
+      const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       function select(i) {
-        current = (i + sources.length) % sources.length;
-        photo.src = sources[current];
-        photo.alt = displayName + ' — photo ' + (current+1);
-        if (modal.open) modal.querySelector('img').src = sources[current];
+        const nextIdx = (i + sources.length) % sources.length;
+        if (nextIdx === current && photo.getAttribute('src') === sources[nextIdx]) return;
+        current = nextIdx;
+        const nextSrc = sources[current];
         buttons.forEach((b,j)=>b.setAttribute('aria-pressed', String(j===current)));
+        photo.alt = displayName + ' — photo ' + (current+1);
+        if (modal.open) modal.querySelector('img').src = nextSrc;
+        if (reducedMotion()) {
+          photo.src = nextSrc;
+          return;
+        }
+        clearTimeout(swapTimer);
+        photo.classList.add('is-swapping');
+        const pre = new Image();
+        let done = false;
+        const commit = () => {
+          if (done) return;
+          done = true;
+          photo.src = nextSrc;
+          requestAnimationFrame(() => photo.classList.remove('is-swapping'));
+        };
+        pre.onload = commit;
+        pre.onerror = commit;
+        pre.src = nextSrc;
+        swapTimer = setTimeout(commit, pre.complete ? 90 : 160);
       }
       buttons.forEach((btn,i)=>btn.onclick=()=>select(i));
       const visualBox = detailHost.querySelector('.detail-visual');
@@ -5350,6 +5375,55 @@
   syncCartUI();
   syncFromStorefrontApi();
 
+  /* ---------- Smooth Product-Click Transition (Universal PC + Mobile, Prefetch + Tap Feedback) ---------- */
+  (() => {
+    const prefersReduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let navTimer = null;
+    let prefetchedDoc = false;
+    const resetLeavingState = () => {
+      clearTimeout(navTimer);
+      navTimer = null;
+      document.querySelectorAll('.cat-prod-card.is-opening').forEach((el) => el.classList.remove('is-opening'));
+      document.body.classList.remove('mf-nav-leaving');
+    };
+    window.addEventListener('pageshow', resetLeavingState);
+
+    // Warm up product detail page on first hover/touch so opening feels instant
+    const warmProductLink = (e) => {
+      const card = e.target.closest?.('.cat-prod-card, .pd-rel-card');
+      if (!card || prefetchedDoc) return;
+      const link = card.querySelector('a[href]');
+      if (!link) return;
+      prefetchedDoc = true;
+      const pf = document.createElement('link');
+      pf.rel = 'prefetch';
+      pf.as = 'document';
+      pf.href = link.href;
+      document.head.appendChild(pf);
+    };
+    document.addEventListener('pointerenter', warmProductLink, true);
+    document.addEventListener('touchstart', warmProductLink, { passive: true, capture: true });
+
+    document.addEventListener('click', (e) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (e.target.closest('button, input, select, textarea, dialog')) return;
+      const link = e.target.closest('.cat-prod-card a, .pd-rel-card a');
+      if (!link || !link.href) return;
+      let targetUrl;
+      try { targetUrl = new URL(link.href, location.href); } catch { return; }
+      if (targetUrl.origin !== location.origin || targetUrl.href === location.href) return;
+      if (prefersReduced()) return;
+
+      const card = link.closest('.cat-prod-card, .pd-rel-card');
+      e.preventDefault();
+      resetLeavingState();
+      if (card) card.classList.add('is-opening');
+      document.body.classList.add('mf-nav-leaving');
+      navTimer = setTimeout(() => {
+        location.href = targetUrl.href;
+      }, 145);
+    });
+  })();
   /* ---------- Restrained Section Reveals (respects prefers-reduced-motion) ---------- */
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
     const targets = document.querySelectorAll('.cat-lookbook-grid, .manifest-board, .factory-card, .flight-case, .service-card, .boarding-pass, .faq-list');
