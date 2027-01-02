@@ -4521,10 +4521,79 @@
         ? categoryUrl(p.categoryId)
         : '/catalogue';
 
+      const buildRelatedCard = (item) => {
+        const quoteItem = isQuoteOnly(item);
+        const catTitle = categories.find((c) => c.id === item.categoryId)?.name || item.categoryId;
+        return `
+        <article class="cat-prod-card pd-rel-card">
+          <a class="cat-prod-media${item.isCutout ? ' is-cutout' : ''}" href="${productUrl(item)}" aria-label="View details for ${esc(item.title)}">
+            <img src="${esc(assetUrl(item.photo))}" alt="${esc(item.title)} — ${esc(catTitle)}" loading="lazy" width="640" height="480">
+          </a>
+          <div class="cat-prod-body">
+            <h3><a href="${productUrl(item)}">${esc(item.title)}</a></h3>
+            <p class="cat-prod-note">${esc(item.note)}</p>
+            <div class="price-row">
+              <strong>${quoteItem ? 'Quote on request' : fmtINR(item.price) + ' · estimate'}</strong>
+            </div>
+            ${quoteItem
+              ? `<div class="buy-actions-grid buy-actions-grid--single">
+                  <button type="button" class="btn-yellow btn-quote-only" data-quote="${esc(item.title)}" aria-label="Request a quote for ${esc(item.title)}">Request a quote ↗</button>
+                </div>`
+              : `<div class="buy-actions-grid">
+                  <button type="button" class="btn-yellow btn-cart-add" data-add-cart="${esc(item.id)}" aria-label="Add ${esc(item.title)} to cart">Add to Cart</button>
+                  <button type="button" class="btn-riveted btn-buy-now" data-buy-now="${esc(item.id)}" aria-label="Buy ${esc(item.title)} now"><span>Buy Now ↗</span></button>
+                </div>`}
+          </div>
+        </article>`;
+      };
+
+      const allSameCat = CURATED_LIST.filter((x) => x.categoryId === p.categoryId && x.id !== id);
+      const sameCatPreview = allSameCat.slice(0, 4);
+      const shownIds = new Set([id, ...sameCatPreview.map((x) => x.id)]);
+
+      // Pick 4 varied designs across other categories so footer stays close
+      const explorePicks = [];
+      for (const cid of FEATURED_CAT_IDS) {
+        if (cid === p.categoryId) continue;
+        const cand = (CURATED_BY_CAT[cid] || []).find((x) => !shownIds.has(x.id));
+        if (cand) {
+          explorePicks.push(cand);
+          shownIds.add(cand.id);
+        }
+        if (explorePicks.length >= 4) break;
+      }
+
+      const moreHtml = `
+        ${sameCatPreview.length ? `
+        <section class="pd-more-section" aria-labelledby="pdSameCatHeading">
+          <div class="pd-more-head">
+            <div>
+              <p class="eyebrow">Same collection</p>
+              <h2 id="pdSameCatHeading">More in <span style="color:var(--red)">${esc(p.category)}.</span></h2>
+            </div>
+            <a class="pd-more-all" href="${backHref}">View all ${allSameCat.length + 1} →</a>
+          </div>
+          <div class="cat-products-grid pd-more-grid">
+            ${sameCatPreview.map(buildRelatedCard).join('')}
+          </div>
+        </section>` : ''}
+        ${explorePicks.length ? `
+        <section class="pd-more-section" aria-labelledby="pdExploreHeading">
+          <div class="pd-more-head">
+            <div>
+              <p class="eyebrow">You may also like</p>
+              <h2 id="pdExploreHeading">Explore More <span style="color:var(--red)">Designs.</span></h2>
+            </div>
+            <a class="pd-more-all" href="/catalogue">All ${CURATED_LIST.length} products →</a>
+          </div>
+          <div class="cat-products-grid pd-more-grid">
+            ${explorePicks.map(buildRelatedCard).join('')}
+          </div>
+        </section>` : ''}`;
+
       detailHost.innerHTML = `<div class="detail-layout">
         <div class="detail-visual">${visual}</div>
         <div class="detail-info">
-          <p class="eyebrow">${esc(p.category)}</p>
           <h1>${esc(displayName)}</h1>
           ${quoteItem
             ? `<div class="detail-price-box"><strong>Quote on request</strong><span>Confirmed after showroom review</span></div>`
@@ -4555,7 +4624,7 @@
           </div>
           <a href="${backHref}" style="font-weight:800;text-decoration:underline">← More in ${esc(p.category)}</a>
         </div>
-      </div>`;
+      </div>${moreHtml}`;
 
       const photo = $('#detailPhoto');
       if (!photo) return;
